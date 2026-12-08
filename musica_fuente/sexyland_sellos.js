@@ -1,0 +1,71 @@
+// SexyLand - Sellos de Invocacion: papel con NBT {sexyland:{sello:"modid:jefe"}}.
+// Clic derecho con el sello en la mano principal: invoca al jefe delante del jugador y gasta el sello.
+var SLS_SRV = Java.type("net.minecraftforge.server.ServerLifecycleHooks");
+var SLS_SYS = Java.type("java.lang.System");
+
+// Zonas donde NO se puede invocar (ciudades, arena, catedral...)
+var SLS_PROHIBIDO = [
+    { x1: 500, x2: 960, z1: -300, z2: 400 }   // Valdoria y alrededores (castillo, catedral, gremio, arena, torre)
+];
+var SLS_ESPERA_MS = 5 * 60 * 1000;           // 5 minutos entre sellos por jugador
+
+function slsCmd(c) {
+    var S = SLS_SRV.getCurrentServer();
+    try { return S.m_129892_().m_230957_(S.m_129893_().m_81324_(), c); } catch (x) { print("[SexyLand sellos] " + x); return 0; }
+}
+
+function slsSello(item) {
+    try {
+        if (!item || item.isEmpty()) return null;
+        var nbt = item.getNbt();
+        if (!nbt || !nbt.has("sexyland")) return null;
+        var s = nbt.getCompound("sexyland");
+        if (!s.has("sello")) return null;
+        return "" + s.getString("sello");
+    } catch (x) { return null; }
+}
+
+function slsInvocar(p, jefe) {
+    var nm = "" + p.getName();
+    var td = p.getTempdata(), sd = p.getStoreddata();
+    var ahora = SLS_SYS.currentTimeMillis();
+    if (td.has("sls_t") && ahora - Number(td.get("sls_t")) < 1500) return true;   // evita doble clic
+    td.put("sls_t", ahora);
+    var x = p.getX(), z = p.getZ();
+    for (var i = 0; i < SLS_PROHIBIDO.length; i++) {
+        var Z = SLS_PROHIBIDO[i];
+        if (x >= Z.x1 && x <= Z.x2 && z >= Z.z1 && z <= Z.z2) {
+            p.message("§c✖ El sello se niega a romperse tan cerca de Valdoria. Aléjate de la ciudad para invocar a la bestia.");
+            return true;
+        }
+    }
+    var ult = sd.has("sls_ult") ? Number(sd.get("sls_ult")) : 0;
+    if (ahora - ult < SLS_ESPERA_MS) {
+        var s = Math.ceil((SLS_ESPERA_MS - (ahora - ult)) / 1000);
+        p.message("§c✖ Tu espíritu aún tiembla por la última invocación. Espera " + Math.floor(s / 60) + " min " + (s % 60) + " s.");
+        return true;
+    }
+    // posicion delante del jugador (8 bloques)
+    var yaw = p.getRotation() * Math.PI / 180;
+    var bx = x - Math.sin(yaw) * 8, bz = z + Math.cos(yaw) * 8, by = p.getY() + 1;
+    var ok = slsCmd("execute in " + p.getMCEntity().m_9236_().m_46472_().m_135782_() + " run summon " + jefe + " " + bx.toFixed(1) + " " + by.toFixed(1) + " " + bz.toFixed(1) + " {Tags:[\"sl_sello\"],PersistenceRequired:1b}");
+    if (!ok) { p.message("§c✖ El sello chisporrotea, pero nada responde. (Avisa a un admin: " + jefe + ")"); return true; }
+    sd.put("sls_ult", ahora);
+    var it = p.getMainhandItem();
+    it.setStackSize(it.getStackSize() - 1);
+    slsCmd("execute at " + nm + " run playsound minecraft:entity.wither.spawn hostile @a[distance=..48] ~ ~ ~ 0.8 0.8");
+    slsCmd("execute at " + nm + " run particle minecraft:soul_fire_flame " + bx.toFixed(1) + " " + by.toFixed(1) + " " + bz.toFixed(1) + " 1 2 1 0.05 120 force");
+    p.message("§4☠ §cEl sello se quiebra entre tus dedos... §l¡algo despierta!");
+    print("[SexyLand sellos] " + nm + " invoca " + jefe + " en " + Math.round(bx) + "," + Math.round(by) + "," + Math.round(bz));
+    return true;
+}
+
+function interact(e) {
+    try {
+        var p = e.player;
+        var jefe = slsSello(p.getMainhandItem());
+        if (!jefe) return;
+        e.setCanceled(true);
+        slsInvocar(p, jefe);
+    } catch (x) { print("[SexyLand sellos] interact: " + x); }
+}
