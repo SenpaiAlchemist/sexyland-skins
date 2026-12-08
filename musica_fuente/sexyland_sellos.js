@@ -7,7 +7,7 @@ var SLS_SYS = Java.type("java.lang.System");
 var SLS_PROHIBIDO = [
     { x1: 500, x2: 960, z1: -300, z2: 400 }   // Valdoria y alrededores (castillo, catedral, gremio, arena, torre)
 ];
-var SLS_ESPERA_MS = 5 * 60 * 1000;           // 5 minutos entre sellos por jugador
+var SLS_ESPERA_MS = 24 * 60 * 60 * 1000;     // 24 horas entre sellos por jugador
 
 // Jefes que solo funcionan en agua
 var SLS_AGUA = ["alexscaves:hullbreaker", "block_factorys_bosses:kraken"];
@@ -47,7 +47,8 @@ function slsInvocar(p, jefe) {
     var ult = sd.has("sls_ult") ? Number(sd.get("sls_ult")) : 0;
     if (ahora - ult < SLS_ESPERA_MS) {
         var s = Math.ceil((SLS_ESPERA_MS - (ahora - ult)) / 1000);
-        p.message("§c✖ Tu espíritu aún tiembla por la última invocación. Espera " + Math.floor(s / 60) + " min " + (s % 60) + " s.");
+        var hh = Math.floor(s / 3600), mm = Math.floor((s % 3600) / 60);
+        p.message("§c✖ Tu espíritu aún tiembla por la última invocación. Espera " + (hh > 0 ? hh + " h " : "") + mm + " min.");
         return true;
     }
     // posicion delante del jugador (8 bloques)
