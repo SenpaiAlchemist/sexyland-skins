@@ -9,6 +9,11 @@ var SLS_PROHIBIDO = [
 ];
 var SLS_ESPERA_MS = 5 * 60 * 1000;           // 5 minutos entre sellos por jugador
 
+// Jefes que solo funcionan en agua
+var SLS_AGUA = ["alexscaves:hullbreaker", "block_factorys_bosses:kraken"];
+// NBT extra al invocar (la Reina Valquiria sin "Ready" no pelea si no tienes medallas)
+var SLS_EXTRA = { "aether:valkyrie_queen": ",Ready:1b" };
+
 function slsCmd(c) {
     var S = SLS_SRV.getCurrentServer();
     try { return S.m_129892_().m_230957_(S.m_129893_().m_81324_(), c); } catch (x) { print("[SexyLand sellos] " + x); return 0; }
@@ -48,7 +53,20 @@ function slsInvocar(p, jefe) {
     // posicion delante del jugador (8 bloques)
     var yaw = p.getRotation() * Math.PI / 180;
     var bx = x - Math.sin(yaw) * 8, bz = z + Math.cos(yaw) * 8, by = p.getY() + 1;
-    var ok = slsCmd("execute in " + p.getMCEntity().m_9236_().m_46472_().m_135782_() + " run summon " + jefe + " " + bx.toFixed(1) + " " + by.toFixed(1) + " " + bz.toFixed(1) + " {Tags:[\"sl_sello\"],PersistenceRequired:1b}");
+    // Jefes marinos: solo en agua (fuera del agua quedan ocultos o mueren)
+    if (SLS_AGUA.indexOf(jefe) >= 0) {
+        var w = p.getWorld(), hay = false;
+        for (var dy = 1; dy >= -4 && !hay; dy--) {
+            var b = w.getBlock(Math.floor(bx), Math.floor(p.getY()) + dy, Math.floor(bz));
+            if (b && ("" + b.getName()) == "minecraft:water") { hay = true; by = Math.floor(p.getY()) + dy; }
+        }
+        if (!hay) {
+            p.message("§c✖ Esta bestia vive en las profundidades. Ponte en la orilla o en una barca mirando hacia aguas profundas y rompe el sello.");
+            return true;
+        }
+    }
+    var extra = SLS_EXTRA[jefe] || "";
+    var ok = slsCmd("execute in " + p.getMCEntity().m_9236_().m_46472_().m_135782_() + " run summon " + jefe + " " + bx.toFixed(1) + " " + by.toFixed(1) + " " + bz.toFixed(1) + " {Tags:[\"sl_sello\"],PersistenceRequired:1b" + extra + "}");
     if (!ok) { p.message("§c✖ El sello chisporrotea, pero nada responde. (Avisa a un admin: " + jefe + ")"); return true; }
     sd.put("sls_ult", ahora);
     var it = p.getMainhandItem();
