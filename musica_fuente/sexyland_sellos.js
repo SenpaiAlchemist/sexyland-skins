@@ -99,12 +99,15 @@ function slsInvocar(p, jefe) {
     return true;
 }
 
+var SLS_ACTIVO = false;   // los sellos se retiraron: ahora las mazmorras se regeneran cada semana
+
 function interact(e) {
     try {
         var p = e.player;
         var jefe = slsSello(p.getMainhandItem());
         if (!jefe) return;
         e.setCanceled(true);
+        if (!SLS_ACTIVO) { p.message("§8✦ §7El sello está frío y mudo. Las bestias ya no duermen en el papel: §6sus guaridas renacen cada semana§7."); return; }
         slsInvocar(p, jefe);
     } catch (x) { print("[SexyLand sellos] interact: " + x); }
 }
