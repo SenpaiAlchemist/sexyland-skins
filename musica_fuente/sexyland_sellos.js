@@ -20,14 +20,34 @@ function slsCmd(c) {
 }
 
 function slsSello(item) {
+    // OJO: no usar item.getNbt(): crea una etiqueta vacia {} en cualquier objeto y luego no se apila.
     try {
         if (!item || item.isEmpty()) return null;
-        var nbt = item.getNbt();
-        if (!nbt || !nbt.has("sexyland")) return null;
-        var s = nbt.getCompound("sexyland");
-        if (!s.has("sello")) return null;
-        return "" + s.getString("sello");
+        if (("" + item.getName()) != "minecraft:paper") return null;
+        var t = item.getMCItemStack().m_41783_();          // getTag() (null si no tiene)
+        if (t == null || !t.m_128441_("sexyland")) return null;
+        var s = t.m_128469_("sexyland");
+        if (!s.m_128441_("sello")) return null;
+        return "" + s.m_128461_("sello");
     } catch (x) { return null; }
+}
+
+// Limpieza: quita las etiquetas vacias {} que dejo la version anterior (impedian apilar)
+function slsLimpiarStack(mc) {
+    try {
+        if (mc == null || mc.m_41619_()) return 0;
+        var t = mc.m_41783_();
+        if (t != null && t.m_128456_()) { mc.m_41751_(null); return 1; }
+    } catch (x) { }
+    return 0;
+}
+function slsLimpiarJugador(p) {
+    var n = 0;
+    try {
+        var inv = p.getMCEntity().m_150109_();
+        for (var i = 0; i < inv.m_6643_(); i++) n += slsLimpiarStack(inv.m_8020_(i));
+    } catch (x) { }
+    return n;
 }
 
 function slsInvocar(p, jefe) {
@@ -87,4 +107,26 @@ function interact(e) {
         e.setCanceled(true);
         slsInvocar(p, jefe);
     } catch (x) { print("[SexyLand sellos] interact: " + x); }
+}
+
+function login(e) { try { slsLimpiarJugador(e.player); } catch (x) { } }
+
+function containerOpen(e) {
+    try {
+        var c = e.container, n = 0;
+        for (var i = 0; i < c.getSize(); i++) {
+            var it = c.getSlot(i);
+            if (it && !it.isEmpty()) n += slsLimpiarStack(it.getMCItemStack());
+        }
+        slsLimpiarJugador(e.player);
+    } catch (x) { }
+}
+
+function tick(e) {
+    try {
+        var td = e.player.getTempdata(), ahora = SLS_SYS.currentTimeMillis();
+        if (td.has("sls_limp") && ahora - Number(td.get("sls_limp")) < 30000) return;
+        td.put("sls_limp", ahora);
+        slsLimpiarJugador(e.player);
+    } catch (x) { }
 }
