@@ -67,9 +67,9 @@ GREMIO = book("Cómo funciona el Gremio", "Edergart, Secretario del Gremio", [
 ], "Cómo funciona el Gremio", "dark_green", ["Por Edergart, Secretario del Gremio.", "Para quien prefiere entender antes de firmar."])
 
 D[9973] = dialog(9973, "Edergart: El folleto del Gremio",
-    "§7§o(Señala el atril junto al mostrador)§r\n\n" + ED +
-    "Ahí tienes el libro «§aCómo funciona el Gremio§r». Léelo con calma; está escrito para gente que prefiere entender antes de firmar. Cosa rara, por cierto.\n\n"
-    "Si quieres una copia para llevarte, toma. Las imprimo yo mismo, así que no la uses para calzar mesas.",
+    "§7§o(Saca de debajo del mostrador un pequeño libro encuadernado en verde)§r\n\n" + ED +
+    "Este es «§aCómo funciona el Gremio§r». Léelo con calma; está escrito para gente que prefiere entender antes de firmar. Cosa rara, por cierto.\n\n"
+    "Llévate una copia, es gratis. Las imprimo yo mismo, así que no la uses para calzar mesas.",
     [("📖 Tomar una copia", -1, AZUL, "give @dp minecraft:written_book" + GREMIO + " 1"),
      ("Volver", 9970, GRIS)])
 
