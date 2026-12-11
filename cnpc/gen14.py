@@ -23,7 +23,7 @@ D[R] = dialog(R, "Acólito del Altar",
      ("🎨 ¿Qué significa cada color de vela?", 9982, AZUL),
      ("✝ Háblame del Altar de las Almas", 9983, BLANCO),
      ("¿Quién eres tú?", 9984, BLANCO),
-     ("¿Qué se cuenta por la Catedral?", 9985, MORADO),
+     ("🤲 Quiero recoger mis ofrendas", 9989, VERDE),
      ("Que el Altísimo te guarde. Adiós.", -1, GRIS)],
     sound="minecraft:block.candle.extinguish")
 
@@ -86,6 +86,12 @@ D[9985] = dialog(9985, "Acólito: Murmullos de la Catedral",
     "Que §5Aquel que Todo lo Ve§r se pasea entre estas columnas. El Ojo sin Párpado, lo llaman. No le mires mucho rato... o tú tampoco podrás dejar de ver.\n\n"
     "Que el §6Emperador Aldric§r viene poco, reza solo y deja una moneda de oro en el cepillo. Nunca dice por quién.\n\n"
     "Y que antes de la Corona, los §2elfos§r cantaban a la luna en los bosques. Ya no queda ninguno... pero a veces sus canciones aparecen talladas en piedra. Si encuentras una, tráela al altar.",
+    volver())
+
+D[9989] = dialog(9989, "Acólito: Recoger ofrendas",
+    "§7§o(El acólito asiente, va hasta el altar y vuelve con las manos llenas)§r\n\n" + AC +
+    "Aquí tienes lo que dejaste en el altar. Lo he cuidado como si fuera mío.\n\n"
+    "§7Las velas no se devuelven: una vez encendidas, ya son del Altísimo. Si no habías dejado ninguna ofrenda, no tengo nada que darte.",
     volver())
 
 for k, v in D.items():
