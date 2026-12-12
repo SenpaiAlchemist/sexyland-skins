@@ -1,0 +1,89 @@
+{
+    "DialogId": 10003,
+    "DialogTitle": "Momon: Prepararse",
+    "DialogText": "§7§o(Cuenta con los dedos enguantados)§r
+
+§8§lMomon:§r Uno: §fnunca vayas solo§r. El valor no resucita a nadie.
+Dos: §flleva el doble de comida y el triple de pociones§r de lo que crees que necesitas.
+Tres: §festudia el terreno antes que al monstruo§r. Las columnas, la lava, el agua... todo es un arma, para ti o para él.
+Cuatro: §fconoce tu salida§r antes de entrar.
+
+§7Y cinco: si oyes que la música cambia... corre primero y piensa después.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Háblame de los colosos",
+                "Dialog": 10002,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10001,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}
