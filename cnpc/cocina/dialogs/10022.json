@@ -1,0 +1,88 @@
+{
+    "DialogId": 10022,
+    "DialogTitle": "Quique: La plancha",
+    "DialogText": "§7§o(Señala la plancha con la espátula, orgulloso)§r
+
+§6§lQuique Dacosta:§r §6Filete con patatas§r, §6salmón a la plancha§r, §6pollo asado§r y §6huevos con beicon§r para los madrugadores.
+
+Y para llevar, mis bocadillos: §6hamburguesa§r, §6bocadillo de pollo§r y §6wrap de cordero§r. Caben en la mochila y no se aplastan. Bueno... casi no se aplastan.
+
+§7Precio de Gremio, como Dios manda.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 3,
+                "Title": "🛒 Ver la tienda",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10021,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

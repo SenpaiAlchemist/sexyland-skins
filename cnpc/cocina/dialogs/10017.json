@@ -1,0 +1,116 @@
+{
+    "DialogId": 10017,
+    "DialogTitle": "Gigi Diamond · Cocinera del Gremio",
+    "DialogText": "§7§o(Gigi se limpia las manos en el delantal y te sonríe por encima de una olla humeante)§r
+
+§d§lGigi Diamond:§r ¡Bienvenido a la cocina del Gremio, cielo! Aquí nadie sale a los caminos con el estómago vacío. Que los monstruos huelen el hambre, ¿sabes?
+
+§7¿Qué te pongo?",
+    "DialogQuest": -1,
+    "DialogSound": "minecraft:block.campfire.crackle",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 3,
+                "Title": "🛒 Ver la tienda (guisos, sopas y postres)",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🍲 ¿Qué cocinas hoy?",
+                "Dialog": 10018,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "¿Por qué es tan importante comer bien antes de salir?",
+                "Dialog": 10019,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "¿Algún chisme de la cocina?",
+                "Dialog": 10020,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 0,
+                "Title": "Ahora no, gracias.",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 4
+        }
+    ],
+    "ModRev": 18
+}
