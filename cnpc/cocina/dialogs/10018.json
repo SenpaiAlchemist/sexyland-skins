@@ -1,13 +1,15 @@
 {
     "DialogId": 10018,
-    "DialogTitle": "Gigi: El menú de hoy",
-    "DialogText": "§7§o(Remueve la olla y te acerca la cuchara para que huelas)§r
+    "DialogTitle": "Gigi: Aguantar ahí fuera",
+    "DialogText": "§7§o(Te sirve un cuenco humeante sin preguntar)§r
 
-§d§lGigi Diamond:§r Hoy hay §6guiso de ternera§r, §6sopa de pollo§r de la que resucita muertos, §6sopa de verduras§r para los que vienen del páramo con el cuerpo cortado, y §6estofado de pescado§r para los que vuelven de las ruinas hundidas.
+§d§lGigi Diamond:§r El frío no mata de golpe. Te roba las fuerzas poco a poco, hasta que fallas un paso en una cornisa. Un caldo caliente te devuelve el cuerpo. Una bebida caliente, el ánimo.
 
-Y de postre, §dtarta de manzana§r y §dcheesecake de bayas§r. Los aventureros dicen que no se sale vivo de una mazmorra sin algo dulce en el cuerpo.
+§6Cynan§r siempre se lleva dos termos de sidra antes de una ruta. Dice que no es por él, que es para el que encuentre herido por el camino.
 
-§7Todo a precio de Gremio, que aquí no estamos para arruinar a nadie.",
+§6Edergart§r, en cambio, me pidió un día la receta del guiso \"para el archivo\". Le di la receta... y le di también un cuenco. Llevaba dos días sin comer por cuadrar contratos.
+
+§7Lleva provisiones ligeras: no ocupan, no se estropean y te sostienen hasta la próxima hoguera.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -65,13 +67,23 @@ Y de postre, §dtarta de manzana§r y §dcheesecake de bayas§r. Los aventureros
     "Options": [
         {
             "Option": {
-                "OptionType": 3,
-                "Title": "🛒 Ver la tienda",
-                "Dialog": -1,
+                "OptionType": 1,
+                "Title": "☠ ¿Qué cuentan los que vuelven?",
+                "Dialog": 10019,
                 "DialogCommand": "",
-                "DialogColor": 16766720
+                "DialogColor": 11141290
             },
             "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 3,
+                "Title": "🛒 Abrir tienda",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 1
         },
         {
             "Option": {
@@ -81,7 +93,7 @@ Y de postre, §dtarta de manzana§r y §dcheesecake de bayas§r. Los aventureros
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 1
+            "OptionSlot": 2
         }
     ],
     "ModRev": 18

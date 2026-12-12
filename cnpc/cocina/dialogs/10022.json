@@ -1,13 +1,13 @@
 {
     "DialogId": 10022,
-    "DialogTitle": "Quique: La plancha",
-    "DialogText": "§7§o(Señala la plancha con la espátula, orgulloso)§r
+    "DialogTitle": "Quique: Raciones para el camino",
+    "DialogText": "§7§o(Te va poniendo cosas en las manos mientras habla, sin esperar respuesta)§r
 
-§6§lQuique Dacosta:§r §6Filete con patatas§r, §6salmón a la plancha§r, §6pollo asado§r y §6huevos con beicon§r para los madrugadores.
+§6§lQuique Dacosta:§r Pan: no falla. Fiambre: aguanta días. Algas secas: feas, pero no se pudren nunca. Y galletas, que en una cueva a oscuras una galleta vale más que una espada.
 
-Y para llevar, mis bocadillos: §6hamburguesa§r, §6bocadillo de pollo§r y §6wrap de cordero§r. Caben en la mochila y no se aplastan. Bueno... casi no se aplastan.
+§6Edergart§r me obliga a apuntar cada ración en su libro. ¡Cada una! Si un día se pierde una galleta, me manda al tribunal.
 
-§7Precio de Gremio, como Dios manda.",
+§6Cynan§r me enseñó lo de la comida de emergencia: un bolsillo que no se toca. Nunca. Solo cuando ya no queda nada. §7\"Ese bolsillo te salva la vida\", dice. Y mira, él sigue vivo.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -65,13 +65,23 @@ Y para llevar, mis bocadillos: §6hamburguesa§r, §6bocadillo de pollo§r y §6
     "Options": [
         {
             "Option": {
-                "OptionType": 3,
-                "Title": "🛒 Ver la tienda",
-                "Dialog": -1,
+                "OptionType": 1,
+                "Title": "☠ ¿Qué se cuenta?",
+                "Dialog": 10023,
                 "DialogCommand": "",
-                "DialogColor": 16766720
+                "DialogColor": 11141290
             },
             "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 3,
+                "Title": "🛒 Abrir tienda",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 1
         },
         {
             "Option": {
@@ -81,7 +91,7 @@ Y para llevar, mis bocadillos: §6hamburguesa§r, §6bocadillo de pollo§r y §6
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 1
+            "OptionSlot": 2
         }
     ],
     "ModRev": 18

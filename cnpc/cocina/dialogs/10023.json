@@ -1,11 +1,13 @@
 {
     "DialogId": 10023,
-    "DialogTitle": "Quique: Para el camino",
-    "DialogText": "§7§o(Cuenta con los dedos manchados de aceite)§r
+    "DialogTitle": "Quique: Lo que se cuenta",
+    "DialogText": "§7§o(Se inclina sobre el mostrador, encantado de tener público)§r
 
-§6§lQuique Dacosta:§r Para un viaje largo: §fbocadillos§r, que no necesitan fuego. Para una mazmorra: §fplatos fuertes§r, que te llenan del todo antes de bajar. Y para una pelea con un coloso... llévate de todo. Y mucho.
+§6§lQuique Dacosta:§r Pues mira: el carretero que nos trae la harina dice que vio §cballestas sin marca§r en el paso del norte. Gente seria, nada de bandidos. Dice que llevaban botas de la Corona. ¡Botas! Que se las vio él.
 
-§7Truco de cocinero: come antes de tener hambre. El que espera a tener hambre en mitad de un combate, no termina el combate.",
+Y un aventurero borracho juró anoche que bajo la plaza hay una §5espada-cerrojo§r y que cada vez que tiembla el suelo, alguien de la Torre baja a mirarla de noche.
+
+§7Y lo más raro... hay notas. Con un ojo dibujado. Un ojo sin párpado.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -64,12 +66,22 @@
         {
             "Option": {
                 "OptionType": 1,
+                "Title": "¿Notas con un ojo?",
+                "Dialog": 10024,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
                 "Title": "Volver",
                 "Dialog": 10021,
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 0
+            "OptionSlot": 1
         }
     ],
     "ModRev": 18

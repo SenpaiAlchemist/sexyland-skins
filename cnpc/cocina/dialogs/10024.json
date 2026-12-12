@@ -1,11 +1,13 @@
 {
     "DialogId": 10024,
-    "DialogTitle": "Quique: Su historia",
-    "DialogText": "§7§o(Se ríe, sin dejar de cocinar)§r
+    "DialogTitle": "Quique: El ojo sin párpado",
+    "DialogText": "§7§o(De repente se pone serio y baja la voz de verdad)§r
 
-§6§lQuique Dacosta:§r Yo era aventurero, ¿sabes? Duré dos rutas. En la segunda, un esqueleto me dejó la pierna como un colador y pensé: \"Quique, tú vales más para la sartén que para la espada\".
+§6§lQuique Dacosta:§r Aparecen en los sacos de grano, entre las cajas de raciones, una vez dentro de una hogaza. Nadie las mete, nadie las ve llegar. Un papel, un §5ojo sin párpado§r, y nada más.
 
-Y aquí estoy. Ahora alimento a los que sí valen para la espada. §6Cada plato que sale de esta plancha es un aventurero que vuelve a casa§r. Eso también es luchar, a mi manera.",
+El Chef las quema todas. Gigi reza cuando encuentra una. Yo... yo las guardo. Tengo seis.
+
+§7No se lo digas a nadie. Si Edergart se entera, me lo apunta en el libro.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",

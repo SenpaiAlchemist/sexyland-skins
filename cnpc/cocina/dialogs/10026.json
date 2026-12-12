@@ -1,13 +1,15 @@
 {
     "DialogId": 10026,
-    "DialogTitle": "Chef: El secreto",
-    "DialogText": "§7§o(Deja la cuchara y te mira por primera vez a los ojos)§r
+    "DialogTitle": "Querricus: La forja del estómago",
+    "DialogText": "§7§o(Deja el cuchillo y señala los hornos como un armero señala sus yunques)§r
 
-§c§lChef Estufadus:§r El secreto es que §6no hay secreto§r. Fuego paciente, ingredientes frescos y respeto por quien se lo va a comer.
+§c§lQuerricus Estufadus:§r Un armero templa el acero. Yo templo a los hombres. Un aventurero sin comer es una espada sin filo: brilla un rato y se parte al primer golpe.
 
-Un aventurero se juega la vida ahí fuera. Lo mínimo que le debemos es que su última comida antes de salir sea digna de un rey.
+§6Edergart§r me exige un registro de cada ración que sale por esa puerta. Que lo apunte. Yo no cocino para su libro: cocino para que vuelvan.
 
-§7Y que no sea la última, claro. Para eso cocinamos bien.",
+Y §6Cynan§r sabe lo que vale esto. Le he visto volver del páramo con la boca llena de ceniza y pedir mi estofado antes que al médico.
+
+§7Para el camino largo: carne, grasa y pan. Para la mazmorra: un plato completo antes de bajar. Para el frío: lo que sea, pero caliente.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -66,12 +68,32 @@ Un aventurero se juega la vida ahí fuera. Lo mínimo que le debemos es que su �
         {
             "Option": {
                 "OptionType": 1,
+                "Title": "☠ ¿Qué se oye entre fogones?",
+                "Dialog": 10027,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 3,
+                "Title": "🛒 Abrir tienda",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
                 "Title": "Volver",
                 "Dialog": 10025,
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 0
+            "OptionSlot": 2
         }
     ],
     "ModRev": 18

@@ -1,15 +1,13 @@
 {
     "DialogId": 10020,
-    "DialogTitle": "Gigi: Chismes de cocina",
-    "DialogText": "§7§o(Baja la voz y mira a ambos lados)§r
+    "DialogTitle": "Gigi: La Torre de Valyria",
+    "DialogText": "§7§o(Remueve la olla con más fuerza de la necesaria)§r
 
-§d§lGigi Diamond:§r Dicen que §6Cynan§r se come tres raciones de guiso antes de cada ruta y luego jura que no tiene hambre.
+§d§lGigi Diamond:§r La §bAlta Concordia§r guarda sus secretos como yo guardo la sal: bajo llave y sin dejar que nadie mire. Pero sus aprendices tienen frío como todos, y vienen a por caldo cuando nadie les ve.
 
-Que §aEdergart§r me pidió una vez la receta de la sopa... por escrito y con copia para el archivo.
+Uno me dijo, temblando, que en la Torre hay salas donde los sellos zumban de noche. Que el zumbido se oye más fuerte cuando tiembla la plaza.
 
-Y que el Chef guarda en la despensa unas especias que trajo del §cNether§r y que no deja tocar a nadie. Ni a mí.
-
-§7Tú no has oído nada, ¿eh?",
+§7Le di doble ración. No por lo que contó, sino por cómo le temblaban las manos.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",

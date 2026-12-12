@@ -1,13 +1,13 @@
 {
     "DialogId": 10025,
-    "DialogTitle": "Chef Estufadus · Jefe de Cocina",
-    "DialogText": "§7§o(Un hombre corpulento con un gorro altísimo prueba una salsa, frunce el ceño, añade una pizca de algo y asiente satisfecho)§r
+    "DialogTitle": "Querricus Estufadus · Chef Jefe del Gremio",
+    "DialogText": "§7§o(Un hombre ancho como una puerta golpea un cuchillo de carnicero contra la piedra de afilar. No levanta la vista. Las brasas del horno le pintan la cara de rojo)§r
 
-§c§lChef Estufadus:§r En mi cocina se habla poco y se cocina mucho. Si vienes a comprar, habla con Gigi o con Quique. Si vienes a aprender... eso es otra cosa.
+§c§lQuerricus Estufadus:§r Esto es una cocina de batalla, no una taberna. Aquí se forja lo que os mantiene en pie cuando el acero ya no basta.
 
-§7Dime.",
+§7Habla rápido. El fuego no espera.",
     "DialogQuest": -1,
-    "DialogSound": "minecraft:block.smoker.smoke",
+    "DialogSound": "minecraft:block.grindstone.use",
     "DialogCommand": "",
     "DialogDisableEsc": 0b,
     "DialogShowWheel": 0b,
@@ -64,7 +64,7 @@
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "👨‍🍳 ¿Cuál es el secreto de su cocina?",
+                "Title": "⚔ ¿Qué clase de cocina es esta?",
                 "Dialog": 10026,
                 "DialogCommand": "",
                 "DialogColor": 16766720
@@ -74,7 +74,7 @@
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "🔥 ¿Es verdad lo de las especias del Nether?",
+                "Title": "☠ ¿Qué se oye entre fogones?",
                 "Dialog": 10027,
                 "DialogCommand": "",
                 "DialogColor": 16733525
@@ -83,9 +83,9 @@
         },
         {
             "Option": {
-                "OptionType": 1,
-                "Title": "¿Qué ingredientes busca el Gremio?",
-                "Dialog": 10028,
+                "OptionType": 3,
+                "Title": "🛒 Quiero un plato fuerte (abrir tienda)",
+                "Dialog": -1,
                 "DialogCommand": "",
                 "DialogColor": 5635925
             },
@@ -94,7 +94,7 @@
         {
             "Option": {
                 "OptionType": 0,
-                "Title": "No le molesto más, Chef.",
+                "Title": "Me retiro, Chef.",
                 "Dialog": -1,
                 "DialogCommand": "",
                 "DialogColor": 11184810

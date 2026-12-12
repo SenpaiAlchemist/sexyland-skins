@@ -1,100 +1,98 @@
 # -*- coding: utf-8 -*-
-# Cocina del Gremio: Gigi Diamond (cocinera), Quique Dacosta (cocinero) y el Chef (dialogos 10017-10028)
+# Cocina del Gremio (v2, fantasia oscura): Gigi Diamond (10017-10020), Quique Dacosta (10021-10024), Querricus Estufadus (10025-10028)
 from gen import *
 from cnpcfmt import fmt
 import os
 O = OUT + "/cocina"; os.makedirs(O + "/dialogs", exist_ok=True)
 D = {}
-GI = "§d§lGigi Diamond:§r "; QU = "§6§lQuique Dacosta:§r "; CH = "§c§lChef Estufadus:§r "
+GI = "§d§lGigi Diamond:§r "; QU = "§6§lQuique Dacosta:§r "; CH = "§c§lQuerricus Estufadus:§r "
+SHOP = -3  # opcion de tipo Rol (abre la tienda)
 
-def tienda(title):  # opcion de tipo ROL (abre la tienda del NPC)
-    return (title, -3, ORO)
+# ================= QUERRICUS ESTUFADUS · Chef Jefe =================
+D[10025] = dialog(10025, "Querricus Estufadus · Chef Jefe del Gremio",
+    "§7§o(Un hombre ancho como una puerta golpea un cuchillo de carnicero contra la piedra de afilar. No levanta la vista. Las brasas del horno le pintan la cara de rojo)§r\n\n" + CH +
+    "Esto es una cocina de batalla, no una taberna. Aquí se forja lo que os mantiene en pie cuando el acero ya no basta.\n\n§7Habla rápido. El fuego no espera.",
+    [("⚔ ¿Qué clase de cocina es esta?", 10026, ORO),
+     ("☠ ¿Qué se oye entre fogones?", 10027, ROJO),
+     ("🛒 Quiero un plato fuerte (abrir tienda)", SHOP, VERDE),
+     ("Me retiro, Chef.", -1, GRIS)],
+    sound="minecraft:block.grindstone.use")
+D[10026] = dialog(10026, "Querricus: La forja del estómago",
+    "§7§o(Deja el cuchillo y señala los hornos como un armero señala sus yunques)§r\n\n" + CH +
+    "Un armero templa el acero. Yo templo a los hombres. Un aventurero sin comer es una espada sin filo: brilla un rato y se parte al primer golpe.\n\n"
+    "§6Edergart§r me exige un registro de cada ración que sale por esa puerta. Que lo apunte. Yo no cocino para su libro: cocino para que vuelvan.\n\n"
+    "Y §6Cynan§r sabe lo que vale esto. Le he visto volver del páramo con la boca llena de ceniza y pedir mi estofado antes que al médico.\n\n"
+    "§7Para el camino largo: carne, grasa y pan. Para la mazmorra: un plato completo antes de bajar. Para el frío: lo que sea, pero caliente.",
+    [("☠ ¿Qué se oye entre fogones?", 10027, ROJO), ("🛒 Abrir tienda", SHOP, VERDE), ("Volver", 10025, GRIS)])
+D[10027] = dialog(10027, "Querricus: Lo que se oye entre fogones",
+    "§7§o(Baja la voz. Por primera vez, mira hacia la puerta)§r\n\n" + CH +
+    "Las cocinas oyen más que los confesionarios. Los aventureros hablan con la boca llena.\n\n"
+    "Hablan de §cballestas sin marca§r en los caminos del norte. Hombres bien armados, bien pagados, sin escudo de ninguna casa. Y todos saben quién paga sin poner su nombre: §6la Corona§r.\n\n"
+    "Hablan de que bajo la plaza hay algo clavado. Una §5espada que no es espada, sino cerrojo§r. Y que cuando tiembla el suelo de Valdoria, lo que tiembla es lo que esa espada mantiene cerrado.",
+    [("¿Y los temblores?", 10028, MORADO), ("Volver", 10025, GRIS)])
+D[10028] = dialog(10028, "Querricus: Temblores",
+    "§7§o(Una de las ollas vibra sobre el fuego. Querricus la sujeta con la mano desnuda, sin inmutarse)§r\n\n" + CH +
+    "¿Lo has notado? Las cucharas tintinean solas algunas noches. La sopa hace ondas sin que nadie la toque.\n\n"
+    "La Catedral dice que es castigo. La §bTorre de Valyria§r no dice nada, que es peor. Y anteayer un pinche encontró en el saco de harina una nota con un §5ojo sin párpado§r dibujado. Sin palabras. Solo el ojo.\n\n"
+    "§7La quemé en el horno. Algunas cosas es mejor no guardarlas en la despensa.",
+    [("Volver", 10025, GRIS)])
 
-# ---------------- GIGI: cocinera de guisos, sopas y postres ----------------
-D[10017] = dialog(10017, "Gigi Diamond · Cocinera del Gremio",
-    "§7§o(Gigi se limpia las manos en el delantal y te sonríe por encima de una olla humeante)§r\n\n" + GI +
-    "¡Bienvenido a la cocina del Gremio, cielo! Aquí nadie sale a los caminos con el estómago vacío. Que los monstruos huelen el hambre, ¿sabes?\n\n"
-    "§7¿Qué te pongo?",
-    [("🛒 Ver la tienda (guisos, sopas y postres)", -3, ORO),
-     ("🍲 ¿Qué cocinas hoy?", 10018, BLANCO),
-     ("¿Por qué es tan importante comer bien antes de salir?", 10019, VERDE),
-     ("¿Algún chisme de la cocina?", 10020, MORADO),
-     ("Ahora no, gracias.", -1, GRIS)],
+# ================= GIGI DIAMOND · Caldos y bebidas =================
+D[10017] = dialog(10017, "Gigi Diamond · Caldos y bebidas del Gremio",
+    "§7§o(Gigi aparta una olla del fuego con un trapo grueso, te mira de arriba abajo y frunce el ceño al ver tus manos)§r\n\n" + GI +
+    "Tienes los dedos morados y ojeras de tres noches. Siéntate un momento antes de que te caigas. Aquí nadie sale al camino helado por dentro.",
+    [("🍲 ¿Qué me recomiendas para aguantar ahí fuera?", 10018, BLANCO),
+     ("☠ ¿Qué cuentan los que vuelven?", 10019, MORADO),
+     ("🛒 Algo caliente, por favor (abrir tienda)", SHOP, VERDE),
+     ("Estoy bien, gracias, Gigi.", -1, GRIS)],
     sound="minecraft:block.campfire.crackle")
-D[10018] = dialog(10018, "Gigi: El menú de hoy",
-    "§7§o(Remueve la olla y te acerca la cuchara para que huelas)§r\n\n" + GI +
-    "Hoy hay §6guiso de ternera§r, §6sopa de pollo§r de la que resucita muertos, §6sopa de verduras§r para los que vienen del páramo con el cuerpo cortado, y §6estofado de pescado§r para los que vuelven de las ruinas hundidas.\n\n"
-    "Y de postre, §dtarta de manzana§r y §dcheesecake de bayas§r. Los aventureros dicen que no se sale vivo de una mazmorra sin algo dulce en el cuerpo.\n\n"
-    "§7Todo a precio de Gremio, que aquí no estamos para arruinar a nadie.",
-    [("🛒 Ver la tienda", -3, ORO), ("Volver", 10017, GRIS)])
-D[10019] = dialog(10019, "Gigi: Comer bien",
-    "§7§o(Te señala con el cucharón, muy seria de repente)§r\n\n" + GI +
-    "Porque una manzana te llena un rato, pero un §6buen guiso§r te sostiene toda la jornada. La comida elaborada te alimenta más, te dura más y te da fuerzas cuando la cosa se pone fea.\n\n"
-    "He visto volver a aventureros con tres flechas en la espalda que solo aguantaron porque llevaban un estofado en la bolsa.\n\n"
-    "§7Así que nada de salir con pan duro. Que luego me los traen en camilla.",
-    [("Volver", 10017, GRIS)])
-D[10020] = dialog(10020, "Gigi: Chismes de cocina",
-    "§7§o(Baja la voz y mira a ambos lados)§r\n\n" + GI +
-    "Dicen que §6Cynan§r se come tres raciones de guiso antes de cada ruta y luego jura que no tiene hambre.\n\n"
-    "Que §aEdergart§r me pidió una vez la receta de la sopa... por escrito y con copia para el archivo.\n\n"
-    "Y que el Chef guarda en la despensa unas especias que trajo del §cNether§r y que no deja tocar a nadie. Ni a mí.\n\n§7Tú no has oído nada, ¿eh?",
+D[10018] = dialog(10018, "Gigi: Aguantar ahí fuera",
+    "§7§o(Te sirve un cuenco humeante sin preguntar)§r\n\n" + GI +
+    "El frío no mata de golpe. Te roba las fuerzas poco a poco, hasta que fallas un paso en una cornisa. Un caldo caliente te devuelve el cuerpo. Una bebida caliente, el ánimo.\n\n"
+    "§6Cynan§r siempre se lleva dos termos de sidra antes de una ruta. Dice que no es por él, que es para el que encuentre herido por el camino.\n\n"
+    "§6Edergart§r, en cambio, me pidió un día la receta del guiso \"para el archivo\". Le di la receta... y le di también un cuenco. Llevaba dos días sin comer por cuadrar contratos.\n\n"
+    "§7Lleva provisiones ligeras: no ocupan, no se estropean y te sostienen hasta la próxima hoguera.",
+    [("☠ ¿Qué cuentan los que vuelven?", 10019, MORADO), ("🛒 Abrir tienda", SHOP, VERDE), ("Volver", 10017, GRIS)])
+D[10019] = dialog(10019, "Gigi: Lo que cuentan los que vuelven",
+    "§7§o(Se seca las manos, despacio, mirando a la puerta)§r\n\n" + GI +
+    "Cuentan cosas que no me gustan. Que los peregrinos que vuelven de la Catedral traen §bAgua Bendita§r y no saben bien quién se la ha dado. Que alguien entre los cirios habla con voz dulce y responde a todo.\n\n"
+    "Mi abuela decía que hay que desconfiar de §5la serpiente que ofrece respuestas§r. Las respuestas buenas cuestan; las gratis, se pagan después.\n\n"
+    "§7Y de la Torre... de la Torre no cuenta nada nadie. Los de la Concordia comen aquí y no dicen ni gracias.",
+    [("¿Qué pasa con la Torre?", 10020, AZUL), ("Volver", 10017, GRIS)])
+D[10020] = dialog(10020, "Gigi: La Torre de Valyria",
+    "§7§o(Remueve la olla con más fuerza de la necesaria)§r\n\n" + GI +
+    "La §bAlta Concordia§r guarda sus secretos como yo guardo la sal: bajo llave y sin dejar que nadie mire. Pero sus aprendices tienen frío como todos, y vienen a por caldo cuando nadie les ve.\n\n"
+    "Uno me dijo, temblando, que en la Torre hay salas donde los sellos zumban de noche. Que el zumbido se oye más fuerte cuando tiembla la plaza.\n\n"
+    "§7Le di doble ración. No por lo que contó, sino por cómo le temblaban las manos.",
     [("Volver", 10017, GRIS)])
 
-# ---------------- QUIQUE: cocinero de carnes, pescados y bocadillos ----------------
-D[10021] = dialog(10021, "Quique Dacosta · Cocinero del Gremio",
-    "§7§o(Quique da la vuelta a un filete en la plancha con un golpe de muñeca y te guiña un ojo)§r\n\n" + QU +
-    "¡Hombre! Otro valiente que viene con hambre. Aquí la plancha no se apaga nunca, amigo. Ni de día ni de noche.\n\n"
-    "§7¿Qué va a ser?",
-    [("🛒 Ver la tienda (carnes, pescados y bocadillos)", -3, ORO),
-     ("🥩 ¿Qué tienes en la plancha?", 10022, BLANCO),
-     ("¿Qué me recomiendas para un viaje largo?", 10023, VERDE),
-     ("¿Cómo acabaste cocinando para el Gremio?", 10024, MORADO),
-     ("Luego vuelvo.", -1, GRIS)],
-    sound="minecraft:block.fire.ambient")
-D[10022] = dialog(10022, "Quique: La plancha",
-    "§7§o(Señala la plancha con la espátula, orgulloso)§r\n\n" + QU +
-    "§6Filete con patatas§r, §6salmón a la plancha§r, §6pollo asado§r y §6huevos con beicon§r para los madrugadores.\n\n"
-    "Y para llevar, mis bocadillos: §6hamburguesa§r, §6bocadillo de pollo§r y §6wrap de cordero§r. Caben en la mochila y no se aplastan. Bueno... casi no se aplastan.\n\n"
-    "§7Precio de Gremio, como Dios manda.",
-    [("🛒 Ver la tienda", -3, ORO), ("Volver", 10021, GRIS)])
-D[10023] = dialog(10023, "Quique: Para el camino",
-    "§7§o(Cuenta con los dedos manchados de aceite)§r\n\n" + QU +
-    "Para un viaje largo: §fbocadillos§r, que no necesitan fuego. Para una mazmorra: §fplatos fuertes§r, que te llenan del todo antes de bajar. Y para una pelea con un coloso... llévate de todo. Y mucho.\n\n"
-    "§7Truco de cocinero: come antes de tener hambre. El que espera a tener hambre en mitad de un combate, no termina el combate.",
+# ================= QUIQUE DACOSTA · Despensero de raciones =================
+D[10021] = dialog(10021, "Quique Dacosta · Despensero del Gremio",
+    "§7§o(Quique carga dos sacos de harina a la vez, los suelta de golpe en el mostrador y resopla apartándose el pelo de la cara)§r\n\n" + QU +
+    "¡Otro! Hoy no paran. A ver, rápido: ¿pan, fiambre, raciones secas o algo dulce para engañar al estómago? Y si quieres cotilleo, el cotilleo es gratis... pero se escucha mientras compras.",
+    [("🥖 ¿Qué raciones me llevo para el camino?", 10022, BLANCO),
+     ("☠ Suéltalo, ¿qué se cuenta?", 10023, MORADO),
+     ("🛒 Pan y raciones (abrir tienda)", SHOP, VERDE),
+     ("Otro día, Quique.", -1, GRIS)],
+    sound="minecraft:item.bundle.drop_contents")
+D[10022] = dialog(10022, "Quique: Raciones para el camino",
+    "§7§o(Te va poniendo cosas en las manos mientras habla, sin esperar respuesta)§r\n\n" + QU +
+    "Pan: no falla. Fiambre: aguanta días. Algas secas: feas, pero no se pudren nunca. Y galletas, que en una cueva a oscuras una galleta vale más que una espada.\n\n"
+    "§6Edergart§r me obliga a apuntar cada ración en su libro. ¡Cada una! Si un día se pierde una galleta, me manda al tribunal.\n\n"
+    "§6Cynan§r me enseñó lo de la comida de emergencia: un bolsillo que no se toca. Nunca. Solo cuando ya no queda nada. §7\"Ese bolsillo te salva la vida\", dice. Y mira, él sigue vivo.",
+    [("☠ ¿Qué se cuenta?", 10023, MORADO), ("🛒 Abrir tienda", SHOP, VERDE), ("Volver", 10021, GRIS)])
+D[10023] = dialog(10023, "Quique: Lo que se cuenta",
+    "§7§o(Se inclina sobre el mostrador, encantado de tener público)§r\n\n" + QU +
+    "Pues mira: el carretero que nos trae la harina dice que vio §cballestas sin marca§r en el paso del norte. Gente seria, nada de bandidos. Dice que llevaban botas de la Corona. ¡Botas! Que se las vio él.\n\n"
+    "Y un aventurero borracho juró anoche que bajo la plaza hay una §5espada-cerrojo§r y que cada vez que tiembla el suelo, alguien de la Torre baja a mirarla de noche.\n\n"
+    "§7Y lo más raro... hay notas. Con un ojo dibujado. Un ojo sin párpado.",
+    [("¿Notas con un ojo?", 10024, ROJO), ("Volver", 10021, GRIS)])
+D[10024] = dialog(10024, "Quique: El ojo sin párpado",
+    "§7§o(De repente se pone serio y baja la voz de verdad)§r\n\n" + QU +
+    "Aparecen en los sacos de grano, entre las cajas de raciones, una vez dentro de una hogaza. Nadie las mete, nadie las ve llegar. Un papel, un §5ojo sin párpado§r, y nada más.\n\n"
+    "El Chef las quema todas. Gigi reza cuando encuentra una. Yo... yo las guardo. Tengo seis.\n\n"
+    "§7No se lo digas a nadie. Si Edergart se entera, me lo apunta en el libro.",
     [("Volver", 10021, GRIS)])
-D[10024] = dialog(10024, "Quique: Su historia",
-    "§7§o(Se ríe, sin dejar de cocinar)§r\n\n" + QU +
-    "Yo era aventurero, ¿sabes? Duré dos rutas. En la segunda, un esqueleto me dejó la pierna como un colador y pensé: \"Quique, tú vales más para la sartén que para la espada\".\n\n"
-    "Y aquí estoy. Ahora alimento a los que sí valen para la espada. §6Cada plato que sale de esta plancha es un aventurero que vuelve a casa§r. Eso también es luchar, a mi manera.",
-    [("Volver", 10021, GRIS)])
-
-# ---------------- CHEF: el jefe de cocina, sin tienda ----------------
-D[10025] = dialog(10025, "Chef Estufadus · Jefe de Cocina",
-    "§7§o(Un hombre corpulento con un gorro altísimo prueba una salsa, frunce el ceño, añade una pizca de algo y asiente satisfecho)§r\n\n" + CH +
-    "En mi cocina se habla poco y se cocina mucho. Si vienes a comprar, habla con Gigi o con Quique. Si vienes a aprender... eso es otra cosa.\n\n"
-    "§7Dime.",
-    [("👨‍🍳 ¿Cuál es el secreto de su cocina?", 10026, ORO),
-     ("🔥 ¿Es verdad lo de las especias del Nether?", 10027, ROJO),
-     ("¿Qué ingredientes busca el Gremio?", 10028, VERDE),
-     ("No le molesto más, Chef.", -1, GRIS)],
-    sound="minecraft:block.smoker.smoke")
-D[10026] = dialog(10026, "Chef: El secreto",
-    "§7§o(Deja la cuchara y te mira por primera vez a los ojos)§r\n\n" + CH +
-    "El secreto es que §6no hay secreto§r. Fuego paciente, ingredientes frescos y respeto por quien se lo va a comer.\n\n"
-    "Un aventurero se juega la vida ahí fuera. Lo mínimo que le debemos es que su última comida antes de salir sea digna de un rey.\n\n"
-    "§7Y que no sea la última, claro. Para eso cocinamos bien.",
-    [("Volver", 10025, GRIS)])
-D[10027] = dialog(10027, "Chef: Especias del Nether",
-    "§7§o(Gruñe, pero se le escapa media sonrisa)§r\n\n" + CH +
-    "Gigi habla demasiado.\n\n"
-    "Sí. En mi despensa hay hongos carmesí, pimienta de las ruinas del Nether y una sal que solo se encuentra junto a los ríos de lava. Con eso hago platos que te calientan por dentro durante horas.\n\n"
-    "§7Pero no se venden. Se ganan. Algún día, cuando alguien me traiga ingredientes que valgan la pena, cocinaré para él algo que no olvidará.",
-    [("¿Qué ingredientes busca el Gremio?", 10028, VERDE), ("Volver", 10025, GRIS)])
-D[10028] = dialog(10028, "Chef: Ingredientes",
-    "§7§o(Repasa una lista clavada en la pared con un cuchillo)§r\n\n" + CH +
-    "Carne fresca de las bestias del páramo. Pescado de las ruinas hundidas. Bayas de los bosques del norte. Y de vez en cuando, algo raro: frutos del §bAether§r, setas del §cNether§r, cosas del §5End§r...\n\n"
-    "Los aventureros que traen buenos ingredientes siempre comen mejor en esta casa.\n\n§7Tenlo en cuenta la próxima vez que salgas.",
-    [("Volver", 10025, GRIS)])
 
 for k, v in D.items():
     v = v.replace('"OptionType": 0, "Title": "🛒', '"OptionType": 3, "Title": "🛒').replace('"Dialog": -3,', '"Dialog": -1,')

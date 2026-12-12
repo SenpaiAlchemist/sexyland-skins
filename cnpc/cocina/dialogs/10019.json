@@ -1,13 +1,13 @@
 {
     "DialogId": 10019,
-    "DialogTitle": "Gigi: Comer bien",
-    "DialogText": "§7§o(Te señala con el cucharón, muy seria de repente)§r
+    "DialogTitle": "Gigi: Lo que cuentan los que vuelven",
+    "DialogText": "§7§o(Se seca las manos, despacio, mirando a la puerta)§r
 
-§d§lGigi Diamond:§r Porque una manzana te llena un rato, pero un §6buen guiso§r te sostiene toda la jornada. La comida elaborada te alimenta más, te dura más y te da fuerzas cuando la cosa se pone fea.
+§d§lGigi Diamond:§r Cuentan cosas que no me gustan. Que los peregrinos que vuelven de la Catedral traen §bAgua Bendita§r y no saben bien quién se la ha dado. Que alguien entre los cirios habla con voz dulce y responde a todo.
 
-He visto volver a aventureros con tres flechas en la espalda que solo aguantaron porque llevaban un estofado en la bolsa.
+Mi abuela decía que hay que desconfiar de §5la serpiente que ofrece respuestas§r. Las respuestas buenas cuestan; las gratis, se pagan después.
 
-§7Así que nada de salir con pan duro. Que luego me los traen en camilla.",
+§7Y de la Torre... de la Torre no cuenta nada nadie. Los de la Concordia comen aquí y no dicen ni gracias.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -66,12 +66,22 @@ He visto volver a aventureros con tres flechas en la espalda que solo aguantaron
         {
             "Option": {
                 "OptionType": 1,
+                "Title": "¿Qué pasa con la Torre?",
+                "Dialog": 10020,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
                 "Title": "Volver",
                 "Dialog": 10017,
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 0
+            "OptionSlot": 1
         }
     ],
     "ModRev": 18

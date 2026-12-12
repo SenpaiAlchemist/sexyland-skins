@@ -1,13 +1,13 @@
 {
     "DialogId": 10027,
-    "DialogTitle": "Chef: Especias del Nether",
-    "DialogText": "§7§o(Gruñe, pero se le escapa media sonrisa)§r
+    "DialogTitle": "Querricus: Lo que se oye entre fogones",
+    "DialogText": "§7§o(Baja la voz. Por primera vez, mira hacia la puerta)§r
 
-§c§lChef Estufadus:§r Gigi habla demasiado.
+§c§lQuerricus Estufadus:§r Las cocinas oyen más que los confesionarios. Los aventureros hablan con la boca llena.
 
-Sí. En mi despensa hay hongos carmesí, pimienta de las ruinas del Nether y una sal que solo se encuentra junto a los ríos de lava. Con eso hago platos que te calientan por dentro durante horas.
+Hablan de §cballestas sin marca§r en los caminos del norte. Hombres bien armados, bien pagados, sin escudo de ninguna casa. Y todos saben quién paga sin poner su nombre: §6la Corona§r.
 
-§7Pero no se venden. Se ganan. Algún día, cuando alguien me traiga ingredientes que valgan la pena, cocinaré para él algo que no olvidará.",
+Hablan de que bajo la plaza hay algo clavado. Una §5espada que no es espada, sino cerrojo§r. Y que cuando tiembla el suelo de Valdoria, lo que tiembla es lo que esa espada mantiene cerrado.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -66,10 +66,10 @@ Sí. En mi despensa hay hongos carmesí, pimienta de las ruinas del Nether y una
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "¿Qué ingredientes busca el Gremio?",
+                "Title": "¿Y los temblores?",
                 "Dialog": 10028,
                 "DialogCommand": "",
-                "DialogColor": 5635925
+                "DialogColor": 11141290
             },
             "OptionSlot": 0
         },

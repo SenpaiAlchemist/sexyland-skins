@@ -1,13 +1,11 @@
 {
     "DialogId": 10021,
-    "DialogTitle": "Quique Dacosta · Cocinero del Gremio",
-    "DialogText": "§7§o(Quique da la vuelta a un filete en la plancha con un golpe de muñeca y te guiña un ojo)§r
+    "DialogTitle": "Quique Dacosta · Despensero del Gremio",
+    "DialogText": "§7§o(Quique carga dos sacos de harina a la vez, los suelta de golpe en el mostrador y resopla apartándose el pelo de la cara)§r
 
-§6§lQuique Dacosta:§r ¡Hombre! Otro valiente que viene con hambre. Aquí la plancha no se apaga nunca, amigo. Ni de día ni de noche.
-
-§7¿Qué va a ser?",
+§6§lQuique Dacosta:§r ¡Otro! Hoy no paran. A ver, rápido: ¿pan, fiambre, raciones secas o algo dulce para engañar al estómago? Y si quieres cotilleo, el cotilleo es gratis... pero se escucha mientras compras.",
     "DialogQuest": -1,
-    "DialogSound": "minecraft:block.fire.ambient",
+    "DialogSound": "minecraft:item.bundle.drop_contents",
     "DialogCommand": "",
     "DialogDisableEsc": 0b,
     "DialogShowWheel": 0b,
@@ -63,29 +61,29 @@
     "Options": [
         {
             "Option": {
-                "OptionType": 3,
-                "Title": "🛒 Ver la tienda (carnes, pescados y bocadillos)",
-                "Dialog": -1,
+                "OptionType": 1,
+                "Title": "🥖 ¿Qué raciones me llevo para el camino?",
+                "Dialog": 10022,
                 "DialogCommand": "",
-                "DialogColor": 16766720
+                "DialogColor": 14737632
             },
             "OptionSlot": 0
         },
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "🥩 ¿Qué tienes en la plancha?",
-                "Dialog": 10022,
+                "Title": "☠ Suéltalo, ¿qué se cuenta?",
+                "Dialog": 10023,
                 "DialogCommand": "",
-                "DialogColor": 14737632
+                "DialogColor": 11141290
             },
             "OptionSlot": 1
         },
         {
             "Option": {
-                "OptionType": 1,
-                "Title": "¿Qué me recomiendas para un viaje largo?",
-                "Dialog": 10023,
+                "OptionType": 3,
+                "Title": "🛒 Pan y raciones (abrir tienda)",
+                "Dialog": -1,
                 "DialogCommand": "",
                 "DialogColor": 5635925
             },
@@ -93,23 +91,13 @@
         },
         {
             "Option": {
-                "OptionType": 1,
-                "Title": "¿Cómo acabaste cocinando para el Gremio?",
-                "Dialog": 10024,
-                "DialogCommand": "",
-                "DialogColor": 11141290
-            },
-            "OptionSlot": 3
-        },
-        {
-            "Option": {
                 "OptionType": 0,
-                "Title": "Luego vuelvo.",
+                "Title": "Otro día, Quique.",
                 "Dialog": -1,
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 4
+            "OptionSlot": 3
         }
     ],
     "ModRev": 18

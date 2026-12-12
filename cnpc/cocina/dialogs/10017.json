@@ -1,11 +1,9 @@
 {
     "DialogId": 10017,
-    "DialogTitle": "Gigi Diamond · Cocinera del Gremio",
-    "DialogText": "§7§o(Gigi se limpia las manos en el delantal y te sonríe por encima de una olla humeante)§r
+    "DialogTitle": "Gigi Diamond · Caldos y bebidas del Gremio",
+    "DialogText": "§7§o(Gigi aparta una olla del fuego con un trapo grueso, te mira de arriba abajo y frunce el ceño al ver tus manos)§r
 
-§d§lGigi Diamond:§r ¡Bienvenido a la cocina del Gremio, cielo! Aquí nadie sale a los caminos con el estómago vacío. Que los monstruos huelen el hambre, ¿sabes?
-
-§7¿Qué te pongo?",
+§d§lGigi Diamond:§r Tienes los dedos morados y ojeras de tres noches. Siéntate un momento antes de que te caigas. Aquí nadie sale al camino helado por dentro.",
     "DialogQuest": -1,
     "DialogSound": "minecraft:block.campfire.crackle",
     "DialogCommand": "",
@@ -63,29 +61,29 @@
     "Options": [
         {
             "Option": {
-                "OptionType": 3,
-                "Title": "🛒 Ver la tienda (guisos, sopas y postres)",
-                "Dialog": -1,
+                "OptionType": 1,
+                "Title": "🍲 ¿Qué me recomiendas para aguantar ahí fuera?",
+                "Dialog": 10018,
                 "DialogCommand": "",
-                "DialogColor": 16766720
+                "DialogColor": 14737632
             },
             "OptionSlot": 0
         },
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "🍲 ¿Qué cocinas hoy?",
-                "Dialog": 10018,
+                "Title": "☠ ¿Qué cuentan los que vuelven?",
+                "Dialog": 10019,
                 "DialogCommand": "",
-                "DialogColor": 14737632
+                "DialogColor": 11141290
             },
             "OptionSlot": 1
         },
         {
             "Option": {
-                "OptionType": 1,
-                "Title": "¿Por qué es tan importante comer bien antes de salir?",
-                "Dialog": 10019,
+                "OptionType": 3,
+                "Title": "🛒 Algo caliente, por favor (abrir tienda)",
+                "Dialog": -1,
                 "DialogCommand": "",
                 "DialogColor": 5635925
             },
@@ -93,23 +91,13 @@
         },
         {
             "Option": {
-                "OptionType": 1,
-                "Title": "¿Algún chisme de la cocina?",
-                "Dialog": 10020,
-                "DialogCommand": "",
-                "DialogColor": 11141290
-            },
-            "OptionSlot": 3
-        },
-        {
-            "Option": {
                 "OptionType": 0,
-                "Title": "Ahora no, gracias.",
+                "Title": "Estoy bien, gracias, Gigi.",
                 "Dialog": -1,
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 4
+            "OptionSlot": 3
         }
     ],
     "ModRev": 18
