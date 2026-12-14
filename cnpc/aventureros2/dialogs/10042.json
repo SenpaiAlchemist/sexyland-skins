@@ -1,0 +1,116 @@
+{
+    "DialogId": 10042,
+    "DialogTitle": "Bell · Aventurero",
+    "DialogText": "§7§o(Un muchacho de pelo blanco y ojos rojos da un respingo al verte, y luego sonríe con toda la cara)§r
+
+§f§lBell:§r ¡Ah! ¡Hola! P-perdona, no te había visto. Soy Bell. ¡Aventurero del Gremio! Bueno... desde hace poco.
+
+§7¿Puedo ayudarte en algo?",
+    "DialogQuest": -1,
+    "DialogSound": "minecraft:entity.rabbit.ambient",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⭐ ¿Por qué te hiciste aventurero?",
+                "Dialog": 10043,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🗡 He oído que alguien te salvó la vida",
+                "Dialog": 10044,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📈 Dicen que mejoras muy rápido",
+                "Dialog": 10045,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 ¿Tienes algún encargo para mí?",
+                "Dialog": 10046,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 0,
+                "Title": "¡Ánimo, Bell!",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 4
+        }
+    ],
+    "ModRev": 18
+}

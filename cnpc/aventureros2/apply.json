@@ -1,0 +1,145 @@
+[
+ {
+  "uuid": "9c53ae26-9864-4a91-a6bb-5081d12d5a00",
+  "name": "Jin-Woo",
+  "dialog": 10030,
+  "lines": [
+   "...",
+   "§8Levantaos.",
+   "Más fuerte. Aún no es suficiente.",
+   "§7*su sombra se mueve sola*"
+  ]
+ },
+ {
+  "uuid": "c7bd0867-7feb-4ea2-8b8c-38cc59e41180",
+  "name": "Naofumi",
+  "dialog": 10036,
+  "lines": [
+   "¿Y tú qué miras?",
+   "§aNo confío en nadie... salvo en mi escudo.",
+   "Ese precio es un robo.",
+   "Si vas a atacar, apunta a mí."
+  ]
+ },
+ {
+  "uuid": "787ee7c7-9d0c-4a96-a3f3-36598757c0de",
+  "name": "Bell",
+  "dialog": 10042,
+  "lines": [
+   "¡Hoy seré más fuerte que ayer!",
+   "§f¿L-la habéis visto pasar por aquí?",
+   "¡Un héroe nunca huye!... casi nunca.",
+   "*bosteza* Otra noche entrenando..."
+  ]
+ },
+ {
+  "uuid": "92a0fb60-83d2-41db-9f81-ed48cb53fd08",
+  "name": "Megumin",
+  "dialog": 10048,
+  "lines": [
+   "§c¡EXPLOSIÓN!",
+   "¡Mi magia no conoce rival!",
+   "*se tambalea* Creo que he gastado el maná del día...",
+   "¿Alguien ha visto una roca bonita?"
+  ]
+ },
+ {
+  "uuid": "6ad8df8d-badb-48cc-bb86-ad10d81bd993",
+  "name": "Gabimaru",
+  "dialog": 10054,
+  "lines": [
+   "Soy el Vacío.",
+   "§7...",
+   "Tengo que volver.",
+   "*mira al horizonte, en silencio*"
+  ]
+ },
+ {
+  "uuid": "9fe32e6d-5e3b-4bfa-9567-bd6cad76a2a0",
+  "name": "Asta",
+  "dialog": 10060,
+  "lines": [
+   "§6¡¡NO ME VOY A RENDIR!!",
+   "¡Seré Gran Maestre!",
+   "¡Mil flexiones más!",
+   "¡La magia no lo es todo!"
+  ]
+ },
+ {
+  "uuid": "fabdf920-767e-4fd9-954e-d7572bd4e949",
+  "name": "Yuji",
+  "dialog": 10066,
+  "lines": [
+   "¡Ayudaré a todos los que pueda!",
+   "§c...",
+   "¿Alguien quiere entrenar un rato?",
+   "*se toca la cara, nervioso*"
+  ]
+ },
+ {
+  "uuid": "3f809c57-5361-477a-817c-8659dbf31e10",
+  "name": "Satoru Gojō",
+  "dialog": 10072,
+  "lines": [
+   "§b¿Por qué te preocupas? Soy el más fuerte.",
+   "Qué aburrido es ganar siempre.",
+   "*se ajusta la venda, sonriendo*",
+   "¿Alguien ha traído dulces?"
+  ]
+ },
+ {
+  "uuid": "09bef4b9-027a-4568-a608-a85d1260eab3",
+  "name": "Toji",
+  "dialog": 10078,
+  "lines": [
+   "Págame primero.",
+   "§8Los magos se creen intocables.",
+   "*cuenta monedas en silencio*",
+   "Hoy no trabajo gratis."
+  ]
+ },
+ {
+  "uuid": "b79cbe2d-2e22-433f-85ec-786173940fdf",
+  "name": "Frieren",
+  "dialog": 10084,
+  "lines": [
+   "Ah. Un hechizo nuevo.",
+   "§aDiez años no son tanto tiempo...",
+   "*bosteza y sigue leyendo*",
+   "Los humanos pasáis muy rápido."
+  ]
+ },
+ {
+  "uuid": "d104eec4-fe98-4334-9039-78c528d55199",
+  "name": "Cid",
+  "dialog": 10090,
+  "lines": [
+   "Solo soy un aventurero normal.",
+   "§8Yo soy... la sombra.",
+   "*tropieza a propósito*",
+   "Muy sospechoso. Me encanta."
+  ]
+ },
+ {
+  "uuid": "eb9f2978-190a-43de-a081-c67ea990a379",
+  "name": "Guts",
+  "dialog": 10096,
+  "lines": [
+   "...",
+   "§4Que vengan. Todos.",
+   "La noche se acerca.",
+   "*afila la espada en silencio*"
+  ]
+ },
+ {
+  "uuid": "5e694020-c03c-46ff-9073-fb08f0bf6c77",
+  "name": "Archer",
+  "dialog": 10102,
+  "lines": [
+   "Mi cuerpo está hecho de espadas.",
+   "§c¿Salvar a todos? Qué ingenuo.",
+   "Esta salsa necesita menos sal.",
+   "*vigila el horizonte desde lejos*"
+  ]
+ }
+]
