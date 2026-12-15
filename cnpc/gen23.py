@@ -15,7 +15,8 @@ D[R] = dialog(R, "El Loco",
     "§7Siéntate o no te sientes. La tiza no espera a nadie.",
     [("📜 Háblame del Gremio", GREMIO, VERDE),
      ("👑 ¿Quién manda de verdad en Valdoria?", CASAS, ORO),
-     ("🌑 ¿Qué es eso que tiembla bajo la ciudad?", TIEMBLA, MORADO)],
+     ("🌑 ¿Qué es eso que tiembla bajo la ciudad?", TIEMBLA, MORADO),
+     ("🪶 ¿Qué haces aquí, en el margen?", 10149, BLANCO)],
     sound="minecraft:block.note_block.chime")
 
 D[GREMIO] = dialog(GREMIO, "El Loco: Monedas y cicatrices",

@@ -90,6 +90,16 @@
                 "DialogColor": 11141290
             },
             "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🪶 ¿Qué haces aquí, en el margen?",
+                "Dialog": 10149,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 3
         }
     ],
     "ModRev": 18
