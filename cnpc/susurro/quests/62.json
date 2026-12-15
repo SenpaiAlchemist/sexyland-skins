@@ -1,0 +1,115 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "numismatic-overhaul:gold_coin",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "numismatic-overhaul:silver_coin",
+                "Count": 30b
+            },
+            {
+                "Slot": 2b,
+                "id": "minecraft:golden_apple",
+                "Count": 2b
+            },
+            {
+                "Slot": 3b,
+                "id": "minecraft:written_book",
+                "Count": 1b,
+                "tag": {
+                    "title": "Informe de Incidencia",
+                    "author": "Edergart, Secretario del Gremio",
+                    "generation": 3,
+                    "resolved": 1b,
+                    "pages": [
+                        "[\"\", {\"text\": \"GREMIO DE\\nAVENTUREROS\\nDE VALDORIA\\n\\n\", \"color\": \"dark_aqua\", \"bold\": true}, {\"text\": \"Registro de Edergart.\\nInforme de Incidencia — Apunte al Margen.\", \"color\": \"dark_gray\", \"italic\": true}]",
+                        "[\"\", {\"text\": \"Encargo completado en las inmediaciones del Gremio, en los lindes de la ruta. Amenazas contenidas y muestras recogidas \", \"color\": \"black\"}, {\"text\": \"conforme a lo estipulado en el contrato\", \"color\": \"dark_green\", \"bold\": false}, {\"text\": \".\", \"color\": \"black\"}]",
+                        "[\"\", {\"text\": \"Observación administrativa:\\n\\n\", \"color\": \"dark_aqua\", \"bold\": true}, {\"text\": \"Se detectaron restos atípicos en el perímetro y la presencia errática de un individuo sin filiación conocido como \", \"color\": \"black\"}, {\"text\": \"El Loco\", \"color\": \"dark_gray\", \"bold\": true}, {\"text\": \".\", \"color\": \"black\"}]",
+                        "[\"\", {\"text\": \"(Añadido a lápiz en el margen inferior, con trazo irregular):\\n\\n\", \"color\": \"dark_gray\", \"italic\": true}, {\"text\": \"«La cera arde, la tinta se borra y el acero aguanta... hasta que la cerradura cede.»\", \"color\": \"dark_red\", \"bold\": false}]"
+                    ],
+                    "display": {
+                        "Name": "{\"text\": \"Informe de Incidencia — Apunte al Margen\", \"color\": \"dark_aqua\", \"bold\": true, \"italic\": false}",
+                        "Lore": [
+                            "{\"text\": \"Registro oficial de Edergart.\", \"color\": \"gray\", \"bold\": false, \"italic\": true}",
+                            "{\"text\": \"Alguien ha escrito algo a lápiz en el margen.\", \"color\": \"gray\", \"bold\": false, \"italic\": true}"
+                        ]
+                    },
+                    "Enchantments": [
+                        {
+                            "id": "minecraft:unbreaking",
+                            "lvl": 1s
+                        }
+                    ],
+                    "HideFlags": 1
+                }
+            }
+        ]
+    },
+    "CompleterNpc": "Edergart",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Revisa las muestras y el papel con ceño fruncido, anota el cierre en el libro y desliza la paga)§r
+
+§a§lEdergart:§r Bien. El perímetro está más limpio y el registro queda cerrado. Quédate con tu paga y este informe. §7Si de verdad hay algo agitándose bajo el suelo o detrás de las sombras de Valdoria, tarde o temprano nos tocará pisarlo más a fondo.",
+    "Text": "Lleva a Edergart, en el Gremio de Aventureros, 6 huesos como muestras de la zona y el papel chamuscado que guarda El Loco.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Lo Que Susurra en el Barro II: Las pruebas",
+    "QuestRepeat": 0,
+    "RewardExp": 1500,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 0b,
+    "IgnoreDamage": 0b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:bone",
+                "Count": 6b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:paper",
+                "Count": 1b,
+                "tag": {
+                    "display": {
+                        "Name": "{\"text\":\"Papel chamuscado\",\"color\":\"gray\",\"bold\":true,\"italic\":false}",
+                        "Lore": [
+                            "{\"text\":\"Una espada clavada en un aro, dibujada a tiza.\",\"color\":\"dark_gray\",\"italic\":true}",
+                            "{\"text\":\"Debajo hay un 32 escrito.\",\"color\":\"dark_gray\",\"italic\":true}"
+                        ]
+                    },
+                    "sexyland": {
+                        "nota_loco": 1b
+                    }
+                }
+            }
+        ]
+    }
+}

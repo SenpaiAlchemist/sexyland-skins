@@ -1,0 +1,59 @@
+{
+    "Type": 2,
+    "QuestCompletion": 1,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "numismatic-overhaul:silver_coin",
+                "Count": 15b
+            }
+        ]
+    },
+    "CompleterNpc": "",
+    "NextQuestId": 62,
+    "CompleteText": "§7§o(Los últimos cuerpos caen en el barro. Algo, muy hondo, parece removerse)§r
+
+§aPerímetro despejado.§r Ahora reúne §f6 huesos§r y busca §fun objeto o nota extraña§r por la zona. Habla con §8El Loco§r: suele rondar por allí.",
+    "Text": "Edergart quiere el perímetro de los lindes del Gremio y de la ruta despejado. Abate 6 zombis, 4 esqueletos y 2 arañas.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Lo Que Susurra en el Barro I: El perímetro",
+    "QuestRepeat": 0,
+    "RewardExp": 600,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 6,
+            "Slot": "Zombie"
+        },
+        {
+            "Value": 4,
+            "Slot": "Skeleton"
+        },
+        {
+            "Value": 2,
+            "Slot": "Spider"
+        }
+    ]
+}

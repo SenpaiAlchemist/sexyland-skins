@@ -1,0 +1,86 @@
+{
+    "DialogId": 10153,
+    "DialogTitle": "Edergart: El criterio del Gremio",
+    "DialogText": "§7§o(Deja la pluma a un lado y te mira con frialdad calculada)§r
+
+§a§lEdergart:§r Cuando la Corona aprieta, los señores miran hacia otro lado; cuando la Catedral habla, todo es pecado o milagro; y cuando La Alta Concordia calla, suele haber algún desastre mal tapado. §aNosotros cobramos por despejar el terreno y traer pruebas§r.
+
+Ah, y si te cruzas con ese desarrapado que llaman §8El Loco§r rondando por ahí, no te creas todo lo que balbucea... §7pero tampoco te fíes de que no haya visto nada.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Entendido. Vamos con el encargo.",
+                "Dialog": 10154,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 0,
+                "Title": "Lo tendré en cuenta. Hasta luego.",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}
