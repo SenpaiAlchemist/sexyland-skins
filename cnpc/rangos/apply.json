@@ -1,0 +1,182 @@
+[
+ {
+  "npc": "Bell Cranel",
+  "root": 10042,
+  "enc": 10046,
+  "giver": 10260,
+  "q": [
+   63,
+   64
+  ],
+  "min": 2,
+  "prueba": false
+ },
+ {
+  "npc": "Asta",
+  "root": 10060,
+  "enc": 10064,
+  "giver": 10261,
+  "q": [
+   65,
+   66
+  ],
+  "min": 2,
+  "prueba": false
+ },
+ {
+  "npc": "Natsu Dragneel",
+  "root": 10172,
+  "enc": 10176,
+  "giver": 10262,
+  "q": [
+   67,
+   68
+  ],
+  "min": 3,
+  "prueba": false
+ },
+ {
+  "npc": "Yuji Itadori",
+  "root": 10066,
+  "enc": 10070,
+  "giver": 10263,
+  "q": [
+   69,
+   70
+  ],
+  "min": 3,
+  "prueba": false
+ },
+ {
+  "npc": "Roronoa Zoro",
+  "root": 10246,
+  "enc": 10250,
+  "giver": 10264,
+  "q": [
+   71,
+   72
+  ],
+  "min": 4,
+  "prueba": false
+ },
+ {
+  "npc": "Naofumi Iwatani",
+  "root": 10036,
+  "enc": 10040,
+  "giver": 10265,
+  "q": [
+   73,
+   74
+  ],
+  "min": 4,
+  "prueba": false
+ },
+ {
+  "npc": "Frieren",
+  "root": 10084,
+  "enc": 10088,
+  "giver": 10266,
+  "q": [
+   75,
+   76
+  ],
+  "min": 5,
+  "prueba": false
+ },
+ {
+  "npc": "Rimuru Tempest",
+  "root": 10228,
+  "enc": 10232,
+  "giver": 10267,
+  "q": [
+   77,
+   78
+  ],
+  "min": 5,
+  "prueba": false
+ },
+ {
+  "npc": "Kakashi Hatake",
+  "root": 10222,
+  "enc": 10226,
+  "giver": 10268,
+  "q": [
+   79,
+   80
+  ],
+  "min": 6,
+  "prueba": false
+ },
+ {
+  "npc": "Toji Fushiguro",
+  "root": 10078,
+  "enc": 10082,
+  "giver": 10269,
+  "q": [
+   81,
+   82
+  ],
+  "min": 6,
+  "prueba": false
+ },
+ {
+  "npc": "Kenshin Himura",
+  "root": 10210,
+  "enc": 10214,
+  "giver": 10270,
+  "q": [
+   83,
+   84
+  ],
+  "min": 7,
+  "prueba": false
+ },
+ {
+  "npc": "Edward Elric",
+  "root": 10178,
+  "enc": 10182,
+  "giver": 10271,
+  "q": [
+   85,
+   86
+  ],
+  "min": 7,
+  "prueba": false
+ },
+ {
+  "npc": "Guts",
+  "root": 10096,
+  "enc": 10100,
+  "giver": 10272,
+  "q": [
+   87,
+   88
+  ],
+  "min": 7,
+  "prueba": true
+ },
+ {
+  "npc": "Meliodas",
+  "root": 10160,
+  "enc": 10164,
+  "giver": 10273,
+  "q": [
+   89,
+   90
+  ],
+  "min": 8,
+  "prueba": true
+ },
+ {
+  "npc": "Satoru Gojō",
+  "root": 10072,
+  "enc": 10076,
+  "giver": 10274,
+  "q": [
+   91,
+   92
+  ],
+  "min": 9,
+  "prueba": true
+ }
+]
