@@ -1,0 +1,64 @@
+{
+    "Type": 2,
+    "QuestCompletion": 1,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "numismatic-overhaul:silver_coin",
+                "Count": 20b
+            },
+            {
+                "Slot": 1b,
+                "id": "valoria:cleansing_vial",
+                "Count": 3b
+            }
+        ]
+    },
+    "CompleterNpc": "",
+    "NextQuestId": 59,
+    "CompleteText": "§7§o(Apuntas en el cuaderno de Senku la forma en que cayó cada criatura)§r
+
+§aReconocimiento completado.§r Vuelve a la sala secreta y habla con §aSenku§r para recibir la siguiente fase.",
+    "Text": "Senku Ishigami, guardián de la sala secreta del Gremio, necesita datos de Valoria. Cruza el portal y abate 8 goblins, 6 draugr y 4 arañas de madera sombría.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Expedición a Valoria I: Reconocimiento de campo",
+    "QuestRepeat": 0,
+    "RewardExp": 800,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 8,
+            "Slot": "Goblin"
+        },
+        {
+            "Value": 6,
+            "Slot": "Draugr"
+        },
+        {
+            "Value": 4,
+            "Slot": "Shadewood Spider"
+        }
+    ]
+}

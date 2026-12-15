@@ -1,0 +1,69 @@
+{
+    "Type": 2,
+    "QuestCompletion": 1,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "numismatic-overhaul:silver_coin",
+                "Count": 30b
+            },
+            {
+                "Slot": 1b,
+                "id": "valoria:cleansing_flask",
+                "Count": 2b
+            },
+            {
+                "Slot": 2b,
+                "id": "valoria:healing_flask",
+                "Count": 2b
+            }
+        ]
+    },
+    "CompleterNpc": "",
+    "NextQuestId": 60,
+    "CompleteText": "§7§o(El cuaderno ya casi no tiene páginas en blanco)§r
+
+§aMuestreo completado.§r Queda la última fase: §5el Nigromante§r. Senku te espera.",
+    "Text": "Senku quiere muestras del interior de Valoria. Abate 3 trolls, 4 vagabundos del pantano y 5 carroñeros.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Expedición a Valoria II: Muestreo profundo",
+    "QuestRepeat": 0,
+    "RewardExp": 1500,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 3,
+            "Slot": "Troll"
+        },
+        {
+            "Value": 4,
+            "Slot": "Swamp Wanderer"
+        },
+        {
+            "Value": 5,
+            "Slot": "Scavenger"
+        }
+    ]
+}

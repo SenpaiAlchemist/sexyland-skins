@@ -1,0 +1,98 @@
+{
+    "DialogId": 10112,
+    "DialogTitle": "Senku: La sala secreta",
+    "DialogText": "§7§o(Señala con la tiza el marco de piedra oscura que ocupa el fondo de la sala. Doce bloques. Un vacío en el centro que parece respirar)§r
+
+§a§lSenku:§r Esto no existe. Oficialmente. Fuera de esta sala, solo §6el Gran Maestre§r sabe que está aquí... y ahora tú.
+
+Ese marco es §5un portal a Valoria§r. Lo encontramos medio enterrado bajo los cimientos del Gremio y el Gran Maestre decidió que lo más seguro era no contárselo a nadie y ponerme a mí a vigilarlo. Un científico no presume. Un científico §fobserva§r.
+
+§7Si sales de aquí, no le cuentes a nadie dónde está la puerta. Ni siquiera a Edergart. Sobre todo a Edergart: lo apuntaría en el registro.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🌀 ¿Qué hay al otro lado?",
+                "Dialog": 10113,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Expedición a Valoria",
+                "Dialog": 10117,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10110,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 2
+        }
+    ],
+    "ModRev": 18
+}
