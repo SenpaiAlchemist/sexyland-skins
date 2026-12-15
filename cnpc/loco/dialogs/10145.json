@@ -3,7 +3,9 @@
     "DialogTitle": "El Loco: Lo que tiembla",
     "DialogText": "§7§o(Pega la oreja al suelo. Cierra los ojos. Se queda así tanto rato que empiezas a pensar que se ha dormido)§r
 
-§8§lEl Loco:§r §5Ahí está§r. ¿No lo oyes? Como una cuerda de laúd tensa debajo de la plaza. Alguien clavó un cerrojo muy grande en algo muy viejo, y el cerrojo §fse está cansando§r.
+§8§lEl Loco:§r §5Ahí está§r. ¿No lo oyes? Como una cuerda de laúd tensa debajo de la plaza. Alguien clavó una espada muy grande en algo muy viejo. No es acero, no es piedra: es algo que §faguanta la respiración§r. Mantiene cerrada una puerta que §5ya huele a humo§r.
+
+Lo que hay detrás no está muerto. §7Solo está mal sujeto.§r
 
 Los guardias dicen que son carros. Los sacerdotes, que son pecados. Los de la Torre, que son lecturas normales.
 
@@ -76,12 +78,22 @@ Los guardias dicen que son carros. Los sacerdotes, que son pecados. Los de la To
         {
             "Option": {
                 "OptionType": 1,
+                "Title": "☄ ¿Qué es lo que cayó?",
+                "Dialog": 10148,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
                 "Title": "📜 ¿Saben algo en el Gremio?",
                 "Dialog": 10141,
                 "DialogCommand": "",
                 "DialogColor": 5635925
             },
-            "OptionSlot": 1
+            "OptionSlot": 2
         },
         {
             "Option": {
@@ -91,7 +103,7 @@ Los guardias dicen que son carros. Los sacerdotes, que son pecados. Los de la To
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 2
+            "OptionSlot": 3
         }
     ],
     "ModRev": 18
