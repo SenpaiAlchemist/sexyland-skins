@@ -90,7 +90,7 @@ D[LUCIDO] = dialog(LUCIDO, "El Loco: Sin cascabeles",
 D[CIELO] = dialog(CIELO, "El Loco: El cielo roto",
     acc("Mira hacia arriba un largo rato, como si buscara una grieta entre las nubes") + LO +
     "Hubo un tiempo en que allí arriba se sentaban en círculo. §6El Cónclave§r. Todos de acuerdo, todos brillando. Hasta que uno dijo que no.\n\n"
-    "Y el círculo se partió. Y lo que se partió §fcayó§r. Unos dicen que cayó en el mar, otros que en el norte. Yo sé dónde cayó: §5justo donde ahora reza la gente los domingos, encima de una plaza muy bonita.§r\n\n"
+    "Y el círculo se partió. Y lo que se partió §fcayó§r. Unos dicen que cayó en el mar, otros que en el norte. Yo sé dónde cayó: §5justo debajo de una plaza muy bonita, por la que pasáis todos los días sin mirar al suelo.§r\n\n"
     "§7Por eso hay una espada clavada. No para matarlo. Para que no se levante.",
     [("🌑 ¿Y cuánto aguantará?", TIEMBLA, MORADO),
      ("🕯 ¿Cómo sabes tú todo eso?", LUCIDO, BLANCO),
