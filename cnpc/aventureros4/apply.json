@@ -1,0 +1,86 @@
+[
+ {
+  "uuid": "a8a38773-4480-4f08-9224-d2b4acc228ee",
+  "slug": "kenshin_himura",
+  "name": "Kenshin Himura",
+  "dialog": 10210,
+  "lines": [
+   "§7Oro... (。>﹏<。)",
+   "*barre el suelo con muchísimo cuidado*",
+   "Este humilde vagabundo no es nadie importante, eso es.",
+   "§cNo volveré a matar. Nunca."
+  ]
+ },
+ {
+  "uuid": "bc73033d-f8ea-40dc-9d4c-b9ded7dd98c9",
+  "slug": "yato",
+  "name": "Yato",
+  "dialog": 10216,
+  "lines": [
+   "§e¡DIOS DELIVERY! ¡5 monedas!",
+   "*pega otro cartel en la pared*",
+   "§7Un millón de fieles... solo me faltan novecientos noventa y nueve mil...",
+   "¡Soy un dios de verdad, que conste!"
+  ]
+ },
+ {
+  "uuid": "6a7e3a93-cba6-4e62-abdc-15499fdb192b",
+  "slug": "kakashi_hatake",
+  "name": "Kakashi Hatake",
+  "dialog": 10222,
+  "lines": [
+   "§7Yo.",
+   "*pasa una página de su libro naranja*",
+   "Perdón, había un gato negro en el camino.",
+   "§7Quien abandona a sus compañeros es peor que basura."
+  ]
+ },
+ {
+  "uuid": "050e7302-5e13-43a3-94af-b7d091d8f063",
+  "slug": "rimuru_tempest",
+  "name": "Rimuru Tempest",
+  "dialog": 10228,
+  "lines": [
+   "§b¡No soy un slime malo!",
+   "*rebota ligeramente sobre los talones*",
+   "§7Gran Sabia, ¿eso se puede comer?",
+   "Monstruos y humanos pueden vivir juntos."
+  ]
+ },
+ {
+  "uuid": "9ca4f9a6-80ff-467b-8ffe-1b757e6582dc",
+  "slug": "gintoki_sakata",
+  "name": "Gintoki Sakata",
+  "dialog": 10234,
+  "lines": [
+   "§f¿Leche de fresa? ¿Alguien tiene leche de fresa?",
+   "*se rasca la cabeza con cara de sueño*",
+   "§7Tres meses de alquiler... la casera me va a matar.",
+   "Mi alma es la que no se dobla."
+  ]
+ },
+ {
+  "uuid": "a23b12ca-8734-4274-8c0d-3ce20cb9721e",
+  "slug": "obito_uchiha",
+  "name": "Obito Uchiha",
+  "dialog": 10240,
+  "lines": [
+   "§7...",
+   "*desaparece un segundo en un remolino y vuelve a aparecer*",
+   "§5En este mundo, donde hay luz, hay sombra.",
+   "§7Ese libro naranja... qué asco."
+  ]
+ },
+ {
+  "uuid": "979206ec-d2a1-4c46-aaea-f01ed0eed5f9",
+  "slug": "roronoa_zoro",
+  "name": "Roronoa Zoro",
+  "dialog": 10246,
+  "lines": [
+   "§a¿Dónde está la salida? ...Vale, ya la encuentro yo.",
+   "*duerme de pie con los brazos cruzados*",
+   "§7Nada ha pasado.",
+   "Seré el mejor espadachín del mundo."
+  ]
+ }
+]
