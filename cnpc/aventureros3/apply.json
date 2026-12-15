@@ -1,0 +1,86 @@
+[
+ {
+  "uuid": "5a3d4bd6-4e3a-4833-944b-b1e9e9f3d30c",
+  "slug": "meliodas",
+  "name": "Meliodas",
+  "dialog": 10160,
+  "lines": [
+   "§6¡La primera ronda corre de mi cuenta! ...o de la tuya.",
+   "*limpia una jarra con mucho estilo*",
+   "§7¿Habéis visto a seis caballeros raros por ahí?",
+   "¡Ban, devuélveme esa cerveza!"
+  ]
+ },
+ {
+  "uuid": "60e37782-b338-4585-8524-b512d83e6d66",
+  "slug": "ban",
+  "name": "Ban",
+  "dialog": 10166,
+  "lines": [
+   "§c¡Eh, eso estaba sin vigilar! Ya no.",
+   "*bebe una jarra que no es suya*",
+   "§7Una más y me voy. Mentira.",
+   "¡Capitán, la cerveza está aguada otra vez!"
+  ]
+ },
+ {
+  "uuid": "dec1927f-8a74-483d-a3d7-01592b4b0f61",
+  "slug": "natsu_dragneel",
+  "name": "Natsu",
+  "dialog": 10172,
+  "lines": [
+   "§c¡Estoy que ardo!",
+   "*se come la llama de una antorcha*",
+   "§7Ugh... no me habléis de carros...",
+   "¡Igneel, ¿dónde te has metido?!"
+  ]
+ },
+ {
+  "uuid": "bf2324b3-458a-442d-bb5d-461c07f64ae9",
+  "slug": "edward_elric",
+  "name": "Edward Elric",
+  "dialog": 10178,
+  "lines": [
+   "§e¡NO SOY BAJITO!",
+   "Para obtener algo, hay que dar algo del mismo valor.",
+   "*dibuja un círculo de transmutación con tiza*",
+   "§7Al, ¿dónde te has metido?"
+  ]
+ },
+ {
+  "uuid": "075c3cea-0c54-42b7-bece-cbdc9f902f8e",
+  "slug": "ichigo_kurosaki",
+  "name": "Ichigo",
+  "dialog": 10184,
+  "lines": [
+   "§6...Tsk.",
+   "*mira fijamente un rincón vacío*",
+   "No me gusta pelear. Me gusta proteger.",
+   "§7Esa señora sigue ahí..."
+  ]
+ },
+ {
+  "uuid": "0bc3f872-6a95-497c-9cbc-277975446f88",
+  "slug": "qifrey",
+  "name": "Qifrey",
+  "dialog": 10190,
+  "lines": [
+   "§b*dibuja una mariposa de luz en el aire*",
+   "La magia está en el trazo.",
+   "§7Con paciencia, todo se aprende.",
+   "*se ajusta el sombrero y sonríe*"
+  ]
+ },
+ {
+  "uuid": "3f68e667-0e9d-4eed-912e-5343f2cbacdb",
+  "slug": "dante_sparda",
+  "name": "Dante",
+  "dialog": 10196,
+  "lines": [
+   "§4¡Jackpot!",
+   "*come tarta de fresas con los pies encima de la mesa*",
+   "§7Este trabajo me va a matar... de aburrimiento.",
+   "Cobro por adelantado, ¿eh?"
+  ]
+ }
+]
