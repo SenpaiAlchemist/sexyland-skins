@@ -95,6 +95,7 @@ Qd[119] = Qd[119].replace('"QuestCommand": ""', '"QuestCommand": "function sexyl
 for k, v in D.items(): open(f"{O}/dialogs/{k}.json", "w", encoding="utf-8").write(fmt(v))
 for k, v in Qd.items(): open(f"{O}/quests/{k}.json", "w", encoding="utf-8").write(fmt(v))
 open(O + "/hohenheim_premio.mcfunction", "w", encoding="utf-8").write("\n".join([
+ "power grant @s sexyland:umbral_conjuros",
  "learnSpell learn irons_spellbooks:portal",
  "learnSpell learn irons_spellbooks:pocket_dimension",
  "createScroll irons_spellbooks:portal 3",

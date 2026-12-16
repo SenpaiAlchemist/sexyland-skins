@@ -1,3 +1,4 @@
+power grant @s sexyland:umbral_conjuros
 learnSpell learn irons_spellbooks:portal
 learnSpell learn irons_spellbooks:pocket_dimension
 createScroll irons_spellbooks:portal 3
