@@ -41,7 +41,7 @@ D[10308] = dialog(10308, "Van Hohenheim: El Canciller",
 D[10307] = dialog(10307, "Van Hohenheim: Materia del vacío",
     acc("Abre el cuaderno por una página llena de círculos concéntricos y la gira hacia ti") + VH +
     "Primero, la materia. Para que un umbral no se cierre sobre tu cuerpo necesito anclarlo a cosas que ya viven entre dos lugares:\n\n"
-    "§e· 16 perlas de ender\n· 4 fragmentos de eco§7 (de las ciudades antiguas, bajo tierra, donde camina el Guardián)§e\n· 8 obsidianas llorosas\n· 16 fragmentos de amatista§r\n\n"
+    "§e· 16 perlas de ender\n· 4 fragmentos de eco§7 (de las ciudades antiguas, bajo tierra, donde camina el Guardián)§e\n· 8 obsidianas llorosas§r\n\n"
     "Tráemelo todo. §7Y no mueras por el camino: no sé devolver la vida. Nadie sabe.§r\n\n§e§lMisión aceptada:§r El Umbral entre Mundos",
     [("Lo conseguiré.", -1, VERDE)], quest=117, sound="minecraft:block.enchantment_table.use", avq=[(CANSTART, 117)])
 
@@ -71,12 +71,12 @@ D[10311] = dialog(10311, "Vaelen Thorne: Registro de umbrales",
 
 # ---- Misiones ----
 Qd[117] = quest(117, "El Umbral entre Mundos I: Materia del vacío", 0,
-    "Lleva a Van Hohenheim, en el Gremio de Valdoria, 16 perlas de ender, 4 fragmentos de eco, 8 obsidianas llorosas y 16 fragmentos de amatista.",
+    "Lleva a Van Hohenheim, en el Gremio de Valdoria, 16 perlas de ender, 4 fragmentos de eco y 8 obsidianas llorosas.",
     acc("Hohenheim apoya las palmas sobre la mesa. Sin círculo, sin tiza: la materia se funde en una esfera negra que flota y zumba") + VH +
     "Bien. El ancla está hecha. Ahora necesito su eco: la huella que dejan quienes viven entre dos mundos al morir.\n\n"
     "Abate a §e20 endermans§r... §cy al Guardián§r de las ciudades antiguas. Sé lo que te pido. Por eso te lo pido a ti.",
     [], 800, completer="Van Hohenheim", completion=0, nextq=118,
-    items=[item(0, "minecraft:ender_pearl", 16), item(1, "minecraft:echo_shard", 4), item(2, "minecraft:crying_obsidian", 8), item(3, "minecraft:amethyst_shard", 16)])
+    items=[item(0, "minecraft:ender_pearl", 16), item(1, "minecraft:echo_shard", 4), item(2, "minecraft:crying_obsidian", 8)])
 Qd[118] = quest(118, "El Umbral entre Mundos II: Los que caminan entre mundos", 2,
     "Abate a 20 endermans y a 1 Guardián (Warden) de las ciudades antiguas para capturar su eco.",
     acc("Cuando cae el último, la esfera de Hohenheim late en tu bolsa aunque está a leguas de ti. A su lado aparece una carta lacrada con un círculo rojo") + 

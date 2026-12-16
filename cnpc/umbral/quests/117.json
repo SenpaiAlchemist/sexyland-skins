@@ -21,7 +21,7 @@
 §6§lHohenheim:§r Bien. El ancla está hecha. Ahora necesito su eco: la huella que dejan quienes viven entre dos mundos al morir.
 
 Abate a §e20 endermans§r... §cy al Guardián§r de las ciudades antiguas. Sé lo que te pido. Por eso te lo pido a ti.",
-    "Text": "Lleva a Van Hohenheim, en el Gremio de Valdoria, 16 perlas de ender, 4 fragmentos de eco, 8 obsidianas llorosas y 16 fragmentos de amatista.",
+    "Text": "Lleva a Van Hohenheim, en el Gremio de Valdoria, 16 perlas de ender, 4 fragmentos de eco y 8 obsidianas llorosas.",
     "QuestMail": {
         "Subject": "",
         "MailQuest": -1,
@@ -58,11 +58,6 @@ Abate a §e20 endermans§r... §cy al Guardián§r de las ciudades antiguas. Sé
                 "Slot": 2b,
                 "id": "minecraft:crying_obsidian",
                 "Count": 8b
-            },
-            {
-                "Slot": 3b,
-                "id": "minecraft:amethyst_shard",
-                "Count": 16b
             }
         ]
     }
