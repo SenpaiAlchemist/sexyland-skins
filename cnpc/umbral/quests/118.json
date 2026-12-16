@@ -1,0 +1,66 @@
+{
+    "Type": 2,
+    "QuestCompletion": 1,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:paper",
+                "Count": 1b,
+                "tag": {
+                    "display": {
+                        "Name": "{\"text\": \"Carta sellada de Van Hohenheim\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+                        "Lore": [
+                            "{\"text\": \"Lacrada con un círculo de transmutación rojo.\", \"color\": \"gray\", \"bold\": false, \"italic\": true}",
+                            "{\"text\": \"Dirigida al Gran Canciller Vaelen Thorne.\", \"color\": \"gray\", \"bold\": false, \"italic\": true}"
+                        ]
+                    }
+                }
+            }
+        ]
+    },
+    "CompleterNpc": "",
+    "NextQuestId": 119,
+    "CompleteText": "§7§o(Cuando cae el último, la esfera de Hohenheim late en tu bolsa aunque está a leguas de ti. A su lado aparece una carta lacrada con un círculo rojo)§r
+
+§6El eco ha sido capturado.§r Lleva la §eCarta sellada de Van Hohenheim§r y §e1 moneda de oro§r al §5Gran Canciller Vaelen Thorne§r, en la Torre de La Alta Concordia.
+
+§6✦ Has recibido la Carta sellada de Van Hohenheim.",
+    "Text": "Abate a 20 endermans y a 1 Guardián (Warden) de las ciudades antiguas para capturar su eco.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Umbral entre Mundos II: Los que caminan entre mundos",
+    "QuestRepeat": 0,
+    "RewardExp": 1200,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 20,
+            "Slot": "Enderman"
+        },
+        {
+            "Value": 1,
+            "Slot": "Warden"
+        }
+    ]
+}

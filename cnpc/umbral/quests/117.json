@@ -1,0 +1,69 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Van Hohenheim",
+    "NextQuestId": 118,
+    "CompleteText": "§7§o(Hohenheim apoya las palmas sobre la mesa. Sin círculo, sin tiza: la materia se funde en una esfera negra que flota y zumba)§r
+
+§6§lHohenheim:§r Bien. El ancla está hecha. Ahora necesito su eco: la huella que dejan quienes viven entre dos mundos al morir.
+
+Abate a §e20 endermans§r... §cy al Guardián§r de las ciudades antiguas. Sé lo que te pido. Por eso te lo pido a ti.",
+    "Text": "Lleva a Van Hohenheim, en el Gremio de Valdoria, 16 perlas de ender, 4 fragmentos de eco, 8 obsidianas llorosas y 16 fragmentos de amatista.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Umbral entre Mundos I: Materia del vacío",
+    "QuestRepeat": 0,
+    "RewardExp": 800,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 1b,
+    "IgnoreDamage": 0b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:ender_pearl",
+                "Count": 16b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:echo_shard",
+                "Count": 4b
+            },
+            {
+                "Slot": 2b,
+                "id": "minecraft:crying_obsidian",
+                "Count": 8b
+            },
+            {
+                "Slot": 3b,
+                "id": "minecraft:amethyst_shard",
+                "Count": 16b
+            }
+        ]
+    }
+}

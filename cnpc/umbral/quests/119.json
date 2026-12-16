@@ -1,0 +1,71 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:hohenheim_premio",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Vaelen Thorne",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Vaelen rompe el lacre con una uña. Lee en silencio. Al terminar, moja la pluma en tinta violeta y escribe tu nombre en un libro que no habías visto nunca)§r
+
+§5§lGran Canciller Vaelen:§r «Registro de umbrales, entrada nueva». Que conste que no lo hago por él. Lo hago porque la ley lo permite... §7y porque prefiero saber dónde se abre cada portal de Eldoria.§r
+
+§5El pliegue se abre dentro de ti. Ahora sabes doblar el mundo.§r
+
+§6✦ Has aprendido: Portal y Dimensión de Bolsillo.§r
+§7Recibes además sus pergaminos, por si quieres inscribirlos en tu grimorio.",
+    "Text": "Entrega al Gran Canciller Vaelen Thorne, en la Torre de La Alta Concordia, la Carta sellada de Van Hohenheim y 1 moneda de oro como tasa de registro.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Umbral entre Mundos III: El sello del Canciller",
+    "QuestRepeat": 0,
+    "RewardExp": 2000,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 0b,
+    "IgnoreDamage": 0b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:paper",
+                "Count": 1b,
+                "tag": {
+                    "display": {
+                        "Name": "{\"text\": \"Carta sellada de Van Hohenheim\", \"color\": \"gold\", \"bold\": true, \"italic\": false}",
+                        "Lore": [
+                            "{\"text\": \"Lacrada con un círculo de transmutación rojo.\", \"color\": \"gray\", \"bold\": false, \"italic\": true}",
+                            "{\"text\": \"Dirigida al Gran Canciller Vaelen Thorne.\", \"color\": \"gray\", \"bold\": false, \"italic\": true}"
+                        ]
+                    }
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "numismatic-overhaul:gold_coin",
+                "Count": 1b
+            }
+        ]
+    }
+}
