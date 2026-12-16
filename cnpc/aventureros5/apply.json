@@ -1,0 +1,14 @@
+[
+ {
+  "uuid": "e8b1fea2-1c3c-47bf-b07e-5bf98265b92c",
+  "slug": "van_hohenheim",
+  "name": "Van Hohenheim",
+  "dialog": 10300,
+  "lines": [
+   "§7Edward ha crecido mucho... aunque él diga que no.",
+   "*habla en voz baja con alguien que no está ahí*",
+   "Toda la gente que hay dentro de mí tiene nombre.",
+   "§6El flujo de la tierra se está torciendo."
+  ]
+ }
+]
