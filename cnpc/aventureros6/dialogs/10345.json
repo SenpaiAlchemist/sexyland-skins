@@ -1,0 +1,135 @@
+{
+    "DialogId": 10345,
+    "DialogTitle": "Mash Burnedead: La declaración (intento nº 14)",
+    "DialogText": "§7§o(Asiente con mucha seriedad y saca una lista arrugada)§r
+
+§e§lMash:§r Lo he intentado catorce veces.
+
+§e1.§r Le llevé una flor. La arranqué con raíz y todo. Era un roble.
+§e2.§r Le escribí una carta. Solo ponía «hola». Me pareció suficiente.
+§e3.§r Hice quinientas sentadillas delante de su casa para que viera lo fuerte que soy. Se asustó.
+§e4 al 13.§r Me quedé callado delante de ella. Me pongo nervioso. Mis músculos no saben qué hacer.
+
+§7§o(Coge el plato con mucho cuidado, como si fuera de cristal)§r
+
+§e§lMash:§r §dEl intento catorce es este pastelito.§r Es lo más valioso que tengo. Si se lo doy, entenderá.
+
+§7Si no lo entiende, haré otro. Y otro. Hasta que lo entienda. No me rindo. Nunca me he rendido en nada.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💪 ¿Por qué entrenas tanto?",
+                "Dialog": 10341,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🪄 ¿Y el decreto de la Alta Concordia?",
+                "Dialog": 10342,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🍰 ¿Qué es eso de los pastelitos?",
+                "Dialog": 10343,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Para quién es el pastelito?",
+                "Dialog": 10344,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Qué opinas de los otros pretendientes?",
+                "Dialog": 10346,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10340,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

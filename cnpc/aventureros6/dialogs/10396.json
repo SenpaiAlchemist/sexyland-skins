@@ -1,0 +1,132 @@
+{
+    "DialogId": 10396,
+    "DialogTitle": "Elias Ainsworth: Celos",
+    "DialogText": "§7§o(Su sombra se alarga por el suelo y por un momento parece tener ramas y espinas. La sala se enfría)§r
+
+§8§lElias:§r El mago del castillo le regala estrellas. El chico del fuego azul le cocina. El fuerte le lleva pastelitos. El de la gravedad la mira de lejos. El del traje la estudia.
+
+§7§o(Las espinas vuelven a esconderse bajo el traje)§r
+
+§8§lElias:§r Silver dice que lo que siento ahora se llama celos. §cNo me gusta. Me hace querer ser mi forma verdadera.§r
+
+Pero he aprendido algo: §7Ushio no es un tesoro que se gana. Ella elige.§r Y si me elige a mí, a un monstruo de espinas... §dme pasaré otros mil años intentando merecerlo.§r
+
+Y si no... seguiré cuidando su bosque desde lejos. §7Eso me lo permite la lección número uno. Desde lejos. No toda la noche.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🌿 ¿Qué eres exactamente?",
+                "Dialog": 10391,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✨ ¿Qué diferencia hay entre magus y hechicero?",
+                "Dialog": 10392,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🌲 ¿Conoces los bosques de Eldoria?",
+                "Dialog": 10393,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Hablas de Ushio?",
+                "Dialog": 10394,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 ¿Qué estás aprendiendo sobre el amor?",
+                "Dialog": 10395,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10390,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

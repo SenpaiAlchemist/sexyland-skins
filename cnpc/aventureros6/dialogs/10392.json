@@ -1,0 +1,130 @@
+{
+    "DialogId": 10392,
+    "DialogTitle": "Elias Ainsworth: Magia y hechicería",
+    "DialogText": "§7§o(Levanta una mano. Del suelo brota una enredadera con flores pequeñas que se abren y se cierran como si respiraran)§r
+
+§8§lElias:§r Los §ehechiceros§r de la Torre de Valdoria obligan al mundo a obedecer. Usan su propio éter, círculos, fórmulas. Es eficaz. §7Un poco ruidoso.§r
+
+Un §2magus§r no obliga. Pide. Le pido al bosque que me preste su fuerza, a las hadas que me guíen, al viento que me lleve. §7Y a veces dicen que no.§r
+
+La Alta Concordia no sabía bien cómo clasificarme. El Gran Canciller Vaelen me dio una acreditación provisional y me pidió que no asustara a los niños.
+
+§8§lElias:§r §7Lo intento. Los niños se asustan igual. Los perros no. Los perros me quieren.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🌿 ¿Qué eres exactamente?",
+                "Dialog": 10391,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🌲 ¿Conoces los bosques de Eldoria?",
+                "Dialog": 10393,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Hablas de Ushio?",
+                "Dialog": 10394,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 ¿Qué estás aprendiendo sobre el amor?",
+                "Dialog": 10395,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Qué opinas de los demás que la cortejan?",
+                "Dialog": 10396,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10390,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

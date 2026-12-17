@@ -1,0 +1,134 @@
+{
+    "DialogId": 10386,
+    "DialogTitle": "Howl: La competencia",
+    "DialogText": "§7§o(Se mira las uñas con aire indiferente)§r
+
+§6§lHowl:§r ¿Rivales? ¡Qué palabra tan fea!
+
+§eEl chico de los pastelitos§r es adorable. Como un perrito enorme. §bEl de la gravedad§r se cree misterioso; yo lo inventé, querido. §9El del fuego azul§r cocina bien, lo admito, y tiene una cola muy expresiva.
+
+§2El del traje§r me sigue por las calles creyendo que no lo veo. Un día de estos le invitaré a té.
+
+§7§o(Se pone serio un segundo)§r
+
+§6§lHowl:§r Y §8el de los cuernos§r... ese es el único que me preocupa. Es antiguo. Más que yo. §7Y la mira como si ella fuera lo único que entiende del mundo.§r
+
+§6§lHowl:§r Bueno. Da igual. §dYo tengo un castillo que camina.§r Eso hay que tenerlo en cuenta.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏰 ¿Es tuyo ese castillo que camina?",
+                "Dialog": 10381,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔥 ¿Quién es Calcifer?",
+                "Dialog": 10382,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 ¿Y la ley de la Alta Concordia?",
+                "Dialog": 10383,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿De quién estás enamorado ahora?",
+                "Dialog": 10384,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "😱 ¿Qué pasa si te rechaza?",
+                "Dialog": 10385,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10380,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

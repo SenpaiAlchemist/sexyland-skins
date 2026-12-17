@@ -1,0 +1,132 @@
+{
+    "DialogId": 10376,
+    "DialogTitle": "Rin Okumura: El sueño de Rin",
+    "DialogText": "§7§o(Se pone de pie de un salto, con el puño en alto)§r
+
+§9§lRin:§r ¡Sí! Bueno, quiero ser §6paladín§r, el exorcista más fuerte, el que protege a todos. Dicen que el §6Dios Supremo§r elige a sus paladines él mismo, a dedo, en secreto.
+
+§7Imagina que el hijo de un demonio se convierte en el campeón de los cielos. Mi padre se moriría de rabia. Sería genial.§r
+
+§7§o(Se queda pensativo)§r
+
+§9§lRin:§r Aunque, si de verdad existe un paladín del Dios Supremo ahora mismo... ¿quién será? §7Seguro que es alguien que nadie se imagina.§r
+
+§9§lRin:§r §dYo solo quiero ser lo bastante fuerte para proteger a la gente que quiero. A Yukio. Al Gremio. A ella.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔥 ¿Por qué tienes cola?",
+                "Dialog": 10371,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⛪ ¿Quién te crió?",
+                "Dialog": 10372,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🍳 ¿Sabes cocinar?",
+                "Dialog": 10373,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Para quién cocinas?",
+                "Dialog": 10374,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Y qué vas a hacer?",
+                "Dialog": 10375,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10370,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

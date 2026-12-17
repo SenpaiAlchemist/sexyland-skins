@@ -1,0 +1,120 @@
+{
+    "DialogId": 10351,
+    "DialogTitle": "Lance Crown: Gravis",
+    "DialogText": "§7§o(Levanta dos dedos. El suelo bajo tus pies cruje y de repente pesas el doble)§r
+
+§b§lLance:§r §bMagia de gravedad.§r Controlo el peso de las cosas. Puedo hacer que una flecha caiga al suelo antes de salir del arco... o que un ogro no pueda levantarse.
+
+Las dos marcas de mi cara son de nacimiento. En la Torre de Valdoria dicen que solo una persona entre mil nace con dos líneas. §7Los de tres líneas son leyendas. Y los de cuatro... no se habla de ellos.§r
+
+§7§o(Baja los dedos. Vuelves a pesar lo normal)§r
+
+§b§lLance:§r Tengo mi acreditación de la Alta Concordia en regla, por si te lo preguntabas. §7No soy un aficionado.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📿 ¿Qué guardas en ese colgante?",
+                "Dialog": 10352,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Qué hay en el otro lado del colgante?",
+                "Dialog": 10353,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Y por qué no se lo dices?",
+                "Dialog": 10354,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Qué piensas de Mash?",
+                "Dialog": 10355,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10350,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 4
+        }
+    ],
+    "ModRev": 18
+}

@@ -1,0 +1,136 @@
+{
+    "DialogId": 10374,
+    "DialogTitle": "Rin Okumura: Ushio",
+    "DialogText": "§7§o(La cola se le pone de punta. Por un instante salen chispas azules de sus orejas)§r
+
+§9§lRin:§r ¡No cocino para nadie! ¡Cocino para mí! ¡Me gusta comer mucho!
+
+§7§o(Se rinde. Se deja caer en un banco)§r
+
+§9§lRin:§r ...Para §dUshio§r.
+
+Los elfos le tienen miedo a los demonios. Es normal, lo entiendo. Una vez, en el bosque, perdí el control y me salió el fuego azul delante de ella. Pensé que saldría corriendo, como todos.
+
+§7No corrió.§r Se acercó, me miró las llamas y dijo: «Son del color del cielo antes de amanecer. Son bonitas».
+
+§7§o(Se tapa la cara con las manos)§r
+
+§9§lRin:§r §d¡Nadie había dicho nunca que mis llamas fueran bonitas!§r ¡Desde entonces no puedo dejar de pensar en ella! ¡Me tiembla la cola! ¡Se me queman los guisos! ¡Es horrible! ¡Es genial!",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔥 ¿Por qué tienes cola?",
+                "Dialog": 10371,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⛪ ¿Quién te crió?",
+                "Dialog": 10372,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🍳 ¿Sabes cocinar?",
+                "Dialog": 10373,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Y qué vas a hacer?",
+                "Dialog": 10375,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✝ ¿Quieres ser paladín?",
+                "Dialog": 10376,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10370,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

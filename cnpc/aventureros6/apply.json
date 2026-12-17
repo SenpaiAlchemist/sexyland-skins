@@ -1,0 +1,92 @@
+[
+ {
+  "uuid": "8c3a4e1d-4fce-4453-ae1e-58e6208103e5",
+  "slug": "mash_burnedead",
+  "name": "Mash Burnedead",
+  "title": "Aventurero",
+  "dialog": 10340,
+  "lines": [
+   "§7*hace flexiones con un dedo*",
+   "Esto no es magia. Son músculos.",
+   "§dEste pastelito es para Ushio. No lo toques.",
+   "¿Ushio come pastelitos? ...Tiene que comerlos.",
+   "Intento número catorce. Esta vez sí.",
+   "§7Me pasa algo en el pecho cuando pienso en ella."
+  ]
+ },
+ {
+  "uuid": "b8e9241a-2b57-4b0b-bbc4-f92abbf2d054",
+  "slug": "lance_crown",
+  "name": "Lance Crown",
+  "title": "Aventurero",
+  "dialog": 10350,
+  "lines": [
+   "§7*las piedras flotan a su alrededor*",
+   "Todo lo hago por Anna.",
+   "§dNo estoy mirando hacia el bosque. Estoy vigilando.",
+   "Mash, deja de comer pastelitos delante de mí.",
+   "§7*abre el colgante, mira el otro lado y lo cierra rápido*",
+   "Si Howl le regala otra joya a Ushio, lo aplasto."
+  ]
+ },
+ {
+  "uuid": "111f4185-5a69-48b1-92a2-21c95dba2553",
+  "slug": "loid_forger",
+  "name": "Loid Forger",
+  "title": "Aventurero",
+  "dialog": 10360,
+  "lines": [
+   "§7*finge leer un libro mientras vigila la puerta*",
+   "Fase cuatro... esta vez funcionará.",
+   "§dPulso: 140. Ushio a la vista.",
+   "Un buen espía no se enamora. ...Un buen espía.",
+   "§7Anya me diría que estoy haciendo el ridículo.",
+   "Hace tiempo. ...No, eso ya lo dije."
+  ]
+ },
+ {
+  "uuid": "ab4a9e75-0f68-4f17-baf0-017bf1ba4333",
+  "slug": "rin_okumura",
+  "name": "Rin Okumura",
+  "title": "Aventurero",
+  "dialog": 10370,
+  "lines": [
+   "§7*la cola se mueve sola*",
+   "¡Has comido? ¡Toma, come!",
+   "§dSon del color del cielo antes de amanecer... dijo eso de mis llamas.",
+   "¡No es fuego, es... vapor! ¡Vapor azul!",
+   "Algún día le daré un puñetazo a mi padre.",
+   "§dUshio... ¿le gustarán las croquetas?"
+  ]
+ },
+ {
+  "uuid": "b53b523d-b4f0-4c68-a2b6-648f4541ec00",
+  "slug": "howl",
+  "name": "Howl",
+  "title": "Aventurero",
+  "dialog": 10380,
+  "lines": [
+   "§7*se mira en un espejo de mano*",
+   "¿Mi pelo está bien? Dime la verdad. No, miénteme.",
+   "§dUshio me quitó una hoja del pelo... y me robó lo que no tengo.",
+   "Calcifer, no te comas la manzana.",
+   "§7*suspira teatralmente*",
+   "Si me rechaza, me convierto en limo. Literal."
+  ]
+ },
+ {
+  "uuid": "7d287bf6-68b8-4034-9de1-0fe42c9c6644",
+  "slug": "elias_ainsworth",
+  "name": "Elias Ainsworth",
+  "title": "Aventurero",
+  "dialog": 10390,
+  "lines": [
+   "§7*las luces de sus ojos parpadean*",
+   "¿Te asusto? Suelo asustar.",
+   "§dCuando Ushio está cerca, hace calor aquí dentro.",
+   "Lección uno: no vigilar desde las sombras. ...Desde lejos sí.",
+   "Las hadas dicen que las flores se abren cuando ella canta.",
+   "§7*tiene musgo en los cuernos*"
+  ]
+ }
+]

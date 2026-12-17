@@ -1,0 +1,130 @@
+{
+    "DialogId": 10373,
+    "DialogTitle": "Rin Okumura: El cocinero del Gremio",
+    "DialogText": "§7§o(Se le ilumina la cara)§r
+
+§9§lRin:§r ¡Claro! En la iglesia cocinaba yo para todos. Pescado al horno, croquetas, guiso de setas del bosque, tortilla... §e¡y el mejor arroz con huevo de toda Eldoria!§r
+
+Los de la cocina del Gremio me dejan ayudar a veces. Bueno, me dejaban, hasta que me puse nervioso y la cola se me prendió con el fuego azul. §7Ahora me dejan pelar patatas. Desde fuera.§r
+
+§7§o(Se sonroja)§r
+
+§9§lRin:§r Pero ahora cocino en mi casa. §dPara una persona.§r Bueno, aún no lo sabe. Pero cocino para ella.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔥 ¿Por qué tienes cola?",
+                "Dialog": 10371,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⛪ ¿Quién te crió?",
+                "Dialog": 10372,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Para quién cocinas?",
+                "Dialog": 10374,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Y qué vas a hacer?",
+                "Dialog": 10375,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✝ ¿Quieres ser paladín?",
+                "Dialog": 10376,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10370,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

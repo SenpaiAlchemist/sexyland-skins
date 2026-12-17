@@ -1,0 +1,132 @@
+{
+    "DialogId": 10371,
+    "DialogTitle": "Rin Okumura: Hijo del abismo",
+    "DialogText": "§7§o(Se rasca la nuca. La cola se esconde detrás de su pierna)§r
+
+§9§lRin:§r Porque mi padre es un demonio. Y no uno cualquiera: §cel Señor del Abismo§r, el que gobierna el otro lado de los portales del Nether.
+
+Nací con su sangre. Si no fuera por esta espada, §6Kurikara§r, ya habría ardido por dentro. La espada sella mi parte de demonio. §cCuando la desenvaino...§r
+
+§7§o(La saca un palmo. Unas llamas azules le envuelven los brazos y el pelo. El aire se vuelve frío y caliente a la vez. Vuelve a envainarla)§r
+
+§9§lRin:§r ...pasa eso. §9Fuego azul.§r Quema demonios, quema maldiciones y, si no tengo cuidado, quema la cocina.
+
+§7La Alta Concordia me ha dado una acreditación especial. Bueno, «especial». Pone «portador de llama infernal, vigilar».§r",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⛪ ¿Quién te crió?",
+                "Dialog": 10372,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🍳 ¿Sabes cocinar?",
+                "Dialog": 10373,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Para quién cocinas?",
+                "Dialog": 10374,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Y qué vas a hacer?",
+                "Dialog": 10375,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✝ ¿Quieres ser paladín?",
+                "Dialog": 10376,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10370,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

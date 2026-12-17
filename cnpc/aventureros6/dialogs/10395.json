@@ -1,0 +1,133 @@
+{
+    "DialogId": 10395,
+    "DialogTitle": "Elias Ainsworth: Lecciones",
+    "DialogText": "§7§o(Saca un cuaderno pequeño, ridículo en sus manos gigantes, lleno de notas con letra torpe)§r
+
+§8§lElias:§r Estoy apuntando lo que aprendo, para no equivocarme.
+
+§e1.§r No se puede §cvigilar a alguien desde las sombras del bosque§r toda la noche para asegurarse de que está a salvo. Ruth dice que eso da miedo. Lo he dejado. §7Casi.§r
+§e2.§r No se le pueden regalar §chuesos de animales bonitos§r. Por lo visto no son bonitos para todo el mundo.
+§e3.§r Hay que §epreguntar§r qué quiere la otra persona. No decidir por ella.
+§e4.§r A Ushio le gustan las §dflores que solo se abren de noche§r. Yo sé dónde crecen.
+
+§7§o(Cierra el cuaderno)§r
+
+§8§lElias:§r §7Lindel dice que soy como un niño aprendiendo a andar. Puede ser. Pero quiero aprender bien. Por ella.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🌿 ¿Qué eres exactamente?",
+                "Dialog": 10391,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✨ ¿Qué diferencia hay entre magus y hechicero?",
+                "Dialog": 10392,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🌲 ¿Conoces los bosques de Eldoria?",
+                "Dialog": 10393,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Hablas de Ushio?",
+                "Dialog": 10394,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Qué opinas de los demás que la cortejan?",
+                "Dialog": 10396,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10390,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}
