@@ -1,0 +1,69 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "numismatic-overhaul:gold_coin",
+                "Count": 10b
+            }
+        ]
+    },
+    "CompleterNpc": "Senku Ishigami",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Senku examina el trofeo con una lupa durante un minuto entero. Luego se ríe, a carcajadas)§r
+
+§a§lSenku:§r ¡Lo sabía! El cristal no corrompió Valoria: §5lo usaron para corromperla§r. Alguien abrió una grieta desde §fnuestro§r lado. Diez mil millones por ciento seguro.
+
+Tu nombre se queda en la pizarra de los aciertos, Campeón en ciernes. §bGojō§r ya no puede negarte la última prueba.",
+    "Text": "Entrega a Senku Ishigami, en la sala oculta del Gremio, el trofeo del Cristal Maligno, 8 gemas de ámbar y 8 gemas de zafiro de Valoria.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Colapso Elemental III: Las Pruebas",
+    "QuestRepeat": 0,
+    "RewardExp": 10000,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 1b,
+    "IgnoreDamage": 0b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "valoria:wicked_crystal_boss_trophy",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "valoria:amber_gem",
+                "Count": 8b
+            },
+            {
+                "Slot": 2b,
+                "id": "valoria:sapphire_gem",
+                "Count": 8b
+            }
+        ]
+    }
+}

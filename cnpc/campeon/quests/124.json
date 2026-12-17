@@ -1,0 +1,54 @@
+{
+    "Type": 2,
+    "QuestCompletion": 1,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "",
+    "NextQuestId": 125,
+    "CompleteText": "§7§o(Cuando cae el último, la nihilidad del aire se aclara un instante, como si Valoria respirara por primera vez en siglos)§r
+
+§aEl corazón del Colapso ha caído.§r Lleva a §aSenku§r el §dtrofeo del Cristal Maligno§r, §d8 gemas de ámbar§r y §d8 gemas de zafiro§r.",
+    "Text": "La fuente de la corrupción está en lo más hondo de Valoria. Acaba con el Cristal Maligno, el Nigromante y el Devorador.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Colapso Elemental II: El Corazón Corrupto",
+    "QuestRepeat": 0,
+    "RewardExp": 5000,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 1,
+            "Slot": "Wicked Crystal"
+        },
+        {
+            "Value": 1,
+            "Slot": "Necromancer"
+        },
+        {
+            "Value": 1,
+            "Slot": "Devourer"
+        }
+    ]
+}

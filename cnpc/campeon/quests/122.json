@@ -1,0 +1,50 @@
+{
+    "Type": 1,
+    "QuestCompletion": 1,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "CompleteText": "§aHas encontrado la sala oculta.§r Escucha lo que tiene que decirte §aSenku Ishigami§r.",
+    "Text": "Guts te ha dejado un acertijo. Resuélvelo, encuentra la sala oculta del Gremio y habla con quien la guarda:
+
+«Bajo el techo de los que viven del barro, hay una sala que no figura en ningún registro.
+Allí el fuego arde verde y no calienta, las arañas tejen sobre libros que nadie lee
+y un muerto vigila sentado sin levantarse jamás.
+Quien la guarda no reza ni conjura: mide.
+Encuéntrala, y quien mide te dirá qué te falta para ser Campeón.»",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Camino del Campeón: El acertijo de Guts",
+    "QuestRepeat": 0,
+    "RewardExp": 1000,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Slot": 0,
+            "Value": 10330
+        }
+    ]
+}

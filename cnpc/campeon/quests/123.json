@@ -1,0 +1,54 @@
+{
+    "Type": 2,
+    "QuestCompletion": 1,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "",
+    "NextQuestId": 124,
+    "CompleteText": "§7§o(Los restos de los gólems están llenos de vetas negras, como raíces de algo que crecía dentro)§r
+
+§aGuardianes abatidos.§r Ahora ve al corazón del Colapso: §5Cristal Maligno, Nigromante y Devorador§r.",
+    "Text": "Senku necesita saber cómo se corrompieron los guardianes de Valoria. Abate al Gólem de la Naturaleza, al Gólem del Río y a 2 Trolls Corruptos.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Colapso Elemental I: Los Guardianes Rotos",
+    "QuestRepeat": 0,
+    "RewardExp": 3000,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 1,
+            "Slot": "Nature Golem"
+        },
+        {
+            "Value": 1,
+            "Slot": "River Golem"
+        },
+        {
+            "Value": 2,
+            "Slot": "Corrupted Troll"
+        }
+    ]
+}
