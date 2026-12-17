@@ -157,34 +157,34 @@ contrato(11, "Edward Elric", 10178, 7, ED,
 # ---------------- Pruebas de rango (8-10) ----------------
 GU = "§4§lGuts:§r "
 contrato(12, "Guts", 10096, 7, GU,
-  acc("Clava la espada en el suelo") + GU + "Edergart dice que quieres ser Azote de la Brecha. Bien. Ahí fuera hay grietas donde el mundo se rompe y salen cosas del End. Si vuelves de ahí, te lo ganas. Si no, no.",
-  GU + "Veinte endermans y seis shulkers. Conchas, frutos coralinos y ojos de ender. Y no me hagas ir a buscarte.",
-  ("La Brecha", "Lo Que Sale de las Grietas", "Prueba de rango (Azote de la Brecha): abate 20 endermans y 6 shulkers."),
-  [("Enderman", 20), ("Shulker", 6)], "§aHas sobrevivido a la Brecha.§r Lleva a §4Guts§r §e4 caparazones de shulker, 8 frutas coralinas y 6 ojos de ender§r.",
-  ("Los Restos", "Lleva a Guts 4 caparazones de shulker, 8 frutas coralinas y 6 ojos de ender."),
-  [it(0, "minecraft:shulker_shell", 4), it(1, "minecraft:chorus_fruit", 8), it(2, "minecraft:ender_eye", 6)],
+  acc("Clava la espada en el suelo. La hoja está mellada de mil batallas") + GU + "Edergart dice que quieres ser Azote de la Brecha. Ya has matado dragones y withers, ¿verdad? Bien. Eso lo hace cualquiera con suerte. Yo quiero ver si sobrevives a lo que se forjó en el fuego del Nether.",
+  GU + "§cIgnis§r, el caballero de las llamas, y la §cMonstruosidad de Netherita§r. Los dos. Tráeme netherita y varas de blaze como prueba. Y no me hagas ir a buscarte.",
+  ("La Brecha", "Los Forjados en Fuego", "Prueba de rango (Azote de la Brecha): abate a Ignis y a la Monstruosidad de Netherita."),
+  [("Ignis", 1), ("Netherite Monstrosity", 1)], "§aLos forjados en fuego han caído.§r Lleva a §4Guts§r §e2 lingotes de netherita y 16 varas de blaze§r.",
+  ("Los Restos", "Lleva a Guts 2 lingotes de netherita y 16 varas de blaze."),
+  [it(0, "minecraft:netherite_ingot", 2), it(1, "minecraft:blaze_rod", 16)],
   acc("Te mira de arriba abajo. Asiente una sola vez") + GU + "Has vuelto. Eso ya es más de lo que hacen la mayoría. Ve a ver a Edergart: ya puedes pedir el rango.",
-  [it(0, G, 5)], 4000, "minecraft:entity.wither.break_block", prueba=True)
+  [it(0, G, 8)], 8000, "minecraft:entity.wither.break_block", prueba=True)
 ME = "§6§lMeliodas:§r "
 contrato(13, "Meliodas", 10160, 8, ME,
-  acc("Deja la jarra en la barra. Por una vez no sonríe") + ME + "¿Capitán de Vanguardia? Un capitán abre paso cuando nadie más puede. Hay un Wither en el Nether que nadie se atreve a tocar. Tú lo vas a tocar.",
-  ME + "El Wither y veinte esqueletos marchitos de su séquito. Tráeme la estrella y varas de blaze. Y luego te invito a una cerveza. Mala, pero gratis.",
-  ("El Paso Imposible", "El Wither", "Prueba de rango (Capitán de Vanguardia): abate al Wither y 20 esqueletos marchitos."),
-  [("Wither", 1), ("Wither Skeleton", 20)], "§aEl Wither ha caído.§r Lleva a §6Meliodas§r §e1 estrella del Nether y 8 varas de blaze§r.",
-  ("El Trofeo de Vanguardia", "Lleva a Meliodas 1 estrella del Nether y 8 varas de blaze."),
-  [it(0, "minecraft:nether_star", 1), it(1, "minecraft:blaze_rod", 8)],
+  acc("Deja la jarra en la barra. Por una vez no sonríe") + ME + "¿Capitán de Vanguardia? Un capitán abre paso cuando nadie más puede. El Wither lo mata cualquier aventurero con prisa. Yo te pido tres monstruos que no salen en las canciones porque nadie volvió para cantarlas.",
+  ME + "§6El Heraldo§r, §6Maledictus§r y el §6Wither§r. Los tres. Tráeme dos estrellas del Nether y netherita. Y luego te invito a una cerveza. Mala, pero gratis.",
+  ("El Paso Imposible", "Los Tres Heraldos", "Prueba de rango (Capitán de Vanguardia): abate a The Harbinger, a Maledictus y al Wither."),
+  [("The Harbinger", 1), ("Maledictus", 1), ("Wither", 1)], "§aLos tres han caído.§r Lleva a §6Meliodas§r §e2 estrellas del Nether y 4 lingotes de netherita§r.",
+  ("El Trofeo de Vanguardia", "Lleva a Meliodas 2 estrellas del Nether y 4 lingotes de netherita."),
+  [it(0, "minecraft:nether_star", 2), it(1, "minecraft:netherite_ingot", 4)],
   acc("Vuelve a sonreír y te sirve una jarra") + ME + "Eso es un capitán. Bebe, que te la has ganado. Y luego ve a ver a Edergart.",
-  [it(0, G, 8)], 6000, "minecraft:ui.toast.challenge_complete", prueba=True)
+  [it(0, G, 15)], 12000, "minecraft:ui.toast.challenge_complete", prueba=True)
 GO = "§b§lGojō:§r "
 contrato(14, "Satoru Gojō", 10072, 9, GO,
-  acc("Se baja la venda. Sus ojos brillan como el cielo") + GO + "Campeón del Gremio, ¿eh? El último escalón antes del Gran Maestre. Para eso tienes que vencer a algo que de verdad reine. Al otro lado del End hay un dragón. Ve.",
-  GO + "El Dragón del End. Tráeme unas alas de élitro y aliento de dragón. Y no te preocupes, si mueres te recordaré. Un ratito.",
-  ("El Último Escalón", "El Dragón", "Prueba de rango (Campeón del Gremio): abate al Dragón del End."),
-  [("Ender Dragon", 1)], "§aEl Dragón del End ha caído.§r Lleva a §bSatoru Gojō§r §e1 élitro y 4 frascos de aliento de dragón§r.",
-  ("La Corona del End", "Lleva a Satoru Gojō 1 élitro y 4 frascos de aliento de dragón."),
-  [it(0, "minecraft:elytra", 1), it(1, "minecraft:dragon_breath", 4)],
+  acc("Se baja la venda. Sus ojos brillan como el cielo") + GO + "Campeón del Gremio, ¿eh? El último escalón antes del Gran Maestre. El dragón del End ya no te asusta, se te nota. Así que vamos con lo que de verdad reina en las profundidades y en el vacío.",
+  GO + "§bEl Leviatán§r del abismo, el §bGuardián del End§r y §bEscila§r. Los tres. Tráeme élitros, la cabeza de un dragón y una estrella del Nether. Y no te preocupes, si mueres te recordaré. Un ratito.",
+  ("El Último Escalón", "Los Señores del Abismo", "Prueba de rango (Campeón del Gremio): abate a The Leviathan, al Ender Guardian y a Scylla."),
+  [("The Leviathan", 1), ("Ender Guardian", 1), ("Scylla", 1)], "§aLos señores del abismo han caído.§r Lleva a §bSatoru Gojō§r §e1 élitro, 1 cabeza de dragón y 1 estrella del Nether§r.",
+  ("La Corona del Abismo", "Lleva a Satoru Gojō 1 élitro, 1 cabeza de dragón y 1 estrella del Nether."),
+  [it(0, "minecraft:elytra", 1), it(1, "minecraft:dragon_head", 1), it(2, "minecraft:nether_star", 1)],
   acc("Aplaude despacio, sonriendo") + GO + "Vale, eso sí ha sido impresionante. Casi tanto como yo. Ve a ver a Edergart, Campeón.",
-  [it(0, G, 12)], 9000, "minecraft:entity.ender_dragon.death", prueba=True)
+  [it(0, G, 25)], 20000, "minecraft:entity.ender_dragon.death", prueba=True)
 
 # ---------------- Edergart: rangos (los resultados los decide el script) ----------------
 EG = "§6§lEdergart:§r "
