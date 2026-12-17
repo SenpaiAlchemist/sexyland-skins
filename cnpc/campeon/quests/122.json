@@ -43,8 +43,8 @@ Encuéntrala, y quien mide te dirá qué te falta para ser Campeón.»",
     "ModRev": 18,
     "QuestDialogs": [
         {
-            "Slot": 0,
-            "Value": 10330
+            "Integer": 10330,
+            "Slot": 0
         }
     ]
 }

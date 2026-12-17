@@ -49,7 +49,7 @@ Qd[122] = quest(122, "El Camino del Campeón: El acertijo de Guts", 1,
     "Guts te ha dejado un acertijo. Resuélvelo, encuentra la sala oculta del Gremio y habla con quien la guarda:\n\n" + ACERTIJO,
     "§aHas encontrado la sala oculta.§r Escucha lo que tiene que decirte §aSenku Ishigami§r.",
     [], 1000, completion=1)
-Qd[122] = Qd[122].replace('"ModRev": 18', '"ModRev": 18, "QuestDialogs": [ { "Slot": 0, "Value": 10330 } ]', 1)
+Qd[122] = Qd[122].replace('"ModRev": 18', '"ModRev": 18, "QuestDialogs": [ { "Integer": 10330, "Slot": 0 } ]', 1)
 Qd[123] = quest(123, "El Colapso Elemental I: Los Guardianes Rotos", 2,
     "Senku necesita saber cómo se corrompieron los guardianes de Valoria. Abate al Gólem de la Naturaleza, al Gólem del Río y a 2 Trolls Corruptos.",
     acc("Los restos de los gólems están llenos de vetas negras, como raíces de algo que crecía dentro") + "§aGuardianes abatidos.§r Ahora ve al corazón del Colapso: §5Cristal Maligno, Nigromante y Devorador§r.",
