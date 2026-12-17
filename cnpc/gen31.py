@@ -8,6 +8,10 @@ O = OUT + "/archivo1"; os.makedirs(O + "/dialogs", exist_ok=True); os.makedirs(O
 D = {}; Qd = {}
 def acc(t): return "§7§o(" + t + ")§r\n\n"
 ED = "§6§lEdergart:§r "
+def campeon(dtxt, tipo, val):
+    # segundo marcador: sl_rango (tipo 2 BIGGER / 0 SMALLER)
+    return dtxt.replace('"AvailabilityScoreboard2Objective": "", "AvailabilityScoreboard2Type": 0, "AvailabilityScoreboard2Value": 0',
+                        '"AvailabilityScoreboard2Objective": "sl_rango", "AvailabilityScoreboard2Type": %d, "AvailabilityScoreboard2Value": %d' % (tipo, val), 1)
 def solo_archivo(dtxt):
     return dtxt.replace('"AvailabilityScoreboardObjective": "", "AvailabilityScoreboardType": 0, "AvailabilityScoreboardValue": 0',
                         '"AvailabilityScoreboardObjective": "sl_archivo", "AvailabilityScoreboardType": 2, "AvailabilityScoreboardValue": 0', 1)
@@ -28,8 +32,9 @@ D[10320] = solo_archivo(dialog(10320, "Edergart: La hoja del Archivo",
     "¿Quién te ha hablado de eso? No. No me lo digas. Si lo sabes, es porque alguien quiso que lo supieras, y prefiero no saber quién.\n\n"
     "Sí. El Gremio guarda una hoja. La heredé de mi predecesor junto con el registro, y él de la suya. Nadie la ha leído entera. "
     "§7Yo tampoco... o eso le digo a todo el mundo.§r\n\n"
-    "No se la doy a cualquiera que pregunte. Tendrás que ganártela.",
+    "No se la doy a cualquiera que pregunte. Solo a un §6§lCampeón del Gremio§r, y aun así tendrá que ganársela.\n\n§8[Requiere rango: §eCampeón del Gremio§8]§r",
     [("⚔ Decidme qué tengo que hacer.", 10321, VERDE),
+     ("⚔ Decidme qué tengo que hacer.", 10323, GRIS),
      ("¿Por qué la guarda el Gremio?", 10322, AZUL),
      ("Volver", 9330, GRIS)], sound="minecraft:block.chest.locked"))
 D[10322] = solo_archivo(dialog(10322, "Edergart: Por qué el Gremio",
@@ -38,13 +43,18 @@ D[10322] = solo_archivo(dialog(10322, "Edergart: Por qué el Gremio",
     "Nadie busca papeles viejos debajo de un registro de contratos.\n\n"
     "§7Y porque quien me la dio me hizo jurar que solo la entregaría a alguien que no la quisiera para sí mismo. Demuéstrame que eres ese alguien.",
     [("Entendido. ¿Qué debo hacer?", 10321, VERDE), ("Volver", 10320, GRIS)]))
-D[10321] = solo_archivo(dialog(10321, "Edergart: Los que asaltan los caminos",
+D[10321] = campeon(solo_archivo(dialog(10321, "Edergart: Los que asaltan los caminos",
     acc("Saca un contrato sin sello y lo desliza bajo tu mano, sin soltarlo del todo") + ED +
     "Los caminos del norte están llenos de asaltantes con ballestas sin marca de herrero. Cynan cree que alguien los arma. Yo sé que tiene razón.\n\n"
     "Abate a §e12 saqueadores§r y §e4 vindicadores§r. Después tráeme §e4 ballestas§r de las suyas y §e2 estandartes§r de sus capitanes, "
     "para que pueda comprobar de dónde salen. Y §e1 moneda de oro§r: el Gremio no regala ni sus secretos.\n\n"
     "Cuando vuelvas, la hoja será tuya. §7Y nunca me la viste dar.§r\n\n§e§lMisión aceptada:§r El Precio del Plomo",
-    [("Volveré con las pruebas.", -1, VERDE)], quest=120, sound="minecraft:item.book.page_turn", avq=[(CANSTART, 120)]))
+    [("Volveré con las pruebas.", -1, VERDE)], quest=120, sound="minecraft:item.book.page_turn", avq=[(CANSTART, 120)])), 2, 9)
+D[10323] = campeon(solo_archivo(dialog(10323, "Edergart: Aún no",
+    acc("Niega con la cabeza y vuelve a coger la pluma") + ED +
+    "Todavía no. Esa hoja solo la recibe un §6§lCampeón del Gremio§r. Es el rango más alto que este mostrador puede dar, y no pienso saltarme la regla ni por ti.\n\n"
+    "§7Sube de rango. Cumple contratos. Supera las pruebas de Guts, Meliodas y Gojō. Cuando lleves el título de Campeón, vuelve y hablaremos.",
+    [("Volveré cuando sea Campeón.", -1, GRIS), ("Volver", 9330, GRIS)])), 0, 10)
 
 # ---- Misiones ----
 Qd[120] = quest(120, "El Precio del Plomo I: Los asaltantes del norte", 2,

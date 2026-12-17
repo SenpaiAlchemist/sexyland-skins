@@ -7,7 +7,9 @@
 
 Sí. El Gremio guarda una hoja. La heredé de mi predecesor junto con el registro, y él de la suya. Nadie la ha leído entera. §7Yo tampoco... o eso le digo a todo el mundo.§r
 
-No se la doy a cualquiera que pregunte. Tendrás que ganártela.",
+No se la doy a cualquiera que pregunte. Solo a un §6§lCampeón del Gremio§r, y aun así tendrá que ganársela.
+
+§8[Requiere rango: §eCampeón del Gremio§8]§r",
     "DialogQuest": -1,
     "DialogSound": "minecraft:block.chest.locked",
     "DialogCommand": "",
@@ -76,12 +78,22 @@ No se la doy a cualquiera que pregunte. Tendrás que ganártela.",
         {
             "Option": {
                 "OptionType": 1,
+                "Title": "⚔ Decidme qué tengo que hacer.",
+                "Dialog": 10323,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
                 "Title": "¿Por qué la guarda el Gremio?",
                 "Dialog": 10322,
                 "DialogCommand": "",
                 "DialogColor": 5636095
             },
-            "OptionSlot": 1
+            "OptionSlot": 2
         },
         {
             "Option": {
@@ -91,7 +103,7 @@ No se la doy a cualquiera que pregunte. Tendrás que ganártela.",
                 "DialogCommand": "",
                 "DialogColor": 11184810
             },
-            "OptionSlot": 2
+            "OptionSlot": 3
         }
     ],
     "ModRev": 18
