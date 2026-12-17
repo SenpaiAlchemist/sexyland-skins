@@ -183,36 +183,52 @@ function slBestiario() {
   return libros;
 }
 
-// ---------------- ejecucion ----------------
-var __done = false;
+// ---------------- ejecucion por partes: una estanteria cada 10 ticks ----------------
+var B = { fase: 0, unicos: [], npcs: [], huecos: [], h: 0, u: 0, r: 0, paso: 1, nExp: 0, log: [], t0: 0, max: 0 };
+function slFlush() { var F = Java.type("java.nio.file.Files"), P = Java.type("java.nio.file.Paths"), St = Java.type("java.lang.String"); F.write(P.get("sl_probe_x.txt"), new St(B.log.join("\n")).getBytes("UTF-8")); }
+function slSiguiente() {
+  // devuelve el siguiente libro: unicos repartidos, el resto relleno
+  var restantes = B.huecos.length - B.h, quedan = B.total - B.u;
+  if (B.u < B.total && (B.h % B.paso == 0 || restantes <= quedan)) {
+    var k = B.u++;
+    if (k < B.unicos.length) return B.unicos[k];
+    var npc = B.npcs[k - B.unicos.length]; B.nExp++; return slExpediente(npc);
+  }
+  var rr = (B.r++) % 4, L = rr == 0 ? LORE[6] : (rr == 1 ? LORE[1] : (rr == 2 ? LORE[0] : LORE[2]));
+  return slLibro(L.t, L.a, L.p);
+}
+var __n = 0;
 function tick(e) {
-  if (__done) return; __done = true; var o = [];
+  if (B.fase == 9) return;
+  var T = java.lang.System.nanoTime() / 1e6;
   try {
-    var w = e.npc.getWorld(), lv = w.getMCLevel(), BP = Java.type("net.minecraft.core.BlockPos");
-    var unicos = [], i;
-    for (i = 0; i < LORE.length; i++) if (LORE[i].t != "Manual del Recluta") unicos.push(slLibro(LORE[i].t, LORE[i].a, LORE[i].p));
-    for (i = 0; i < JUGADORES.length; i++) unicos.push(slLibro(JUGADORES[i].t, JUGADORES[i].a, JUGADORES[i].p));
-    var npcs = w.getAllEntities(2), nExp = 0, vistos = {};
-    var lista = []; for (i = 0; i < npcs.length; i++) { try { var nn = npcs[i]; if (/aventur/i.test("" + nn.getDisplay().getTitle()) && !vistos["" + nn.getDisplay().getName()]) { vistos["" + nn.getDisplay().getName()] = 1; lista.push(nn); } } catch (x) { } }
-    lista.sort(function (a, b) { return ("" + a.getDisplay().getName()) < ("" + b.getDisplay().getName()) ? -1 : 1; });
-    for (i = 0; i < lista.length; i++) { try { unicos.push(slExpediente(lista[i])); nExp++; } catch (x) { o.push("exp err " + lista[i].getDisplay().getName() + ": " + x); } }
-    var reg = slRegistroContratos(), bes = slBestiario();
-    for (i = 0; i < reg.length; i++) unicos.push(reg[i]);
-    for (i = 0; i < bes.length; i++) unicos.push(bes[i]);
-    var manual = LORE[6];
-    // repartir: 180 huecos, unicos primero, intercalados; resto con manuales y copias del reglamento y la cronica
-    var huecos = [];
-    for (var y = SL_Y1; y >= SL_Y0; y--) for (var x = SL_X0; x <= SL_X1; x++) for (var s = 0; s < 6; s++) huecos.push([x, y, s]);
-    var relleno = [function () { return slLibro(manual.t, manual.a, manual.p); }, function () { return slLibro(LORE[1].t, LORE[1].a, LORE[1].p); }, function () { return slLibro(LORE[0].t, LORE[0].a, LORE[0].p); }, function () { return slLibro(LORE[2].t, LORE[2].a, LORE[2].p); }];
-    var puestos = 0, u = 0, r = 0, paso = Math.max(1, Math.floor(huecos.length / Math.max(1, unicos.length)));
-    for (var h = 0; h < huecos.length; h++) {
-      var st = (u < unicos.length && (h % paso == 0 || huecos.length - h <= unicos.length - u)) ? unicos[u++] : relleno[(r++) % relleno.length]();
-      var be = lv.m_7702_(new BP(huecos[h][0], huecos[h][1], SL_Z));
-      if (be == null) { o.push("sin estanteria en " + huecos[h]); continue; }
-      be.m_6836_(huecos[h][2], st); puestos++;
+    if (B.fase == 0) {
+      B.fase = 1;
+      var w = e.npc.getWorld(), i;
+      for (i = 0; i < LORE.length; i++) if (LORE[i].t != "Manual del Recluta") B.unicos.push(slLibro(LORE[i].t, LORE[i].a, LORE[i].p));
+      for (i = 0; i < JUGADORES.length; i++) B.unicos.push(slLibro(JUGADORES[i].t, JUGADORES[i].a, JUGADORES[i].p));
+      var reg = slRegistroContratos(), bes = slBestiario();
+      for (i = 0; i < reg.length; i++) B.unicos.push(reg[i]);
+      for (i = 0; i < bes.length; i++) B.unicos.push(bes[i]);
+      var ents = w.getAllEntities(2), vistos = {};
+      for (i = 0; i < ents.length; i++) { try { var nn = ents[i], nm = "" + nn.getDisplay().getName(); if (/aventur/i.test("" + nn.getDisplay().getTitle()) && !vistos[nm]) { vistos[nm] = 1; B.npcs.push(nn); } } catch (x) { } }
+      B.npcs.sort(function (a, b) { var x = "" + a.getDisplay().getName(), y = "" + b.getDisplay().getName(); return x < y ? -1 : (x > y ? 1 : 0); });
+      for (var y = SL_Y1; y >= SL_Y0; y--) for (var x = SL_X0; x <= SL_X1; x++) for (var s = 0; s < 6; s++) B.huecos.push([x, y, s]);
+      B.total = B.unicos.length + B.npcs.length;
+      B.paso = Math.max(1, Math.floor(B.huecos.length / Math.max(1, B.total)));
+      B.log.push("preparado: lore+jugadores+registro+bestiario=" + B.unicos.length + " aventureros NPC=" + B.npcs.length + " registro=" + reg.length + " bestiario=" + bes.length + " (" + Math.round(java.lang.System.nanoTime() / 1e6 - T) + "ms)");
+      slFlush(); return;
     }
-    o.push("unicos=" + unicos.length + " (expedientes NPC=" + nExp + ", registro=" + reg.length + ", bestiario=" + bes.length + ") colocados=" + puestos + " unicos usados=" + u);
-  } catch (x) { o.push("ERR " + x); }
-  var F = Java.type("java.nio.file.Files"), P = Java.type("java.nio.file.Paths"), St = Java.type("java.lang.String");
-  F.write(P.get("sl_probe_x.txt"), new St(o.join("\n")).getBytes("UTF-8"));
+    if ((++__n) % 10 != 0) return;
+    var lv = e.npc.getWorld().getMCLevel(), BP = Java.type("net.minecraft.core.BlockPos");
+    var h0 = B.h;
+    for (var k = 0; k < 6 && B.h < B.huecos.length; k++) {
+      var hu = B.huecos[B.h]; var st = slSiguiente(); B.h++;
+      var be = lv.m_7702_(new BP(hu[0], hu[1], SL_Z));
+      if (be == null) { B.log.push("sin estanteria en " + hu); continue; }
+      be.m_6836_(hu[2], st);
+    }
+    var ms = Math.round(java.lang.System.nanoTime() / 1e6 - T); if (ms > B.max) B.max = ms;
+    if (B.h >= B.huecos.length) { B.fase = 9; B.log.push("FIN: colocados=" + B.h + " unicos=" + B.u + "/" + B.total + " expedientes=" + B.nExp + " ms_max_por_estanteria=" + B.max); slFlush(); }
+  } catch (x) { B.fase = 9; B.log.push("ERR en hueco " + B.h + ": " + x); slFlush(); }
 }
