@@ -1,0 +1,50 @@
+{
+    "Type": 2,
+    "QuestCompletion": 1,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "",
+    "NextQuestId": 121,
+    "CompleteText": "§7§o(El último asaltante cae. Entre sus cosas hay una ballesta sin marca y un sello de cera con tres muescas)§r
+
+§6Asaltantes abatidos.§r Lleva a §6Edergart§r, en el Gremio, §e4 ballestas§r, §e2 estandartes de saqueador§r y §e1 moneda de oro§r.",
+    "Text": "Abate a 12 saqueadores y 4 vindicadores en los caminos de Eldoria.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Precio del Plomo I: Los asaltantes del norte",
+    "QuestRepeat": 0,
+    "RewardExp": 800,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 12,
+            "Slot": "Pillager"
+        },
+        {
+            "Value": 4,
+            "Slot": "Vindicator"
+        }
+    ]
+}

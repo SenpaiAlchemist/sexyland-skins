@@ -1,0 +1,100 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:written_book",
+                "Count": 1b,
+                "tag": {
+                    "title": "Archivo Prohibido - Volumen I",
+                    "author": "Óculo, el Archivista",
+                    "generation": 3,
+                    "resolved": 1b,
+                    "pages": [
+                        "[\"\", {\"text\": \"ARCHIVO\\nPROHIBIDO\\n\\nVolumen I\\n\\n\", \"color\": \"dark_purple\", \"bold\": true}, {\"text\": \"De la Asamblea que medía el cielo.\\n\\nHoja arrancada de un libro mayor. Los bordes están quemados.\", \"color\": \"dark_gray\", \"italic\": true}]",
+                        "[\"\", {\"text\": \"Antes de los templos y antes de las coronas, el mundo no tenía dueño: tenía \", \"color\": \"black\"}, {\"text\": \"medida\", \"color\": \"dark_purple\", \"bold\": true}, {\"text\": \".\\n\\nLa medían ellos. Muchos, y con una sola voz. Se sentaban sobre el cielo y anotaban el peso de cada cosa.\", \"color\": \"black\"}]",
+                        "[\"\", {\"text\": \"Yo era sus ojos. Yo escribía.\\n\\nCada río, cada montaña, cada nombre de cada hombre nacido en Eldoria pasó por mi pluma. \", \"color\": \"black\"}, {\"text\": \"Nada se movía sin quedar anotado.\", \"color\": \"dark_red\", \"bold\": false}]",
+                        "[\"\", {\"text\": \"Los caminos\\n\\n\", \"color\": \"dark_aqua\", \"bold\": true}, {\"text\": \"Los caminos de Eldoria no los trazaron los hombres. Los trazamos nosotros, como las líneas de un libro de cuentas. Por ellos corre el éter igual que la tinta por el papel.\", \"color\": \"black\"}]",
+                        "[\"\", {\"text\": \"Por eso quien recorre los caminos \", \"color\": \"black\"}, {\"text\": \"aprende sin saberlo\", \"color\": \"dark_aqua\", \"bold\": false}, {\"text\": \". Por eso los que viven de ellos, los del barro y los contratos, oyen cosas que los sabios de la Torre nunca oirán.\", \"color\": \"black\"}]",
+                        "[\"\", {\"text\": \"La primera grieta\\n\\n\", \"color\": \"dark_red\", \"bold\": true}, {\"text\": \"Un día, uno de nosotros quiso medir algo que no debía medirse: \", \"color\": \"black\"}, {\"text\": \"la voluntad de los hombres\", \"color\": \"dark_red\", \"bold\": true}, {\"text\": \".\\n\\nOtro se opuso. Y por primera vez, la voz única se oyó con dos tonos.\", \"color\": \"black\"}]",
+                        "[\"\", {\"text\": \"Aquí la hoja se rompe.\\n\\nEn el margen, con otra letra más reciente, alguien ha escrito:\\n\\n\", \"color\": \"dark_gray\", \"italic\": true}, {\"text\": \"«Las demás hojas no están perdidas. Están repartidas. Busca la piedra que reza.»\", \"color\": \"dark_purple\", \"bold\": true}]"
+                    ],
+                    "display": {
+                        "Name": "{\"text\": \"Archivo Prohibido - Volumen I\", \"color\": \"dark_purple\", \"bold\": true, \"italic\": false}",
+                        "Lore": [
+                            "{\"text\": \"De la Asamblea que medía el cielo.\", \"color\": \"gray\", \"bold\": false, \"italic\": true}",
+                            "{\"text\": \"Hoja arrancada de un libro mayor.\", \"color\": \"gray\", \"bold\": false, \"italic\": true}"
+                        ]
+                    },
+                    "Enchantments": [
+                        {
+                            "id": "minecraft:unbreaking",
+                            "lvl": 1s
+                        }
+                    ],
+                    "HideFlags": 1
+                }
+            }
+        ]
+    },
+    "CompleterNpc": "Edergart",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Edergart examina las ballestas una a una. Asiente. Abre un cajón con doble fondo, saca una hoja doblada con bordes quemados y la pone en tus manos sin mirarla)§r
+
+§6§lEdergart:§r Ni una palabra. Ni a Cynan, ni al Gran Maestre, ni a nadie.
+
+§7Y si alguien te pregunta, este libro lo encontraste en el barro.§r
+
+§5✦ Has recibido: Archivo Prohibido - Volumen I.",
+    "Text": "Entrega a Edergart, en el Gremio de Aventureros, 4 ballestas, 2 estandartes de saqueador (estandarte ominoso) y 1 moneda de oro.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "El Precio del Plomo II: Las pruebas",
+    "QuestRepeat": 0,
+    "RewardExp": 1500,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 1b,
+    "IgnoreDamage": 1b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:crossbow",
+                "Count": 4b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:white_banner",
+                "Count": 2b
+            },
+            {
+                "Slot": 2b,
+                "id": "numismatic-overhaul:gold_coin",
+                "Count": 1b
+            }
+        ]
+    }
+}
