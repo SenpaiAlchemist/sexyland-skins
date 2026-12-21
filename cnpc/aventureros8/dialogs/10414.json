@@ -1,0 +1,136 @@
+{
+    "DialogId": 10414,
+    "DialogTitle": "Sebastian Michaelis: Ushio",
+    "DialogText": "§7§o(Se queda inmóvil. Por primera vez desde que hablas con él, no tiene una respuesta preparada)§r
+
+§8§lSebastian:§r Hm.
+
+§7§o(Se aclara la garganta)§r
+
+§8§lSebastian:§r A §dUshio§r, la elfa del bosque.
+
+Los demonios no sentimos amor. Sentimos hambre. Durante siglos he mirado a los humanos como quien mira un plato: almas más o menos apetecibles.
+
+§7Pero a ella no la miro así.§r No me interesa su alma. Me interesa... cómo sostiene la taza con las dos manos. Cómo sopla el té aunque ya esté frío. Cómo se ríe cuando un gato le roba el pan.
+
+§7§o(Se lleva una mano al pecho, desconcertado)§r
+
+§8§lSebastian:§r §dEs la primera vez que algo me resulta irresistible y no quiero devorarlo.§r Es... profundamente molesto. Y delicioso.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🎩 ¿Un mayordomo en el Gremio?",
+                "Dialog": 10411,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "😈 ¿Por qué te brillan los ojos?",
+                "Dialog": 10412,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🐈 ¿Te gustan los animales?",
+                "Dialog": 10413,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Y qué piensas hacer?",
+                "Dialog": 10415,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Te preocupan los rivales?",
+                "Dialog": 10416,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10410,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

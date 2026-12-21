@@ -1,0 +1,134 @@
+{
+    "DialogId": 10412,
+    "DialogTitle": "Sebastian Michaelis: El contrato",
+    "DialogText": "§7§o(La sonrisa no cambia, pero la habitación se enfría. Las sombras a su espalda parecen tener plumas negras)§r
+
+§8§lSebastian:§r Qué observador.
+
+Soy un §cdemonio§r. Hace tiempo, un niño de una casa noble me invocó en el peor momento de su vida. Hicimos un §8contrato§r: yo le serviría y le protegería hasta que cumpliera su venganza. A cambio, al final... §cme quedaría con su alma.§r
+
+§7§o(Se quita un guante. En el dorso de la mano tiene una marca, un sello negro)§r
+
+§8§lSebastian:§r Esta es la marca. El contrato terminó en otro mundo, de una forma que prefiero no contar. §7Desde entonces vago sin amo, y un demonio sin amo se aburre terriblemente.§r
+
+Por eso estoy aquí. El Gremio me da órdenes, y yo las cumplo. §7Con elegancia.§r
+
+§8§lSebastian:§r Por cierto, la Alta Concordia aún no ha decidido si lo mío es \"magia\". Les preparé un pastel mientras deliberaban. §7Siguen deliberando.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🎩 ¿Un mayordomo en el Gremio?",
+                "Dialog": 10411,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🐈 ¿Te gustan los animales?",
+                "Dialog": 10413,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿A quién le preparas el té?",
+                "Dialog": 10414,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Y qué piensas hacer?",
+                "Dialog": 10415,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Te preocupan los rivales?",
+                "Dialog": 10416,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10410,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

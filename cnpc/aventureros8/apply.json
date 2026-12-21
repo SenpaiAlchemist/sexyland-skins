@@ -1,0 +1,17 @@
+[
+ {
+  "uuid": "dfd5e2be-f0fa-41c7-bf6f-958af23b94f6",
+  "slug": "sebastian_michaelis",
+  "name": "Sebastian Michaelis",
+  "title": "Aventurero",
+  "dialog": 10410,
+  "lines": [
+   "§7*se ajusta los guantes blancos*",
+   "Soy simplemente un mayordomo endiabladamente bueno.",
+   "§dEl té de Ushio debe estar a 85 grados. Ni uno más.",
+   "Sí, mi señor. ...Perdón, costumbre.",
+   "§7*le brillan los ojos de rojo un instante*",
+   "Un gato negro duerme en la taberna. Le debo leche."
+  ]
+ }
+]
