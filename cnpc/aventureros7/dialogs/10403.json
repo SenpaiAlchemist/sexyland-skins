@@ -1,0 +1,136 @@
+{
+    "DialogId": 10403,
+    "DialogTitle": "Inuyasha: El pozo devorahuesos",
+    "DialogText": "§7§o(Mira hacia el suelo, serio por una vez)§r
+
+§c§lInuyasha:§r Por un pozo. En mi mundo había un pozo viejo donde tiraban los huesos de los demonios. Una chica de otro tiempo lo usaba para ir y venir entre su mundo y el mío.
+
+Un día salté dentro para seguirla... §7y no salí donde esperaba.§r Caí en un bosque de Eldoria, con un cielo distinto y monstruos que no conocía.
+
+§7§o(Se le baja una oreja)§r
+
+§c§lInuyasha:§r Antes de eso tuve... gente importante. Una sacerdotisa que me selló en un árbol cincuenta años. Otra chica que me despertó y me puso este rosario.
+
+§7§o(Tira del collar de cuentas que lleva al cuello. No se suelta)§r
+
+§c§lInuyasha:§r §cNo se quita.§r Si alguien dice la palabra mágica, me estampo contra el suelo. §7No pienso decirte cuál es. Ni lo intentes.§r
+
+§c§lInuyasha:§r Ellas se quedaron en su mundo. Yo estoy aquí. §7Y ya está. No quiero hablar más de eso.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🐕 ¿Qué eres? ¿Hombre o demonio?",
+                "Dialog": 10401,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Esa espada vieja sirve para algo?",
+                "Dialog": 10402,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💘 ¿Por qué hueles el aire hacia el bosque?",
+                "Dialog": 10404,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Le vas a decir algo?",
+                "Dialog": 10405,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Qué piensas de los otros pretendientes?",
+                "Dialog": 10406,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10400,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

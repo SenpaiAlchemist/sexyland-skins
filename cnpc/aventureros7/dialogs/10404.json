@@ -1,0 +1,138 @@
+{
+    "DialogId": 10404,
+    "DialogTitle": "Inuyasha: Ushio",
+    "DialogText": "§7§o(Se pone rojo como su traje y se cruza de brazos de golpe)§r
+
+§c§lInuyasha:§r ¡¿Q-qué dices?! ¡Estoy vigilando por si vienen demonios!
+
+§7§o(Las orejas apuntan directamente hacia el bosque. Él las aplasta con las manos)§r
+
+§c§lInuyasha:§r ...Vale. §dUshio§r. La elfa.
+
+Huele a resina, a lluvia y a flores de noche. Lo noto desde la otra punta de Valdoria. §7Tengo buen olfato, es normal. No significa nada.§r
+
+La primera vez que la vi le gruñí. Creí que era una espía de los demonios. Ella no se asustó: me miró las orejas y me preguntó si podía tocarlas.
+
+§7§o(Se queda callado mucho rato)§r
+
+§c§lInuyasha:§r §dLe dije que no.§r Y luego le dije que bueno. Y luego me quedé quieto como un idiota mientras me rascaba detrás de las orejas.
+
+§c¡No se lo cuentes a nadie! ¡Y menos al del castillo andante, que se ríe de todo!",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🐕 ¿Qué eres? ¿Hombre o demonio?",
+                "Dialog": 10401,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Esa espada vieja sirve para algo?",
+                "Dialog": 10402,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🕳 ¿Cómo llegaste a Eldoria?",
+                "Dialog": 10403,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "💌 ¿Le vas a decir algo?",
+                "Dialog": 10405,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ ¿Qué piensas de los otros pretendientes?",
+                "Dialog": 10406,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Volver",
+                "Dialog": 10400,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "uuid": "102ac901-2c10-4a5f-ae19-ed9d986b8e72",
+  "slug": "inuyasha",
+  "name": "Inuyasha",
+  "title": "Aventurero",
+  "dialog": 10400,
+  "lines": [
+   "§7*mueve las orejas*",
+   "¡Keh! No me importa nadie.",
+   "§dHuele a lluvia... Ushio está cerca.",
+   "Colmillo de Acero solo corta para proteger.",
+   "¡No toques mis orejas! ...Bueno, solo ella.",
+   "§7*olfatea el aire hacia el bosque*"
+  ]
+ }
+]
