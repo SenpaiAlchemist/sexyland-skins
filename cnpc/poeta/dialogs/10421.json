@@ -1,0 +1,106 @@
+{
+    "DialogId": 10421,
+    "DialogTitle": "Alex: Lo que significas",
+    "DialogText": "§7§o(Alex se sienta en el banco de piedra. Mira la nieve mucho rato antes de hablar, con las manos juntas, como quien reza sin creer del todo)§r
+
+§f§lAlex:§r Voy a decirte algo, Ushio, y te pido que no me interrumpas, porque si me interrumpes no tendré valor para terminar.
+
+Yo creía que el invierno era una estación. Luego entendí que era un sitio donde uno vive cuando deja de esperar cosas. Viví mucho tiempo allí. Me acostumbré al frío como uno se acostumbra a una habitación sin ventanas: dejas de echar de menos la luz porque ya no recuerdas cómo era.
+
+§7Y entonces apareciste tú.§r
+
+No hiciste nada extraordinario. Esa es la parte que más me asusta. No me salvaste de ningún dragón. Solo te reíste de algo, un día cualquiera, y yo me di cuenta de que llevaba años sin oír un sonido así. Y de que lo necesitaba. Como se necesita el agua. Como se necesita respirar.
+
+§7§o(Se le quiebra un poco la voz. Se recompone)§r
+
+§f§lAlex:§r Soy orgulloso. Lo sabes. Me cuesta admitir que alguien me importa, porque admitirlo es quedarse desarmado, sin escudo, a merced de la otra persona. §cY eso da miedo.§r Da un miedo terrible querer a alguien de verdad, porque de repente tu felicidad ya no depende solo de ti.
+
+Pero esta noche no quiero ser orgulloso. Esta noche quiero ser sincero.
+
+§dMe importas, Ushio.§r Me importas cuando estás bien y cuando no lo estás. Me importa si has comido, si has dormido, si alguien te ha hecho daño. Me importan tus silencios tanto como tus palabras. Me importa la persona que eres cuando nadie te mira.
+
+§dTe quiero.§r No como se quiere en los cuentos, con trompetas y castillos. Te quiero como se quiere a una lámpara en mitad de la noche: sin necesitar que sea el sol, agradeciendo simplemente que esté encendida.
+
+§7§o(Te mira por fin)§r
+
+§f§lAlex:§r Para esta Navidad no te deseo riquezas ni gloria. Te deseo paz. Te deseo días en los que no tengas que ser fuerte. Te deseo gente que te cuide como mereces. Te deseo que sepas, aunque sea un poco, lo valiosa que eres.
+
+§7Y si alguna vez lo olvidas... vuelve aquí. Estos cuadernos te lo recordarán.§r",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Abrir los veinte poemas",
+                "Dialog": 10422,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver",
+                "Dialog": 10420,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

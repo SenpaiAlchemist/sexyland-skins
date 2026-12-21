@@ -1,0 +1,126 @@
+{
+    "DialogId": 10447,
+    "DialogTitle": "Poema 18 · Letanía de la devoción",
+    "DialogText": "§d§l18. Letanía de la devoción§r
+§8§o— a la manera de Charles Baudelaire —§r
+
+§d§oTú, que encendiste una vela§r
+§d§oen el cuarto más oscuro de mí,§r
+§d§oten piedad de mi larga espera.§r
+
+§d§oTú, que llevas la primavera§r
+§d§oescondida bajo la nieve,§r
+§d§oten piedad de mi invierno.§r
+
+§d§oTú, que no sabes lo bella§r
+§d§oque eres cuando no te miras,§r
+§d§oten piedad de los que te miramos.§r
+
+§d§oTú, elfa de las noches largas,§r
+§d§oguardiana del bosque y del silencio,§r
+§d§orecibe esta letanía§r
+§d§ocomo se recibe una ofrenda:§r
+§d§osin promesas,§r
+§d§osin precio,§r
+§d§osolo con la verdad§r
+§d§ode un hombre que te quiere.§r
+
+§8§o~ Alex, para Ushio ~",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Poema 17",
+                "Dialog": 10446,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Poema 19 ▶",
+                "Dialog": 10448,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Volver al cuaderno",
+                "Dialog": 10425,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🕯 Volver con Alex",
+                "Dialog": 10420,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 3
+        }
+    ],
+    "ModRev": 18
+}

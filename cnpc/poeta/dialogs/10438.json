@@ -1,0 +1,125 @@
+{
+    "DialogId": 10438,
+    "DialogTitle": "Poema 9 · El duende",
+    "DialogText": "§f§l9. El duende§r
+§8§o— a la manera de Federico García Lorca —§r
+
+§f§oNo es la belleza lo que me rompe,§r
+§f§oes el duende:§r
+§f§oesa cosa oscura y temblorosa§r
+§f§oque te sube por la voz§r
+§f§ocuando cantas sin saber que te oyen.§r
+
+§f§oEs la grieta en la risa,§r
+§f§oel temblor detrás de la valentía,§r
+§f§ola sombra que te sigue§r
+§f§oy que tú conviertes en baile.§r
+
+§f§oLos ángeles inspiran,§r
+§f§olas musas dictan,§r
+§f§opero el duende hiere,§r
+§f§oy tú, Ushio,§r
+§f§ome has herido§r
+§f§ode la única forma§r
+§f§oen que una herida§r
+§f§ose convierte en canción.§r
+
+§8§o~ Alex, para Ushio ~",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Poema 8",
+                "Dialog": 10437,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Poema 10 ▶",
+                "Dialog": 10439,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Volver al cuaderno",
+                "Dialog": 10424,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🕯 Volver con Alex",
+                "Dialog": 10420,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 3
+        }
+    ],
+    "ModRev": 18
+}

@@ -1,0 +1,154 @@
+{
+    "DialogId": 10424,
+    "DialogTitle": "Cuaderno II · Poemas 8–14",
+    "DialogText": "§6§lCuaderno II · Poemas 8–14§r
+
+§7§o(Aquí la tinta cambia de color. Hay una flor seca entre dos hojas)§r
+
+§7La luna, la herida, el camino. Lo que no supe callar.
+
+§78.§r Casida de la herida luminosa §8(Federico García Lorca)§r
+§79.§r El duende §8(Federico García Lorca)§r
+§710.§r Caminante §8(Antonio Machado)§r
+§711.§r Galería de la tarde §8(Antonio Machado)§r
+§712.§r Campos de nieve §8(Antonio Machado)§r
+§713.§r Te quiero a las tres de la mañana §8(Jaime Sabines)§r
+§714.§r Sin anestesia §8(Jaime Sabines)§r",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "8. Casida de la herida luminosa",
+                "Dialog": 10437,
+                "DialogCommand": "",
+                "DialogColor": 15790320
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "9. El duende",
+                "Dialog": 10438,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "10. Caminante",
+                "Dialog": 10439,
+                "DialogCommand": "",
+                "DialogColor": 15790320
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "11. Galería de la tarde",
+                "Dialog": 10440,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "12. Campos de nieve",
+                "Dialog": 10441,
+                "DialogCommand": "",
+                "DialogColor": 15790320
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "13. Te quiero a las tres de la mañana",
+                "Dialog": 10442,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 5
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "14. Sin anestesia",
+                "Dialog": 10443,
+                "DialogCommand": "",
+                "DialogColor": 15790320
+            },
+            "OptionSlot": 6
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver al índice",
+                "Dialog": 10422,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 7
+        }
+    ],
+    "ModRev": 18
+}

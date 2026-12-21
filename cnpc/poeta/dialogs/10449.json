@@ -1,0 +1,117 @@
+{
+    "DialogId": 10449,
+    "DialogTitle": "Poema 20 · Custodia",
+    "DialogText": "§9§l20. Custodia§r
+§8§o— a la manera de Rainer Maria Rilke —§r
+
+§9§oAmar es esto:§r
+§9§odos soledades que se protegen,§r
+§9§ose tocan y se saludan.§r
+
+§9§oNo quiero poseerte.§r
+§9§oNo quiero ser tu muro.§r
+§9§oQuiero ser el ángel discreto§r
+§9§oque vela a la entrada del bosque§r
+§9§omientras tú creces hacia donde quieras,§r
+§9§ohacia la luz, hacia el cielo,§r
+§9§ohacia cualquier lugar§r
+§9§odonde seas más tú.§r
+
+§9§oY si alguna vez§r
+§9§ola noche se te hace grande,§r
+§9§omira atrás:§r
+§9§oseguiré ahí,§r
+§9§oen silencio,§r
+§9§oguardándote§r
+§9§ocomo se guarda una estrella§r
+§9§oque aún no ha terminado de nacer.§r
+
+§8§o~ Alex, para Ushio ~",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Poema 19",
+                "Dialog": 10448,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Volver al cuaderno",
+                "Dialog": 10425,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🕯 Volver con Alex",
+                "Dialog": 10420,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 2
+        }
+    ],
+    "ModRev": 18
+}

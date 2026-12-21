@@ -1,0 +1,104 @@
+{
+    "DialogId": 10420,
+    "DialogTitle": "Alex · El Poeta",
+    "DialogText": "§7§o(Nieva sobre el bosque. Un joven de pelo blanco y abrigo oscuro te espera junto a un pequeño fuego, con tres cuadernos atados con un lazo rojo sobre las rodillas. Al verte se pone en pie demasiado deprisa, como quien llevaba horas ensayando este momento y aun así no está preparado)§r
+
+§f§lAlex:§r Ushio...
+
+§7§o(Respira hondo)§r
+
+§f§lAlex:§r Feliz Nochebuena.
+
+Sé que esperabas a cualquiera menos a mí, aquí, con este frío. No traigo oro ni espadas. No sé hacer regalos que se compren. Lo único que tengo son palabras, y las he estado guardando todo el invierno como quien guarda brasas en el bolsillo para que no se le congelen las manos.
+
+§dEsta noche son tuyas.§r
+
+§7No tienes que decir nada. Solo... quédate un rato.",
+    "DialogQuest": -1,
+    "DialogSound": "minecraft:block.amethyst_block.chime",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🕯 Escuchar lo que Alex tiene que decirte",
+                "Dialog": 10421,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Abrir los veinte poemas de amor",
+                "Dialog": 10422,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "❄ Despedirse de Alex",
+                "Dialog": 10426,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 2
+        }
+    ],
+    "ModRev": 18
+}

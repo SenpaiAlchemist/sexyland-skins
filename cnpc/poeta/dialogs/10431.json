@@ -1,0 +1,127 @@
+{
+    "DialogId": 10431,
+    "DialogTitle": "Poema 2 · Refugio",
+    "DialogText": "§e§l2. Refugio§r
+§8§o— a la manera de Mario Benedetti —§r
+
+§e§oSi un día el mundo§r
+§e§ose te pone de espaldas,§r
+§e§osi las palabras te pesan§r
+§e§oy la noche no te suelta,§r
+§e§oven.§r
+
+§e§oNo tengo castillos,§r
+§e§otengo un rincón con fuego§r
+§e§oy un silencio que sabe§r
+§e§ono hacer preguntas.§r
+
+§e§oNo voy a arreglarte la vida,§r
+§e§oque no está rota.§r
+§e§oSolo voy a sentarme a tu lado§r
+§e§ohasta que vuelvas a sonreír§r
+§e§opor tu cuenta.§r
+
+§e§oEso es un refugio:§r
+§e§oun sitio donde no hace falta§r
+§e§oser fuerte§r
+§e§opara que te quieran.§r
+
+§8§o~ Alex, para Ushio ~",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Poema 1",
+                "Dialog": 10430,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Poema 3 ▶",
+                "Dialog": 10432,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Volver al cuaderno",
+                "Dialog": 10423,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🕯 Volver con Alex",
+                "Dialog": 10420,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 3
+        }
+    ],
+    "ModRev": 18
+}

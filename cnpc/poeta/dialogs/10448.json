@@ -1,0 +1,126 @@
+{
+    "DialogId": 10448,
+    "DialogTitle": "Poema 19 · Carta en la oscuridad",
+    "DialogText": "§9§l19. Carta en la oscuridad§r
+§8§o— a la manera de Rainer Maria Rilke —§r
+
+§9§oTe escribo desde la noche,§r
+§9§oque es donde se escriben las cosas verdaderas.§r
+
+§9§oNo te pido que me ames.§r
+§9§oTe pido algo más difícil:§r
+§9§oque no tengas miedo de tu propia soledad,§r
+§9§oporque en ella te acompaño§r
+§9§osin hacer ruido,§r
+§9§ocomo una lámpara en otra habitación.§r
+
+§9§oAma tus preguntas, Ushio.§r
+§9§oNo busques todas las respuestas ahora.§r
+§9§oVívelas.§r
+§9§oY quizá un día,§r
+§9§osin darte cuenta,§r
+§9§ote encuentres viviendo dentro de la respuesta,§r
+§9§oy yo esté allí,§r
+§9§oesperándote,§r
+§9§ocon la puerta abierta§r
+§9§oy el fuego encendido.§r
+
+§8§o~ Alex, para Ushio ~",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Poema 18",
+                "Dialog": 10447,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "Poema 20 ▶",
+                "Dialog": 10449,
+                "DialogCommand": "",
+                "DialogColor": 16733695
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Volver al cuaderno",
+                "Dialog": 10425,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🕯 Volver con Alex",
+                "Dialog": 10420,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 3
+        }
+    ],
+    "ModRev": 18
+}
