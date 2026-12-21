@@ -1,0 +1,79 @@
+{
+    "DialogId": 10491,
+    "DialogTitle": "Yami: La despensa vacía (en curso)",
+    "DialogText": "§7§o(Yami te huele el ki y frunce el ceño)§r
+
+§4§lYami:§r Todavía no has terminado, mocoso. §7Lo noto.§r
+
+§eToros Negros II: La despensa vacía§r
+§7Lleva a Yami 32 filetes cocinados, 16 panes y 8 botellas de miel para reponer la despensa de la Guarida del Toro.
+
+§7Cuando lo tengas, vuelve y háblame.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "execute as @dp at @s run function sexyland:yami/estado",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 3,
+    "AvailabilityQuestId": 127,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver",
+                "Dialog": 10464,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/estado",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 0
+        }
+    ],
+    "ModRev": 18
+}

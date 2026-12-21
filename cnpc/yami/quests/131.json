@@ -1,0 +1,48 @@
+{
+    "Type": 2,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:yami/premio_6",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Yami Sukehiro",
+    "NextQuestId": 132,
+    "CompleteText": "§7§o(La oscuridad que rodea a Yami se derrama sobre ti como una capa líquida. No pesa. Te abraza)§r
+
+§4§lYami:§r §lManto Negro.§r La antimagia ya no está solo en tu espada: está en tu piel. Ahora eres más rápido, más duro... §7y un poco más aterrador.
+
+§6✦ Has recibido el pergamino de Manto Negro.§r",
+    "Text": "Entrena tu percepción en la oscuridad: abate a 25 endermans.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Toros Negros VI: La Noche Sin Fondo",
+    "QuestRepeat": 0,
+    "RewardExp": 2600,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 25,
+            "Slot": "Enderman"
+        }
+    ]
+}

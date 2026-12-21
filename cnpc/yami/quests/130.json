@@ -1,0 +1,64 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:yami/premio_5",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Yami Sukehiro",
+    "NextQuestId": 131,
+    "CompleteText": "§7§o(Durante una noche entera se oye el martillo en la Guarida. Al amanecer, Yami sale con los brazos negros de hollín y una hoja fina como una hoja de bambú)§r
+
+§4§lYami:§r §lMorademonios.§r Se traga la magia que corta y te la devuelve. Úsala con cabeza, que no es un juguete.
+
+§6✦ Has recibido la espada Morademonios y el pergamino Invocar: Morademonios.§r",
+    "Text": "Lleva a Yami 12 obsidianas, 6 diamantes y 16 perlas de ender para forjar el sello de la segunda espada.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Toros Negros V: El precio del Morador",
+    "QuestRepeat": 0,
+    "RewardExp": 2200,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 1b,
+    "IgnoreDamage": 0b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:obsidian",
+                "Count": 12b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:diamond",
+                "Count": 6b
+            },
+            {
+                "Slot": 2b,
+                "id": "minecraft:ender_pearl",
+                "Count": 16b
+            }
+        ]
+    }
+}

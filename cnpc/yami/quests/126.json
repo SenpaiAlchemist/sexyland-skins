@@ -1,0 +1,56 @@
+{
+    "Type": 2,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:yami/premio_1",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Yami Sukehiro",
+    "NextQuestId": 127,
+    "CompleteText": "§7§o(Yami asiente una sola vez. De debajo de la capa saca un libro negro, con un trébol de cinco hojas grabado. El libro tiembla en sus manos... y salta solo hacia ti)§r
+
+§4§lYami:§r ¿Lo ves? Te ha elegido. §4El Grimorio de Cinco Hojas§r. Ya eres un §lToro Negro§r, te guste o no.
+
+§6✦ Has recibido el Grimorio de Cinco Hojas y el pergamino de Tajo Antimagia.§r",
+    "Text": "Supera la prueba de entrada de Yami: abate a 20 zombis, 20 esqueletos y 10 creepers.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Toros Negros I: La Novatada",
+    "QuestRepeat": 0,
+    "RewardExp": 1000,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 20,
+            "Slot": "Zombie"
+        },
+        {
+            "Value": 20,
+            "Slot": "Skeleton"
+        },
+        {
+            "Value": 10,
+            "Slot": "Creeper"
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "Type": 2,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:yami/premio_8",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Yami Sukehiro",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Cuando vuelves, Yami no dice nada. Te mira mucho rato. Luego, muy despacio, se quita la capa de los Toros Negros y te la pone sobre los hombros)§r
+
+§4§lYami:§r §lAsimilación Demoníaca.§r El demonio de tu grimorio ya no es tu enemigo: es tu compañero. Y el grimorio... §4ha despertado§r.
+
+§6✦ Has recibido el pergamino de Asimilación Demoníaca y el Grimorio de Cinco Hojas despertado, con los ocho hechizos.§r
+
+§e§lHabla con Yami. Tiene algo que decirte.",
+    "Text": "La prueba final del Toro Negro: abate al Guardián (Warden) de las ciudades antiguas y al Wither.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Toros Negros VIII: Más allá del límite",
+    "QuestRepeat": 0,
+    "RewardExp": 5000,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 1,
+            "Slot": "Warden"
+        },
+        {
+            "Value": 1,
+            "Slot": "Wither"
+        }
+    ]
+}

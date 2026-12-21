@@ -1,0 +1,192 @@
+{
+    "DialogId": 10508,
+    "DialogTitle": "Yami: Estoy orgulloso de ti",
+    "DialogText": "§7§o(Yami se sienta en el suelo, a tu lado. Enciende un cigarro, pero no se lo fuma. Solo mira el humo subir)§r
+
+§4§lYami:§r ¿Sabes cuántos han empezado este camino? Unos cuantos. ¿Sabes cuántos lo han terminado? §lTú.§r
+
+§bValha.§r Te dije que habías perdido algo. Hoy has ganado algo que nadie te podrá quitar: §lsaber de qué estás hecha cuando todo arde.
+
+§7§o(Se le quiebra la voz un instante. Carraspea, como si fuera culpa del humo)§r
+
+§4§lYami:§r El mundo te va a decir muchas veces que no puedes. Que no tienes talento, que no tienes magia, que no eres suficiente. §7El mundo se equivoca mucho, mocoso. Lo he visto equivocarse conmigo.§r
+
+Te hice pasar por el infierno. Literalmente. Y cada vez que caíste, te levantaste. No porque fueras el más fuerte, sino porque §lno sabías rendirte§r. §6Eso no se enseña. Eso ya lo traías tú.§r
+
+A partir de hoy eres un §4Toro Negro§r. Para siempre. Da igual lo que pase, da igual a quién falles o quién te falle: §cen esta casa siempre tendrás un sitio en la mesa§r. Aunque la mesa esté rota y alguien se haya comido el postre.
+
+§7§o(Te pone la mano en la cabeza, como se hace con un hermano pequeño)§r
+
+§4§lYami:§r Y cuando llegue el día en que estés sin fuerzas, de rodillas, con todo perdido... acuérdate de este viejo extranjero que se quedó dormido en una barca.
+
+§4§l¡Supera tus límites! ¡Aquí y ahora!§r
+
+§7...Y cuando los hayas superado, búscate unos nuevos. Feliz Navidad. Estoy orgulloso de ti.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 1,
+    "AvailabilityQuestId": 133,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "sl_yami",
+    "AvailabilityScoreboardType": 1,
+    "AvailabilityScoreboardValue": 8,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 0,
+                "Title": "🐂 Gracias, capitán.",
+                "Dialog": -1,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10450,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10451,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10452,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10453,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10454,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10455,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 6
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10456,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 7
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10457,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 8
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10458,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 9
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10459,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/final",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 10
+        }
+    ],
+    "ModRev": 18
+}

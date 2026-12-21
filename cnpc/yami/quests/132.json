@@ -1,0 +1,56 @@
+{
+    "Type": 2,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:yami/premio_7",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Yami Sukehiro",
+    "NextQuestId": 133,
+    "CompleteText": "§7§o(Vuelves con la armadura ennegrecida y el pelo oliendo a azufre. Yami te espera con una hoja colosal clavada en el suelo a su lado)§r
+
+§4§lYami:§r §lDestructor de Demonios.§r La espada de los que bajan al Infierno y vuelven. Ya no eres un novato, mocoso. §7Ya eres de los míos de verdad.
+
+§6✦ Has recibido la espada Destructor de Demonios y el pergamino Invocar: Destructor de Demonios.§r",
+    "Text": "Cruza el portal al Infierno que abrió el aprendiz de la Torre y abate a 15 blazes, 10 esqueletos wither y 3 piglins brutos.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Toros Negros VII: Las Puertas del Infierno",
+    "QuestRepeat": 0,
+    "RewardExp": 3200,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 15,
+            "Slot": "Blaze"
+        },
+        {
+            "Value": 10,
+            "Slot": "Wither Skeleton"
+        },
+        {
+            "Value": 3,
+            "Slot": "Piglin Brute"
+        }
+    ]
+}

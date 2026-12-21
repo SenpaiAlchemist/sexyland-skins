@@ -1,0 +1,64 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:yami/premio_2",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Yami Sukehiro",
+    "NextQuestId": 128,
+    "CompleteText": "§7§o(Yami muerde un filete, mastica despacio y, sin decir nada, te lanza una espada enorme y oxidada. Te dobla las rodillas al cogerla)§r
+
+§4§lYami:§r §lMatademonios.§r Pesa, ¿eh? Así pesa la responsabilidad. Si consigues levantarla todos los días, un día no pesará nada.
+
+§6✦ Has recibido la espada Matademonios y el pergamino Invocar: Matademonios.§r",
+    "Text": "Lleva a Yami 32 filetes cocinados, 16 panes y 8 botellas de miel para reponer la despensa de la Guarida del Toro.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Toros Negros II: La despensa vacía",
+    "QuestRepeat": 0,
+    "RewardExp": 1200,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 1b,
+    "IgnoreDamage": 0b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:cooked_beef",
+                "Count": 32b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:bread",
+                "Count": 16b
+            },
+            {
+                "Slot": 2b,
+                "id": "minecraft:honey_bottle",
+                "Count": 8b
+            }
+        ]
+    }
+}

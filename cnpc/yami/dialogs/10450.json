@@ -1,0 +1,132 @@
+{
+    "DialogId": 10450,
+    "DialogTitle": "Yami Sukehiro",
+    "DialogText": "§7§o(Un hombre enorme, con el pelo negro recogido a lo bruto y un cigarro entre los dientes, te mira desde la sombra de la puerta. Lleva la capa de los Toros Negros hecha jirones y una katana apoyada en el hombro como quien lleva una escoba)§r
+
+§4§lYami:§r ¿Eh? ¿Y tú quién eres, mocoso? No me suena tu cara... pero tu ki no está mal. Nada mal.
+
+§cFeliz Navidad.§r No me mires así. En las Islas de Hino también celebramos el fin de año: con sake, con peleas y con alguien que acaba durmiendo en el tejado. Normalmente yo.
+
+§7§o(Echa una bocanada de humo hacia el cielo gris)§r
+
+§4§lYami:§r Te traigo un regalo de Navidad. No es oro. No es una espada. §4Es un camino§r: el de la §lAntimagia§r. El poder que nace de no tener poder. El que corta hechizos como si fueran papel mojado.
+
+§7¿Qué quieres saber primero?",
+    "DialogQuest": -1,
+    "DialogSound": "minecraft:block.bell.use",
+    "DialogCommand": "execute as @dp at @s run function sexyland:yami/raiz",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "sl_yami",
+    "AvailabilityScoreboardType": 1,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🎁 ¿Cuál es mi regalo de Navidad?",
+                "Dialog": 10460,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/raiz",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Entrenamiento del Toro Negro (misiones)",
+                "Dialog": 10464,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/raiz",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🐂 ¿Qué son los Toros Negros?",
+                "Dialog": 10461,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/raiz",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🚬 ¿Quién eres tú, capitán?",
+                "Dialog": 10462,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/raiz",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚫ ¿Qué es la Antimagia?",
+                "Dialog": 10463,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/raiz",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 0,
+                "Title": "Me largo, capitán.",
+                "Dialog": -1,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/raiz",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        }
+    ],
+    "ModRev": 18
+}

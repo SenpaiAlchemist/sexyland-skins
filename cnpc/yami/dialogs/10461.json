@@ -1,0 +1,190 @@
+{
+    "DialogId": 10461,
+    "DialogTitle": "Yami: Los Toros Negros",
+    "DialogText": "§7§o(Señala con el pulgar una fortaleza torcida al otro lado del valle, con la mitad del tejado en llamas y alguien gritando dentro)§r
+
+§4§lYami:§r Esa es nuestra casa: §4la Guarida del Toro§r. Los Toros Negros somos la orden de Eldoria que nadie quiere. La Corona nos tolera porque hacemos los trabajos sucios. La Catedral dice que somos herejes. La Alta Concordia nos mira como si fuéramos una mancha en el suelo.
+
+§7Y tienen razón.§r Somos ladrones arrepentidos, nobles repudiados, bichos raros, gente sin magia y gente con demasiada. §lLos desechos de Eldoria.§r
+
+Pero te diré algo: cuando la Fractura sacuda Valdoria, cuando el Cónclave vuelva a mirar hacia abajo... §cno serán los bonitos los que se queden en primera línea. Seremos nosotros.§r
+
+§7Aquí no importa de dónde vienes. Importa si te levantas cuando te tumban.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "¿Y tú cómo acabaste de capitán?",
+                "Dialog": 10462,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 14737632
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚫ Háblame de la Antimagia",
+                "Dialog": 10463,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10450,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10451,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10452,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10453,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10454,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 6
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10455,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 7
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10456,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 8
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10457,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 9
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10458,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 10
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10459,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/toros",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 11
+        }
+    ],
+    "ModRev": 18
+}

@@ -1,0 +1,438 @@
+{
+    "DialogId": 10464,
+    "DialogTitle": "Entrenamiento del Toro Negro",
+    "DialogText": "§7§o(Yami clava la katana en el suelo y se apoya en ella como en un bastón)§r
+
+§4§lYami:§r Ocho lecciones. Ocho hechizos de antimagia, tres espadas demoníacas y un grimorio que despertar. §7Ni una más, ni una menos.§r
+
+§8I La Novatada · II La despensa vacía · III Brujas de salón · IV Lo que yace bajo el agua · V El precio del Morador · VI La Noche Sin Fondo · VII Las Puertas del Infierno · VIII Más allá del límite§r
+
+§7Las lecciones se hacen en orden y una sola vez. Cuando termines una, vuelve a hablarme y te daré la recompensa.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Lección 1: La Novatada",
+                "Dialog": 10470,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ Lección 1: La Novatada (en curso)",
+                "Dialog": 10490,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Lección 2: La despensa vacía",
+                "Dialog": 10472,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ Lección 2: La despensa vacía (en curso)",
+                "Dialog": 10491,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Lección 3: Brujas de salón",
+                "Dialog": 10474,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ Lección 3: Brujas de salón (en curso)",
+                "Dialog": 10492,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 5
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Lección 4: Lo que yace bajo el agua",
+                "Dialog": 10476,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 6
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ Lección 4: Lo que yace bajo el agua (en curso)",
+                "Dialog": 10493,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 7
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Lección 5: El precio del Morador",
+                "Dialog": 10478,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 8
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ Lección 5: El precio del Morador (en curso)",
+                "Dialog": 10494,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 9
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Lección 6: La Noche Sin Fondo",
+                "Dialog": 10480,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 10
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ Lección 6: La Noche Sin Fondo (en curso)",
+                "Dialog": 10495,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 11
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Lección 7: Las Puertas del Infierno",
+                "Dialog": 10482,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 12
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ Lección 7: Las Puertas del Infierno (en curso)",
+                "Dialog": 10496,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 13
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Lección 8: Más allá del límite",
+                "Dialog": 10484,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 14
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ Lección 8: Más allá del límite (en curso)",
+                "Dialog": 10497,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 15
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10500,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 16
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10501,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 17
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10502,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 18
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10503,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 19
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10504,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 20
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10505,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 21
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10506,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 22
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10507,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 23
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10508,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 24
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Las palabras del capitán",
+                "Dialog": 10509,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 25
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10450,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 26
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10451,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 27
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10452,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 28
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10453,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 29
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10454,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 30
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10455,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 31
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10456,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 32
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10457,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 33
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10458,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 34
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Yami",
+                "Dialog": 10459,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 35
+        },
+        {
+            "Option": {
+                "OptionType": 0,
+                "Title": "Me largo, capitán.",
+                "Dialog": -1,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/hub",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 36
+        }
+    ],
+    "ModRev": 18
+}

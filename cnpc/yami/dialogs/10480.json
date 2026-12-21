@@ -1,0 +1,88 @@
+{
+    "DialogId": 10480,
+    "DialogTitle": "Yami: La Noche Sin Fondo",
+    "DialogText": "§7§o(Yami se ríe por lo bajo)§r
+
+§4§lYami:§r Los §5endermans§r son como los magos de la Concordia: altos, raros, desaparecen cuando les conviene y se ofenden si los miras. §7Perfectos para entrenar.§r
+
+Abate a §e25§r. Tienes que aprender a leer dónde va a aparecer el enemigo antes de que aparezca. §lEso es el ki.§r Sin él, la antimagia es solo un palo.
+
+§8Lección 6 de 8 · Recompensa: §6Manto Negro§8",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "execute as @dp at @s run function sexyland:yami/oferta",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 6,
+    "AvailabilityQuestId": 131,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 1,
+    "AvailabilityQuest2Id": 130,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⚔ Acepto la lección.",
+                "Dialog": 10481,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/oferta",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Todavía no",
+                "Dialog": 10464,
+                "DialogCommand": "execute as @dp at @s run function sexyland:yami/oferta",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

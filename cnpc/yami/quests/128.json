@@ -1,0 +1,52 @@
+{
+    "Type": 2,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:yami/premio_3",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Yami Sukehiro",
+    "NextQuestId": 129,
+    "CompleteText": "§7§o(Yami traza un círculo negro en el aire con la vaina. La oscuridad se queda flotando, como un escudo de humo)§r
+
+§4§lYami:§r §lÉgida Negra.§r Ningún hechizo pasa a través de ti si tú no quieres. Ni de brujas, ni de magos con licencia, ni de reyes.
+
+§6✦ Has recibido el pergamino de Égida Negra.§r",
+    "Text": "Acaba con las brujas que trafican pociones prohibidas en las afueras de Valdoria: abate a 6 brujas y a 20 arañas.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Toros Negros III: Brujas de salón",
+    "QuestRepeat": 0,
+    "RewardExp": 1500,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 6,
+            "Slot": "Witch"
+        },
+        {
+            "Value": 20,
+            "Slot": "Spider"
+        }
+    ]
+}

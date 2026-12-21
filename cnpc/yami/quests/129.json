@@ -1,0 +1,52 @@
+{
+    "Type": 2,
+    "QuestCompletion": 0,
+    "QuestCommand": "function sexyland:yami/premio_4",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Yami Sukehiro",
+    "NextQuestId": 130,
+    "CompleteText": "§7§o(Al terminar, sientes un tirón en el pecho. A lo lejos, algo metálico gira en el aire y vuelve hacia ti como un perro fiel)§r
+
+§4§lYami:§r ¿Lo notas? §lLlamada de las Espadas.§r Las espadas acuden a quien no las suelta nunca. §7Igual que la gente.
+
+§6✦ Has recibido el pergamino de Llamada de las Espadas.§r",
+    "Text": "Recupera las espadas hundidas en los templos del mar: abate a 20 ahogados y 5 guardianes.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Toros Negros IV: Lo que yace bajo el agua",
+    "QuestRepeat": 0,
+    "RewardExp": 1800,
+    "ModRev": 18,
+    "QuestDialogs": [
+        {
+            "Value": 20,
+            "Slot": "Drowned"
+        },
+        {
+            "Value": 5,
+            "Slot": "Guardian"
+        }
+    ]
+}
