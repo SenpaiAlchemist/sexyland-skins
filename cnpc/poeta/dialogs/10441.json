@@ -21,7 +21,7 @@
 §a§oy el corazón encendido§r
 §a§ocomo un candil en el campo.§r
 
-§8§o~ Alex, para Ushio ~",
+§8§o~ Samael, para Ushio ~",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -110,7 +110,7 @@
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "🕯 Volver con Alex",
+                "Title": "🕯 Volver con Samael",
                 "Dialog": 10420,
                 "DialogCommand": "",
                 "DialogColor": 14737632

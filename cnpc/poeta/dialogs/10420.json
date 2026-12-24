@@ -1,13 +1,13 @@
 {
     "DialogId": 10420,
-    "DialogTitle": "Alex · El Poeta",
+    "DialogTitle": "Samael · El Poeta",
     "DialogText": "§7§o(Nieva sobre el bosque. Un joven de pelo blanco y abrigo oscuro te espera junto a un pequeño fuego, con tres cuadernos atados con un lazo rojo sobre las rodillas. Al verte se pone en pie demasiado deprisa, como quien llevaba horas ensayando este momento y aun así no está preparado)§r
 
-§f§lAlex:§r Ushio...
+§f§lSamael:§r Ushio...
 
 §7§o(Respira hondo)§r
 
-§f§lAlex:§r Feliz Nochebuena.
+§f§lSamael:§r Feliz Nochebuena.
 
 Sé que esperabas a cualquiera menos a mí, aquí, con este frío. No traigo oro ni espadas. No sé hacer regalos que se compren. Lo único que tengo son palabras, y las he estado guardando todo el invierno como quien guarda brasas en el bolsillo para que no se le congelen las manos.
 
@@ -72,7 +72,7 @@ Sé que esperabas a cualquiera menos a mí, aquí, con este frío. No traigo oro
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "🕯 Escuchar lo que Alex tiene que decirte",
+                "Title": "🕯 Escuchar lo que Samael tiene que decirte",
                 "Dialog": 10421,
                 "DialogCommand": "",
                 "DialogColor": 16733695
@@ -92,7 +92,7 @@ Sé que esperabas a cualquiera menos a mí, aquí, con este frío. No traigo oro
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "❄ Despedirse de Alex",
+                "Title": "❄ Despedirse de Samael",
                 "Dialog": 10426,
                 "DialogCommand": "",
                 "DialogColor": 11184810

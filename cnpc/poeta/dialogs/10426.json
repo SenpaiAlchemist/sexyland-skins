@@ -1,15 +1,15 @@
 {
     "DialogId": 10426,
-    "DialogTitle": "Alex: Feliz Navidad",
-    "DialogText": "§7§o(Alex se levanta y se sacude la nieve del abrigo. Sonríe por primera vez sin esconder nada)§r
+    "DialogTitle": "Samael: Feliz Navidad",
+    "DialogText": "§7§o(Samael se levanta y se sacude la nieve del abrigo. Sonríe por primera vez sin esconder nada)§r
 
-§f§lAlex:§r Ya está. Ya lo he dicho. Siento que me he quitado un peso de encima y, a la vez, que te he dado lo más pesado que tengo: lo que siento.
+§f§lSamael:§r Ya está. Ya lo he dicho. Siento que me he quitado un peso de encima y, a la vez, que te he dado lo más pesado que tengo: lo que siento.
 
 No espero nada a cambio, Ushio. De verdad. Un regalo que pide algo a cambio no es un regalo, es un trato. Esto es solo para ti.
 
 §7§o(Las campanas de Valdoria suenan a lo lejos. Empieza a nevar más fuerte)§r
 
-§f§lAlex:§r §d¡Feliz Navidad!§r Que esta noche el frío se quede fuera, que alguien te abrace fuerte, y que cuando mires la nieve te acuerdes de que, en algún lugar de Eldoria, hay un poeta que la mira pensando en ti.
+§f§lSamael:§r §d¡Feliz Navidad!§r Que esta noche el frío se quede fuera, que alguien te abrace fuerte, y que cuando mires la nieve te acuerdes de que, en algún lugar de Eldoria, hay un poeta que la mira pensando en ti.
 
 §7Los cuadernos son tuyos. Llévatelos cuando quieras.",
     "DialogQuest": -1,
@@ -90,7 +90,7 @@ No espero nada a cambio, Ushio. De verdad. Un regalo que pide algo a cambio no e
         {
             "Option": {
                 "OptionType": 0,
-                "Title": "❄ Hasta pronto, Alex",
+                "Title": "❄ Hasta pronto, Samael",
                 "Dialog": -1,
                 "DialogCommand": "",
                 "DialogColor": 11184810

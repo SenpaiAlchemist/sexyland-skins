@@ -1,15 +1,15 @@
 {
     "DialogId": 10422,
     "DialogTitle": "Índice de los veinte poemas",
-    "DialogText": "§7§o(Alex saca de su abrigo tres cuadernos atados con un lazo rojo. Los sostiene un momento antes de dártelos, como si le costara soltarlos)§r
+    "DialogText": "§7§o(Samael saca de su abrigo tres cuadernos atados con un lazo rojo. Los sostiene un momento antes de dártelos, como si le costara soltarlos)§r
 
-§f§lAlex:§r Veinte poemas. No son míos del todo: los escribí escuchando a siete maestros que supieron decir lo que yo no sé decir solo.
+§f§lSamael:§r Veinte poemas. No son míos del todo: los escribí escuchando a siete maestros que supieron decir lo que yo no sé decir solo.
 
 §eBenedetti§r me enseñó la ternura de lo pequeño. §bNeruda§r, el mar. §cLorca§r, la luna y la herida. §aMachado§r, el camino. §6Sabines§r, la urgencia. §5Baudelaire§r, la penumbra. §9Rilke§r, el silencio que acompaña.
 
 §7§o(Baja la voz)§r
 
-§f§lAlex:§r §7Pero cada palabra la puse yo. Y cada una tiene tu nombre, aunque no lo diga.",
+§f§lSamael:§r §7Pero cada palabra la puse yo. Y cada una tiene tu nombre, aunque no lo diga.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -98,7 +98,7 @@
         {
             "Option": {
                 "OptionType": 1,
-                "Title": "◀ Volver con Alex",
+                "Title": "◀ Volver con Samael",
                 "Dialog": 10420,
                 "DialogCommand": "",
                 "DialogColor": 11184810

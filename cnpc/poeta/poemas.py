@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Veinte poemas originales para Ushio, escritos por Alex el Poeta (inspirados en el espiritu de siete autores).
+# Veinte poemas originales para Ushio, escritos por Samael el Poeta (inspirados en el espiritu de siete autores).
 POEMAS = [
 # ---------------- BENEDETTI ----------------
 ("Lo cotidiano", "Mario Benedetti", "e", [

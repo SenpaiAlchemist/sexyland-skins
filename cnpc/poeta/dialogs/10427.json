@@ -1,9 +1,9 @@
 {
     "DialogId": 10427,
-    "DialogTitle": "Alex: El cuaderno",
-    "DialogText": "§7§o(Alex desata el lazo rojo y te entrega los tres cuadernos con las dos manos)§r
+    "DialogTitle": "Samael: El cuaderno",
+    "DialogText": "§7§o(Samael desata el lazo rojo y te entrega los tres cuadernos con las dos manos)§r
 
-§f§lAlex:§r Para que me leas cuando yo no esté cerca.",
+§f§lSamael:§r Para que me leas cuando yo no esté cerca.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
