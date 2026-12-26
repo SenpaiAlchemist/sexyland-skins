@@ -575,8 +575,41 @@ AC = {
    ["Soy vendedora y no tengo tienda.", "Soy prófuga y no me escondo.", "Mi escaparate tiene quinientos lomos y ninguna silla libre,", "y el dueño del local, que mide las estrellas,", "me mandó callar sin preguntarme el nombre."],
    "Al norte de los rezos, en mitad del agua, sobre piedra de dragón. Ya casi te lo he dicho. Qué vergüenza."),
 }
+
+AC2 = {
+ "Last_Chances": ("SirCalus, ¿sigues dando vueltas? Tienes la luz muy larga y la vista muy corta. Te acerco el candil.",
+   ["Ponte de espaldas a la Catedral y mira al norte.", "Donde se acaba la tierra empieza el agua,", "y donde el agua se cansa hay una torre negra.", "Allí vive el que reparte licencias.", "Yo estoy donde él guarda lo que no quiere que leas."],
+   "Thorne arriba, los libros en medio y yo entre los libros. No hagas ruido al entrar: se despiertan."),
+ "Ushio84": ("Ushio, querida, el primero era para presumir. Este es para que llegues.",
+   ["Mi bosque de papel crece dentro de una torre,", "la torre crece sobre una roca,", "la roca crece en mitad del mar,", "y el mar empieza al norte de Valdoria.", "Su nombre suena a dragón: empieza por Val y no termina en doria."],
+   "Pregunta por la biblioteca. Soy la única que no levanta la vista cuando entras. Es mentira: la levanto."),
+ "Pinki_28": ("¡Pinki! Vale, vale, te hago un mapa. Sin dibujos, que luego me acusan de cosas.",
+   ["Uno: sal de Valdoria por el norte, pasada la Catedral.", "Dos: cruza el agua.", "Tres: sube a la torre de los magos, la de la roca negra.", "Cuatro: busca la sala con más libros que personas.", "Cinco: la del sombrero grande soy yo."],
+   "Si alguien te pide la licencia, dile que vienes a leer. Nunca saben qué contestar a eso."),
+ "RZ_Vergil3": ("Agente Kennedy. Ampliación del informe. Se nota que quiere que la encuentren.",
+   ["Lugar: Torre de los magos, isla al norte de la Catedral.", "Acceso: por mar. O por aire, si le sobra estilo.", "Planta: la de la biblioteca.", "Referencia: el Arcano Cassian trabaja a pocos pasos.", "Descripción: sombrero, máscara, un ojo. No dispare al ojo."],
+   "Traiga la mano lejos de la funda y le prestaré un libro. Es más de lo que ofrecen casi todos."),
+ "Roda33": ("Gran Maestre, le adjunto las indicaciones por triplicado. Las otras dos copias me las he comido.",
+   ["Parta de su Gremio y deje la Catedral a la espalda.", "Siga al norte hasta que el camino pida barca.", "Verá la Torre donde La Alta Concordia sella y resella.", "No suba al despacho del Canciller: quédese en la biblioteca.", "Mostrador no hay. Vendedora, sí."],
+   "Dígales que viene a consultar un reglamento. Le dejarán solo de inmediato."),
+ "SenpaiAlchemist": ("Mi señor Alaric. Segundo acertijo. Ya que finge, finjamos los dos.",
+   ["Al norte de los que le rezan,", "cruzando un mar que le conoce,", "en la torre de Valyria, que mide su cielo,", "hay una biblioteca", "y en ella una bruja que hoy ha barrido por si venía."],
+   "No es un acertijo, lo sé. A usted me daba apuro ponérselo difícil."),
+ "JawiKunFF": ("Jawi, he consultado con tus parientes de papel. Dicen que te lo diga más claro.",
+   ["De Valdoria, al norte.", "Del norte, al mar.", "Del mar, a la isla de piedra negra.", "De la isla, a la torre de los magos.", "De la torre, a la sala de los libros. De los libros, a mí."],
+   "Seis pasos. Un roble tarda más, pero un roble no tiene barca."),
+ "erVeneCEO": ("Valha, no me gusta hacer esperar a quien ya ha esperado bastante.",
+   ["Camina hasta la Catedral y no entres.", "Sigue al norte, hasta oír las olas.", "La torre que se ve sola en el agua es la de Valyria.", "Dentro hay una biblioteca con las luces encendidas.", "Las he dejado encendidas yo."],
+   "Ven cuando quieras. Una página en blanco no caduca."),
+ "Maltasar3": ("Buzarro. Lo estás buscando en una taberna, ¿a que sí? No estoy en una taberna.",
+   ["Mira al norte. El otro norte.", "¿Ves agua? Crúzala. No te la bebas.", "¿Ves una torre negra llena de magos serios? Entra.", "¿Ves libros? Muchos. No los lamas.", "¿Ves un sombrero enorme? Hola."],
+   "Se llama Torre de Valyria. Ya está, ya lo he dicho. Contigo no hay suspense posible."),
+ "nanogallego": ("Kael Draven, un buen protagonista siempre recibe una segunda pista.",
+   ["El dueño del local es el Gran Canciller Thorne.", "El local es una torre en una isla.", "La isla queda al norte de Valdoria, tras la Catedral.", "La sala es la única en la que nadie habla.", "La vendedora es la que sonríe sin cara."],
+   "Ahora ya solo te falta el capítulo en el que apareces tú."),
+}
 SUS = {}
-for nm, (a, vs, z) in AC.items():
+for nm, (a, vs, z) in list(AC.items()) + [(n + '#2', v) for n, v in AC2.items()]:
     SUS[nm] = ["", {"text": "\n✒ ", "color": "dark_purple"}, {"text": "Una voz de mujer te susurra al oído. Huele a tinta.\n", "color": "dark_gray", "italic": True},
                {"text": "«" + a + "\n\n", "color": "light_purple", "italic": True}] + [{"text": "   " + v + "\n", "color": "gold", "italic": True} for v in vs] + [
                {"text": "\n" + z, "color": "light_purple", "italic": True}, {"text": "»\n", "color": "light_purple"}, {"text": "                              — I.\n", "color": "dark_purple", "bold": True}]

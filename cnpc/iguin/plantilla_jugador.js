@@ -377,13 +377,13 @@ function questTurnIn(e) { try { var q = e.quest.getId(); if (q >= 134 && q <= IG
 // ---------- susurros pendientes ----------
 var IGJ_SUS = /*__SUS__*/{};
 function igjSusurro(p) {
-    var nm = "" + p.getName(), l = IGJ_SUS[nm]; if (!l) return;
-    var sd = p.getStoreddata(); if (sd.has("igj_susurro1")) return;
-    var td = p.getTempdata(), t = IGJ_SYS.currentTimeMillis(); if (!td.has("igj_st")) { td.put("igj_st", t); return; } if (t - Number(td.get("igj_st")) < 12000) return;
-    sd.put("igj_susurro1", 1);
+    var nm = "" + p.getName(), sd = p.getStoreddata(), n = !sd.has("igj_susurro1") ? 1 : !sd.has("igj_susurro2") ? 2 : 0; if (!n) return;
+    var l = IGJ_SUS[n == 1 ? nm : nm + "#2"]; if (!l) return;
+    var td = p.getTempdata(), t = IGJ_SYS.currentTimeMillis(); if (!td.has("igj_st")) { td.put("igj_st", t); return; } if (t - Number(td.get("igj_st")) < (n == 1 ? 12000 : 20000)) return;
+    td.put("igj_st", t); sd.put("igj_susurro" + n, 1);
     igjRun("execute as " + nm + " at @s run playsound minecraft:item.book.page_turn master @s ~ ~ ~ 1 0.6"); igjRun("execute as " + nm + " at @s run playsound minecraft:block.amethyst_block.chime master @s ~ ~ ~ 0.8 0.5");
     igjRun("execute as " + nm + " at @s run particle minecraft:enchant ~ ~1.6 ~ 0.8 0.6 0.8 0.6 80 normal @s");
-    igjRun("tellraw " + nm + " " + JSON.stringify(l)); igjLog("acertijo entregado a " + nm);
+    igjRun("tellraw " + nm + " " + JSON.stringify(l)); igjLog("acertijo " + n + " entregado a " + nm);
 }
 
 function tick(e) {
