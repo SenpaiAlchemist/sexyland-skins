@@ -355,7 +355,7 @@ cap(T4, "El Carcelero de la Carne",
  "Con esto podrías parar aquí. Lo tienes casi todo. Yo diría que te lo pensaras.\n\n§5Pero ambos sabemos que falta un capítulo. Bueno. Lo sé yo, y lo sabe el libro.",
  [S("malevolent_shrine", 1), "sokushinbutsu", ("n", "sukuna_finger", 10)], 9000)
 cap(T4, "El Rey de las Maldiciones",
- "Lleva la Bolsa de los Veinte Dedos a un lugar abierto y lejos de Valdoria, úsala sobre cualquier criatura viva y derrota a Ryomen Sukuna. Puedes ir en grupo.",
+ "Lleva la Bolsa de los Veinte Dedos a un lugar abierto de Eldoria (ni Nether ni otros mundos) y lejos de Valdoria, úsala sobre cualquier criatura viva y derrota a Ryomen Sukuna. Puedes ir en grupo.",
  [dict(k="Ryomen Sukuna", n=1, t="sukuna")],
  acc("El libro está cerrado y, aun así, se oye a alguien masticar") + I_ +
  "¿Recuerdas tu pregunta? §o¿Podría un libro completo levantarse y andar?§r\n\n"

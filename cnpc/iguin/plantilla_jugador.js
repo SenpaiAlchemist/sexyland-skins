@@ -12,7 +12,7 @@ var IGJ_BP = Java.type("net.minecraft.core.BlockPos");
 var IGJ_UUID = Java.type("java.util.UUID");
 var IGJ_CHEST = Java.type("net.minecraft.world.entity.EquipmentSlot").valueOf("CHEST");
 var IGJ_ATT = Java.type("net.minecraft.world.entity.ai.attributes.Attributes");
-var IGJ_ULT = 147, IGJ_REY = 5000;
+var IGJ_ULT = 147;
 
 // Guardianes: v = vida base (se multiplica por jugadores cerca), tope = % maximo de vida que pueden perder por segundo
 var IGJ_G = {
@@ -128,11 +128,11 @@ function igjVigilaJefes(p, q, ids) {
         var tg = v.m_19880_(); if (tg.contains("iguin_guardian") || tg.contains("sl_arena_mob")) continue;
         var u = "" + v.m_20148_(), o = IGJ_V[u] || (IGJ_V[u] = { e: v, id: id, js: {} });
         o.e = v; o.js[nm] = 1;
-        // otros mods multiplican su vida segun la zona: se respeta la que marca la regla del servidor (5000)
-        if (id == "furnace_open:sukuna" && !tg.contains("iguin_rey") && v.m_21223_() >= v.m_21233_() - 1) { v.m_20049_("iguin_rey"); if (v.m_21233_() > IGJ_REY) { igjAtrib(v, IGJ_ATT.f_22276_, IGJ_REY); v.m_21153_(v.m_21233_()); } }
-        if (id == "furnace_open:sukuna" && igjEnCiudad(v.m_20185_(), v.m_20189_(), v.m_9236_())) {
+        // en ciudad no se permite; en otras dimensiones los mods multiplican su vida y armadura (x3) y seria imposible
+        var fuera = igjDim(v.m_9236_()) != "minecraft:overworld";
+        if (id == "furnace_open:sukuna" && (fuera || igjEnCiudad(v.m_20185_(), v.m_20189_(), v.m_9236_()))) {
             v.m_146870_(); delete IGJ_V[u]; p.getStoreddata().remove("ign_bolsa"); igjFn(p, "bolsa");
-            p.message("§5✒ La tinta se niega a tomar cuerpo tan cerca de Valdoria. §7La bolsa vuelve a tus manos: llévala mucho más lejos.");
+            p.message(fuera ? "§5✒ El Rey no reconoce este mundo como su mesa. §7La bolsa vuelve a tus manos: ábrela bajo el cielo de Eldoria." : "§5✒ La tinta se niega a tomar cuerpo tan cerca de Valdoria. §7La bolsa vuelve a tus manos: llévala mucho más lejos.");
         }
     }
     for (var k in IGJ_V) {
