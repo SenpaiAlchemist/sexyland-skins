@@ -11,6 +11,7 @@ var IGJ_ITE = Java.type("net.minecraft.world.entity.item.ItemEntity").class;
 var IGJ_BP = Java.type("net.minecraft.core.BlockPos");
 var IGJ_UUID = Java.type("java.util.UUID");
 var IGJ_CHEST = Java.type("net.minecraft.world.entity.EquipmentSlot").valueOf("CHEST");
+var IGJ_ATT = Java.type("net.minecraft.world.entity.ai.attributes.Attributes");
 var IGJ_ULT = 147;
 
 // Guardianes: v = vida base (se multiplica por jugadores cerca), tope = % maximo de vida que pueden perder por segundo
@@ -206,8 +207,7 @@ function igjPagina(p, g) {
     var u2 = "" + ent.m_20148_(), n = igjCerca(l, x, y, z, 48).length || 1, vida = Math.round(G.v * (1 + 0.6 * (n - 1)));
     ent.m_20049_("iguin_guardian"); ent.m_21530_();
     igjRun("data merge entity " + u2 + " {CustomName:'{\"text\":\"" + G.n + "\",\"color\":\"dark_purple\",\"bold\":true}',CustomNameVisible:1b,DeathLootTable:\"minecraft:empty\",HandDropChances:[0f,0f],ArmorDropChances:[0f,0f,0f,0f],PersistenceRequired:1b}");
-    igjRun("attribute " + u2 + " minecraft:generic.max_health base set " + vida);
-    igjRun("attribute " + u2 + " minecraft:generic.attack_damage base set " + G.atk);
+    igjAtrib(ent, IGJ_ATT.f_22276_, vida); igjAtrib(ent, IGJ_ATT.f_22281_, G.atk);
     igjRun("attribute " + u2 + " minecraft:generic.follow_range base set 48");
     ent.m_21153_(ent.m_21233_());
     try { if (ent.m_6710_) ent.m_6710_(mp); } catch (x) { }
@@ -218,6 +218,11 @@ function igjPagina(p, g) {
     igjEn(F, "stopsound @a[distance=..64] record"); igjEn(F, "playsound sexyland:" + (g == "carcelero" ? "arena.rey_de_la_montana" : g == "bestia" ? "arena.furia_del_coloso" : g == "doncella" ? "arena.cabalgata_valquirias" : "arena.tambores_de_guerra") + " record @a[distance=..64] ~ ~ ~ 1.5 1");
     igjEn(F, "title @a[distance=..64] times 10 50 15"); igjEn(F, 'title @a[distance=..64] subtitle {"text":"La página se abre","color":"gray","italic":true}'); igjEn(F, 'title @a[distance=..64] title {"text":"' + G.n + '","color":"dark_purple","bold":true}');
     igjLog(p.getName() + " invoca a " + G.n + " vida " + F.max + " en " + Math.floor(x) + "," + Math.floor(y) + "," + Math.floor(z));
+}
+// fija el valor FINAL del atributo: otros mods multiplican la vida y el dano de las criaturas al aparecer
+function igjAtrib(ent, at, val) {
+    var a = ent.m_21051_(at); if (a == null) return;
+    a.m_22100_(val); var f = a.m_22135_(); if (f > 0 && Math.abs(f - val) > 0.5) a.m_22100_(val * val / f);
 }
 function igjCrea(l, id, x, y, z, yaw, dist) {
     var tp = IGJ_REG.ENTITY_TYPES.getValue(new (Java.type("net.minecraft.resources.ResourceLocation"))(id)), ent = tp.m_20615_(l); if (ent == null) return null;
@@ -278,7 +283,7 @@ function igjCombate(F, ah) {
             var s = igjCrea(F.l, G.s, F.x, F.y, F.z, 360 * i / c, 5.5); if (!s) continue;
             var su = "" + s.m_20148_(); s.m_20049_("iguin_siervo"); s.m_21530_();
             igjRun("data merge entity " + su + " {CustomName:'{\"text\":\"" + G.sn + "\",\"color\":\"gray\"}',DeathLootTable:\"minecraft:empty\",HandDropChances:[0f,0f],ArmorDropChances:[0f,0f,0f,0f]}");
-            igjRun("attribute " + su + " minecraft:generic.max_health base set " + G.sv); s.m_21153_(s.m_21233_());
+            igjAtrib(s, IGJ_ATT.f_22276_, G.sv); s.m_21153_(s.m_21233_());
             igjRun("effect give " + su + " minecraft:glowing 90 0 true"); if (ps.length) try { s.m_6710_(ps[i % ps.length]); } catch (x) { }
             F.siervos.push(s);
         }
