@@ -1,7 +1,7 @@
 {
     "Type": 2,
     "QuestCompletion": 0,
-    "QuestCommand": "function sexyland:yami/premio_4",
+    "QuestCommand": "",
     "QuestFactionPoints": {
         "DecreaseFaction2Points": 0b,
         "OptionFaction2Points": 100,

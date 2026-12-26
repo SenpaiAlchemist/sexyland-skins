@@ -189,7 +189,7 @@ for k, (tit, tipo, txt, obj, oferta, completado, hech, espada, xp) in enumerate(
     kills = obj if tipo == 2 else None
     s = quest(q, nombre, tipo, txt, completado, [], xp, completer="Yami Sukehiro", completion=0,
               nextq=QID[k + 1] if k < 7 else -1, items=items, kills=kills)
-    Q[q] = s.replace('"QuestCommand": ""', '"QuestCommand": "function sexyland:yami/premio_%d"' % (k + 1))
+    Q[q] = s  # premios: sexyland_premios.js (questTurnIn); QuestCommand falla con LuckPerms
 
 # ---------------- final (la felicitacion) ----------------
 NUCLEO_A = (acc("Yami se sienta en el suelo, a tu lado. Enciende un cigarro, pero no se lo fuma. Solo mira el humo subir") + Y +
@@ -274,7 +274,7 @@ def sword(sid):
     n, lore = ESPADAS[sid]
     return ('give @s antimagic:%s{sl_mision:1b,display:{Name:\'{"text":"%s","color":"dark_red","bold":true,"italic":false}\',Lore:[\'{"text":"%s","color":"gray","italic":true}\',\'{"text":"Regalo de Yami Sukehiro · Toros Negros","color":"dark_gray","italic":true}\']}} 1') % (sid, n, lore)
 GRIM_LORE = 'Lore:[\'{"text":"El trébol de cinco hojas guarda un demonio.","color":"gray","italic":true}\',\'{"text":"Regalo de Yami Sukehiro · Toros Negros","color":"dark_gray","italic":true}\']'
-GRIMORIO = 'give @s antimagic:five_leaf_grimoire{sl_mision:1b,display:{Name:\'{"text":"Grimorio de Cinco Hojas","color":"dark_red","bold":true,"italic":false}\',%s}} 1' % GRIM_LORE
+GRIMORIO = 'give @s antimagic:five_leaf_grimoire{sl_mision:1b,"irons_spellbooks:spell_container":{spellWheel:1b,mustEquip:1b,maxSpells:8,data:[]},display:{Name:\'{"text":"Grimorio de Cinco Hojas","color":"dark_red","bold":true,"italic":false}\',%s}} 1' % GRIM_LORE
 ORDEN = list(ESP)
 GRIM_FULL = ('give @s antimagic:five_leaf_grimoire{sl_mision:1b,"irons_spellbooks:spell_container":{spellWheel:1b,mustEquip:1b,maxSpells:8,data:[%s]},'
              'display:{Name:\'{"text":"Grimorio de Cinco Hojas · Despertado","color":"dark_red","bold":true,"italic":false}\',%s},Enchantments:[{id:"minecraft:unbreaking",lvl:1s}]} 1') % (

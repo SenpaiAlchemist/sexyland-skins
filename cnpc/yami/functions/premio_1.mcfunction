@@ -1,5 +1,5 @@
 power grant @s sexyland:antimagia_conjuros
-give @s antimagic:five_leaf_grimoire{sl_mision:1b,display:{Name:'{"text":"Grimorio de Cinco Hojas","color":"dark_red","bold":true,"italic":false}',Lore:['{"text":"El trébol de cinco hojas guarda un demonio.","color":"gray","italic":true}','{"text":"Regalo de Yami Sukehiro · Toros Negros","color":"dark_gray","italic":true}']}} 1
+give @s antimagic:five_leaf_grimoire{sl_mision:1b,"irons_spellbooks:spell_container":{spellWheel:1b,mustEquip:1b,maxSpells:8,data:[]},display:{Name:'{"text":"Grimorio de Cinco Hojas","color":"dark_red","bold":true,"italic":false}',Lore:['{"text":"El trébol de cinco hojas guarda un demonio.","color":"gray","italic":true}','{"text":"Regalo de Yami Sukehiro · Toros Negros","color":"dark_gray","italic":true}']}} 1
 give @s irons_spellbooks:scroll{"irons_spellbooks:spell_container":{spellWheel:0b,mustEquip:0b,maxSpells:1,data:[{locked:1b,id:"antimagic:anti_magic_slash",index:0,level:5}]},sl_mision:1b,display:{Lore:['{"text":"Lección de Yami Sukehiro","color":"dark_red","italic":true}']}} 1
 stopsound @s record
 playsound sexyland:mision.mision_completada record @s ~ ~ ~ 0.8 1
