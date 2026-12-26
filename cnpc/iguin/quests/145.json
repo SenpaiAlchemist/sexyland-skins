@@ -1,0 +1,64 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Soplas sobre la página, como ella te indica. La letra se pone al rojo. Por un momento en la biblioteca hace verano, y en la ventana amanece por el lado equivocado)§r
+
+§5§lIguin:§r §4Horno: Abierto.§r
+
+§7§o(Iguin se ha quedado muy quieta. Cuando habla, ya no juega)§r
+
+§5§lIguin:§r Perdona. Es la primera vez que lo veo encendido. Llevo buscándolo desde que tenía cara.
+
+Ese fuego se come lo que quiera que le señales. §lSeñala con cuidado.§r Te doy también a §6Kamutoke§r, el rayo de su mano izquierda, y otros §ccinco dedos§r. Ya son diez. §7La mitad de un rey. Dicen que es la mitad que todavía escucha.
+
+§6✦ Horno: Abierto (nv. 5)
+§6✦ Kamutoke, el Rayo
+§6✦ 5 × Dedo del Rey (traducción)",
+    "Text": "Baja al Nether y abate allí a 25 blazes, 10 esqueletos wither y 5 ghasts.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto XII: Horno: Abierto",
+    "QuestRepeat": 0,
+    "RewardExp": 7000,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 25,
+            "Slot": "Blazes en el Nether"
+        },
+        {
+            "Value": 10,
+            "Slot": "Esqueletos wither en el Nether"
+        },
+        {
+            "Value": 5,
+            "Slot": "Ghasts en el Nether"
+        }
+    ]
+}

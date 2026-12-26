@@ -1,0 +1,62 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(La biblioteca está vacía. Iguin ha mandado a todos a casa. Sobre la mesa hay dos tazas)§r
+
+§5§lIguin:§r Has vuelto igual. §7Lo he comprobado tres veces mientras subías la escalera.§r
+
+El §4Santuario Malévolo§r: su cocina entera, desplegada sobre el mundo. Todo lo que esté dentro es ingrediente. §lTodo.§r También tus amigos, si no miras. La §5Momia del Monje§r, que se dejó morir despacio para que un cuerpo aguantara lo que ningún cuerpo aguanta. Y los §cdiez dedos que faltaban§r. Veinte.
+
+§7§o(Aparta su taza. No ha bebido)§r
+
+§5§lIguin:§r Con esto podrías parar aquí. Lo tienes casi todo. Yo diría que te lo pensaras.
+
+§5Pero ambos sabemos que falta un capítulo. Bueno. Lo sé yo, y lo sabe el libro.
+
+§6✦ Santuario Malévolo (nv. 1)
+§6✦ Momia del Monje Vivo
+§6✦ 10 × Dedo del Rey (traducción)",
+    "Text": "Abate a 40 criaturas con la magia del Rey y vence al Carcelero de la Carne. Rompe su página en el Nether, en una sala amplia. Lleva compañía.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto XIII: El Carcelero de la Carne",
+    "QuestRepeat": 0,
+    "RewardExp": 9000,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 40,
+            "Slot": "Abatidos con la magia del Rey"
+        },
+        {
+            "Value": 1,
+            "Slot": "El Carcelero de la Carne"
+        }
+    ]
+}

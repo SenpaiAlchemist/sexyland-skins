@@ -1,0 +1,190 @@
+{
+    "DialogId": 10544,
+    "DialogTitle": "Iguin: El maestro del parche",
+    "DialogText": "§7§o(Un aleteo. Una mariposa de luz cruza la sala. Iguin la atrapa entre dos páginas y cierra el libro)§r
+
+§5§lIguin:§r Las manda él. Vuelan fatal, las pobres. §bQifrey§r, el del Gremio. Qué maestro tan paciente. Qué sonrisa tan bien planchada.
+
+Te habrá contado que busca unos cuadernos desaparecidos. §7No te habrá contado que los tengo yo, ni qué pone en ellos.§r Nada de recetas para hacer el mal, no te asustes. Son §lpreguntas§r. Las preguntas de un niño al que le quitaron un ojo y que lleva media vida queriendo saber §ocon qué derecho§r.
+
+Él dice que nos persigue por justicia. Yo digo que nos persigue porque una parte de él §5leyó esos cuadernos y quiso pasar la página§r. El día que lo haga ya no necesitará que nadie le busque el ojo que le falta.
+
+§7No le digas que estoy aquí. O díselo. Me aburre jugar sola.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Otra historia",
+                "Dialog": 10560,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10530,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10531,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10532,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10533,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10534,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10535,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 6
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10536,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 7
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10537,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 8
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10538,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 9
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10539,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 10
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10540,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 11
+        }
+    ],
+    "ModRev": 18
+}

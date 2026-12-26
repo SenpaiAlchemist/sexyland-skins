@@ -1,0 +1,62 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Iguin junta tus manos con las suyas, delante del candil. En la pared, dos perros levantan las orejas)§r
+
+§5§lIguin:§r Quietos. Quietos… §fHola.§r
+
+La sombra de Gojō ha venido corriendo, pobrecita, nunca la saca de paseo. La de Toji me ha pedido un adelanto.
+
+Tres contratos. Los §fPerros§r ya son tuyos: llámalos y vendrán. El §bNue§r y el §bSapo§r tienes que §lvencerlos§r: la primera vez que los llames saldrán a probarte. §7Pierdes y se van. Ganas y se quedan para siempre. Ojalá la gente fuera tan clara.
+
+§6✦ Contrato: Perros Divinos (nv. 10)
+§6✦ Contrato: Nue (nv. 10)
+§6✦ Contrato: Sapo (nv. 10)",
+    "Text": "Abate a 40 monstruos en la oscuridad, bajo techo y sin luz (cuevas, criptas, minas), y habla en el Gremio con Satoru Gojō y con Toji Fushiguro.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto VII: Un juego de manos",
+    "QuestRepeat": 0,
+    "RewardExp": 3800,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 40,
+            "Slot": "Abatidos en la oscuridad"
+        },
+        {
+            "Value": 1,
+            "Slot": "Sombra de Satoru Gojō"
+        },
+        {
+            "Value": 1,
+            "Slot": "Sombra de Toji Fushiguro"
+        }
+    ]
+}

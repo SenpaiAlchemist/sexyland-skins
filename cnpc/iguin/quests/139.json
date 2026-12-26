@@ -1,0 +1,59 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Un hilo rojo sale de tu manga y vuelve solo al lomo del libro. Iguin le hace un nudo)§r
+
+§5§lIguin:§r Cosida. Descansa, compañera.
+
+Te deja dos puntadas. §cJie Cero§r: el corte sin distancia, el que llega antes de haber salido. Y §cTajo Infinito§r, que es exactamente lo que parece y por lo que te pido que no estornudes mientras lo lanzas.
+
+El kimono blanco es del propio Rey. §5Fíjate: ni una mancha. En todos los grabados aparece rodeado de ruinas, y ni una mancha.
+
+§6✦ Jie Cero (nv. 3)
+§6✦ Tajo Infinito (nv. 5)
+§6✦ Kimono Blanco del Rey
+§6✦ Hakama Blanco del Rey",
+    "Text": "Abate a 15 illagers (saqueadores, vindicadores, evocadores o devastadores) y vence a la Doncella de los Mil Cortes. Rompe su página a cielo abierto en un lugar alto: altura 110 o más.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto VI: La Doncella de los Mil Cortes",
+    "QuestRepeat": 0,
+    "RewardExp": 3500,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 15,
+            "Slot": "Illagers"
+        },
+        {
+            "Value": 1,
+            "Slot": "La Doncella de los Mil Cortes"
+        }
+    ]
+}

@@ -1,0 +1,1 @@
+give @s furnace_open:finger_pouch{sl_mision:1b,display:{Name:'{"text": "Bolsa de los Veinte Dedos", "color": "dark_red", "bold": true, "italic": false}',Lore:['{"text": "Úsala sobre una criatura viva, lejos de Valdoria.", "color": "gray", "bold": false, "italic": true}','{"text": "De la colección de Iguin", "color": "dark_purple", "bold": false, "italic": true}']}} 1

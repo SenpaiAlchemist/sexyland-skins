@@ -1,0 +1,348 @@
+{
+    "DialogId": 10562,
+    "DialogTitle": "Iguin: Copias y recambios",
+    "DialogText": "§7§o(Suspira, abre un cajón y saca una pila de copias con tu nombre)§r
+
+§5§lIguin:§r Lo sabía. §7Siempre hago copias. La gente pierde hasta los ojos.§r
+
+Los §lpergaminos§r de un capítulo que ya hayas terminado te los vuelvo a escribir, §eun capítulo cada 24 horas§r: me duele la muñeca. Las §lPáginas Selladas§r y la §lBolsa§r, siempre que la misión siga en curso y no la lleves encima.
+
+§8Escribe los pergaminos en tu grimorio con una mesa de inscripción. Leídos del rollo, se consumen.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Dame otra vez la Página Sellada",
+                "Dialog": 10624,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Dame otra vez la Página Sellada",
+                "Dialog": 10625,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Dame otra vez la Página Sellada",
+                "Dialog": 10626,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Dame otra vez la Página Sellada",
+                "Dialog": 10627,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🎒 Dame otra Bolsa de los Veinte Dedos",
+                "Dialog": 10628,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo I: La primera página",
+                "Dialog": 10631,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 5
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo II: Tinta de abismo",
+                "Dialog": 10632,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 6
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo III: El Escriba sin Ojos",
+                "Dialog": 10633,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 7
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo IV: Los que cortan primero",
+                "Dialog": 10634,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 8
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo VI: La Doncella de los Mil Cortes",
+                "Dialog": 10635,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 9
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo VII: Un juego de manos",
+                "Dialog": 10636,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 10
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo VIII: El que doma y el domado",
+                "Dialog": 10637,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 11
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo IX: Ofrenda para un entierro",
+                "Dialog": 10638,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 12
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo X: La Bestia de la Rueda Rota",
+                "Dialog": 10639,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 13
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo XII: Horno: Abierto",
+                "Dialog": 10640,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 14
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo XIII: El Carcelero de la Carne",
+                "Dialog": 10641,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 15
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📜 Copias del capítulo XIV: El Rey de las Maldiciones",
+                "Dialog": 10642,
+                "DialogCommand": "",
+                "DialogColor": 5635925
+            },
+            "OptionSlot": 16
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10530,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 17
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10531,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 18
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10532,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 19
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10533,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 20
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10534,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 21
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10535,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 22
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10536,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 23
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10537,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 24
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10538,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 25
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10539,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 26
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10540,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 27
+        }
+    ],
+    "ModRev": 18
+}

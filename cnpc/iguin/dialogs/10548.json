@@ -1,0 +1,202 @@
+{
+    "DialogId": 10548,
+    "DialogTitle": "Iguin: Los Veinte Sellos",
+    "DialogText": "§7§o(Pone las dos manos sobre la mesa, con los dedos muy separados. Los cuenta en voz baja. Parece que le salen más de diez)§r
+
+§5§lIguin:§r No pudieron matarlo. Ni el hierro ni el rayo ni la plegaria. Así que llamaron a los únicos a los que nadie había invitado: §llos escribas§r.
+
+Los escribas no pelearon. Lo §odescribieron§r. Durante veinte noches copiaron cada hueso, cada gesto, cada antojo. Y la última noche, cuando el Rey se rio, descubrió que la risa ya no estaba en su boca: §5estaba en la página§r. Lo repartieron en veinte dedos, y cada dedo es un capítulo.
+
+Ese chico del Gremio, §cYuji§r, se tragó uno. De verdad, de los originales. §7Tiene mala suerte y buen corazón, que es la combinación más cara que existe.§r
+
+Los míos son otra cosa. Son §ltraducciones§r. Yo no tengo al Rey: tengo su letra. Quien come uno no recibe un huésped, recibe un párrafo. §7Un párrafo muy fuerte. Endurece la piel, ensancha el pecho, y si tragas suficientes te salen… maneras de rey.§r
+
+¿Que si un libro completo podría levantarse y andar? §5Qué buena pregunta. Guárdala para el último capítulo.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔥 ¿Y el libro que está caliente?",
+                "Dialog": 10549,
+                "DialogCommand": "",
+                "DialogColor": 16733525
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "📖 Otra historia",
+                "Dialog": 10560,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10530,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10531,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10532,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10533,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 5
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10534,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 6
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10535,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 7
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10536,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 8
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10537,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 9
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10538,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 10
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10539,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 11
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10540,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 12
+        }
+    ],
+    "ModRev": 18
+}

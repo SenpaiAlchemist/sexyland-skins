@@ -1,0 +1,54 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Te da la vuelta a la mano y mira la palma, como una adivina. Hay una línea nueva)§r
+
+§5§lIguin:§r Ya no aprietas los dientes al cortar. Bien. Entonces te toca el hermano mayor.
+
+§cHendir.§r §cBa.§r Desmembrar corta siempre igual, le da lo mismo una puerta que un rey. Hendir §lpregunta§r. Toca al otro, mide cuánto aguanta y le da exactamente eso, §oy una pizca más§r. §7Es el hechizo más educado que conozco. Y el que menos me gusta ver.
+
+§6✦ Hendir (Ba) (nv. 3)",
+    "Text": "Abate a 20 criaturas usando la magia del Rey (hechizos de este libro) y a otras 15 sin llevar nada puesto en el pecho.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto IV: Los que cortan primero",
+    "QuestRepeat": 0,
+    "RewardExp": 2800,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 20,
+            "Slot": "Abatidos con la magia del Rey"
+        },
+        {
+            "Value": 15,
+            "Slot": "Abatidos sin peto"
+        }
+    ]
+}

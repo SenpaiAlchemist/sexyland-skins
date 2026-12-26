@@ -1,0 +1,63 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(La máscara de Iguin está sobre la mesa. Ella está de espaldas, mirando por la ventana. No se gira)§r
+
+§5§lIguin:§r Lo he notado. Aquí también. Todas las páginas han soltado el aire a la vez.
+
+¿Sabes lo último que hizo? El libro lo ha apuntado. §lSe rio.§r No de ti. Creo que es la primera vez que alguien le lleva la contraria hasta el final. Te ha dejado su último corte, §4el que Parte el Mundo§r, escrito de su puño y letra. §7Con una falta de ortografía. Me he echado a llorar por una falta de ortografía.§r
+
+Y yo te he recopiado todo lo demás en su forma más alta. Ya no hay nada en «Horno: Abierto» que no sepas.
+
+§5Vuelve a hablar conmigo cuando quieras. Me gustaría decirte una cosa, y necesito un momento para ponerme la cara.
+
+§6✦ Tajo que Parte el Mundo (nv. 10)
+§6✦ Desmembrar (Jie) (nv. 10)
+§6✦ Hendir (Ba) (nv. 10)
+§6✦ Cuadrícula de Tajos (nv. 10)
+§6✦ Jie Cero (nv. 10)
+§6✦ Tajo Infinito (nv. 10)
+§6✦ Horno: Abierto (nv. 10)
+§6✦ Cesta de Mimbre Hueca (nv. 10)
+§6✦ Rostro del Cuerpo Original
+§6✦ Torso del Cuerpo Original",
+    "Text": "Lleva la Bolsa de los Veinte Dedos a un lugar abierto y lejos de Valdoria, úsala sobre cualquier criatura viva y derrota a Ryomen Sukuna. Puedes ir en grupo.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto XIV: El Rey de las Maldiciones",
+    "QuestRepeat": 0,
+    "RewardExp": 12000,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 1,
+            "Slot": "Ryomen Sukuna"
+        }
+    ]
+}

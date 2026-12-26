@@ -1,0 +1,97 @@
+{
+    "DialogId": 10596,
+    "DialogTitle": "Iguin: El Rey de las Maldiciones",
+    "DialogText": "§7§o(El libro está cerrado y, aun así, se oye a alguien masticar)§r
+
+§5§lIguin:§r ¿Recuerdas tu pregunta? §o¿Podría un libro completo levantarse y andar?§r
+
+Veinte capítulos. Un monje. Una boca. §4Sí.§r
+
+Los escribas no cometieron ningún error. Lo cometí yo: §llo he traducido demasiado bien§r. Si se queda ahí dentro, acabará por abrir la cubierta él solo, y no elegirá un descampado. Elegirá una ciudad con hambre.
+
+Así que elígelo tú. En esta bolsa va todo él. Llévala §lmuy lejos de Valdoria§r, a campo abierto, y úsala §lsobre un ser vivo§r. Él aparecerá al lado. §7Una gallina sirve. Discúlpate con la gallina.§r
+
+Tiene cuatro brazos; quítaselos. Aprende de cada golpe; no te repitas. Si levanta su santuario, la §5Cesta de Mimbre§r es lo único que lo aguanta. §7Por eso fue lo primero que te enseñé. Yo ya sabía dónde acababa esto.§r
+
+§lLleva a todos los que tengas.§r Él nunca llevó a nadie. §5Es lo único que nunca aprendió.
+
+§8Tomo IV · Carne · Capítulo XIV de XIV§r
+§8Recompensa: §6Tajo que Parte el Mundo (nv. 10)§8, §6Desmembrar (Jie) (nv. 10)§8, §6Hendir (Ba) (nv. 10)§8, §6Cuadrícula de Tajos (nv. 10)§8, §6Jie Cero (nv. 10)§8, §6Tajo Infinito (nv. 10)§8, §6Horno: Abierto (nv. 10)§8, §6Cesta de Mimbre Hueca (nv. 10)§8, §6Rostro del Cuerpo Original§8, §6Torso del Cuerpo Original",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 6,
+    "AvailabilityQuestId": 147,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 1,
+    "AvailabilityQuest2Id": 146,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ Escribe mi nombre en la página.",
+                "Dialog": 10597,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Déjame pensarlo",
+                "Dialog": 10561,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

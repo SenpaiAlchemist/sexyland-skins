@@ -1,0 +1,57 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Cuando entras, el libro se abre solo. En la doble página central, una rueda de ocho radios gira despacio. Esta vez, completa)§r
+
+§5§lIguin:§r La has arreglado. ¿Te das cuenta? Mil años dando vueltas en falso, y bastó con que alguien §lno repitiera el mismo golpe§r. Voy a escribirlo en algún sitio.
+
+§5Las Diez Sombras§r, enteras, en un solo hechizo. Con el §4General§r incluido. No te he dicho su nombre en voz alta y no pienso hacerlo. Está en el centro de la rueda. §lNo lo llames para presumir.§r
+
+Y la §6Rueda§r, para tu cabeza. §7Nostradamus sabe abrir el hueco, si todavía no lo tienes. Dile que vas de parte de nadie.
+
+§6✦ Las Diez Sombras (nv. 10)
+§6✦ Rueda de la Adaptación",
+    "Text": "Doma en total a 4 shikigamis (los Perros no cuentan) y vence a la Bestia de la Rueda Rota. Rompe su página de noche, a cielo abierto y a más de mil bloques de Valdoria.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto X: La Bestia de la Rueda Rota",
+    "QuestRepeat": 0,
+    "RewardExp": 5500,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 4,
+            "Slot": "Shikigamis domados en total"
+        },
+        {
+            "Value": 1,
+            "Slot": "La Bestia de la Rueda Rota"
+        }
+    ]
+}

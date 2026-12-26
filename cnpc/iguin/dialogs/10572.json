@@ -1,0 +1,91 @@
+{
+    "DialogId": 10572,
+    "DialogTitle": "Iguin: Tinta de abismo",
+    "DialogText": "§7§o(Saca un tintero vacío. Al ponerlo boca abajo cae una sola gota, que se niega a tocar la mesa)§r
+
+§5§lIguin:§r Problema de intendencia. El segundo capítulo es glotón: se bebe la tinta corriente y la escupe en verso libre.
+
+Necesito §e32 esencias arcanas§r, para que sepa a algo. §e16 tintas luminosas§r, de las que sangran los calamares donde no llega el sol. §e4 fragmentos de eco§r de las ciudades antiguas, para que la tinta recuerde lo que oye. Y §e16 libros§r en los que equivocarme. §7Me equivoco mucho. Es la única forma de aprender que no han prohibido.§r
+
+Cuidado con los ecos: allí abajo vive algo ciego. §5No te ofendas si no te devuelve el saludo.
+
+§8Tomo I · Tinta · Capítulo II de XIV§r
+§8Recompensa: §6Desmembrar (Jie) (nv. 3)",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 6,
+    "AvailabilityQuestId": 135,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 1,
+    "AvailabilityQuest2Id": 134,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ Escribe mi nombre en la página.",
+                "Dialog": 10573,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Déjame pensarlo",
+                "Dialog": 10561,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

@@ -1,0 +1,93 @@
+{
+    "DialogId": 10588,
+    "DialogTitle": "Iguin: La Bestia de la Rueda Rota",
+    "DialogText": "§7§o(Iguin no se sienta. Mantiene la mano apoyada en el libro, como quien sujeta a un perro grande)§r
+
+§5§lIguin:§r El tercer guardián no era escriba. Era un copista de bestias que intentó dibujar la §4Rueda de Ocho Radios§r. Le salió bien el animal y mal la rueda. §7Imagínate algo que intenta adaptarse y no sabe a qué.§r
+
+Vete lejos. §lMás de mil pasos de la capital§r, de noche, a cielo abierto. Y escúchame, que esto sí es importante:
+
+§cSi la golpeas siempre igual, aprende.§r Tres tajos seguidos del mismo hechizo y el cuarto le hará cosquillas. §lAlterna.§r Espada, hechizo, sombra, flecha, un zapato si hace falta. §5La rueda solo odia una cosa: la imaginación.§r
+
+Y no vayas solo. Que te acompañen §e4 sombras domadas§r. §7Los humanos también valen.
+
+§8Tomo III · Sombra · Capítulo X de XIV§r
+§8Recompensa: §6Las Diez Sombras (nv. 10)§8, §6Rueda de la Adaptación",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 6,
+    "AvailabilityQuestId": 143,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 1,
+    "AvailabilityQuest2Id": 142,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ Escribe mi nombre en la página.",
+                "Dialog": 10589,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Déjame pensarlo",
+                "Dialog": 10561,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

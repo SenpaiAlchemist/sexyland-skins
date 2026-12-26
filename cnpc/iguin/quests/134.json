@@ -1,0 +1,63 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Las tres sombras se escurren desde tus manos hasta el papel. La página se llena sola, con una letra que parece hecha a cuchillo)§r
+
+§5§lIguin:§r Mira qué obedientes. La de Cassian ha pedido perdón al entrar. La de Mildr rezaba. La de Qifrey… §7la de Qifrey ha intentado leer la página siguiente.§r
+
+Ahora el libro te conoce, y ya puede enseñarte. Empezaremos por no morir: la §5Cesta de Mimbre Hueca§r, el único plato del recetario que sirve para que §ono te cocinen a ti§r. Y esto, para pensar despacio.
+
+§6✦ Kiseru del Rey
+§6✦ Cesta de Mimbre Hueca (nv. 1)",
+    "Text": "Derrota a 15 hechiceros hostiles (brujas, evocadores, nigromantes, piromantes...) y roba la sombra de tinta de tres sabios hablando con ellos: Qifrey, en el Gremio; el Sumo Sacerdote Mildr, en la Catedral; y el Arcano Cassian, aquí en la Torre.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto I: La primera página",
+    "QuestRepeat": 0,
+    "RewardExp": 1500,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 15,
+            "Slot": "Hechiceros hostiles"
+        },
+        {
+            "Value": 1,
+            "Slot": "Sombra de Qifrey"
+        },
+        {
+            "Value": 1,
+            "Slot": "Sombra de Mildr"
+        },
+        {
+            "Value": 1,
+            "Slot": "Sombra de Cassian"
+        }
+    ]
+}

@@ -1,0 +1,611 @@
+{
+    "DialogId": 10561,
+    "DialogTitle": "«Horno: Abierto»",
+    "DialogText": "§7§o(Iguin coloca el libro frente a ti y lo gira para que puedas leerlo. Pesa más de lo que debería)§r
+
+§5§lIguin:§r Catorce capítulos en cuatro tomos. §7Se leen en orden y una sola vez.§r Al final sabrás todo lo que supo el Rey de las Maldiciones, y tendrás todo lo que tuvo.
+
+§8Tomo I · Tinta§7 — aprender a leer.
+§8Tomo II · Filo§7 — aprender a cortar.
+§8Tomo III · Sombra§7 — aprender a no estar solo.
+§8Tomo IV · Carne§7 — aprender a parar.§r
+
+§5Los enemigos difíciles cuentan para todos los lectores que estén cerca. Leer en compañía no es trampa.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 0,
+    "AvailabilityQuestId": -1,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ I · La primera página",
+                "Dialog": 10570,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ I · La primera página (en curso)",
+                "Dialog": 10600,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 1
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ II · Tinta de abismo",
+                "Dialog": 10572,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 2
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ II · Tinta de abismo (en curso)",
+                "Dialog": 10601,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 3
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ III · El Escriba sin Ojos",
+                "Dialog": 10574,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 4
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ III · El Escriba sin Ojos (en curso)",
+                "Dialog": 10602,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 5
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ IV · Los que cortan primero",
+                "Dialog": 10576,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 6
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ IV · Los que cortan primero (en curso)",
+                "Dialog": 10603,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 7
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ V · La sed del tridente",
+                "Dialog": 10578,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 8
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ V · La sed del tridente (en curso)",
+                "Dialog": 10604,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 9
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ VI · La Doncella de los Mil Cortes",
+                "Dialog": 10580,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 10
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ VI · La Doncella de los Mil Cortes (en curso)",
+                "Dialog": 10605,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 11
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ VII · Un juego de manos",
+                "Dialog": 10582,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 12
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ VII · Un juego de manos (en curso)",
+                "Dialog": 10606,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 13
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ VIII · El que doma y el domado",
+                "Dialog": 10584,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 14
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ VIII · El que doma y el domado (en curso)",
+                "Dialog": 10607,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 15
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ IX · Ofrenda para un entierro",
+                "Dialog": 10586,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 16
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ IX · Ofrenda para un entierro (en curso)",
+                "Dialog": 10608,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 17
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ X · La Bestia de la Rueda Rota",
+                "Dialog": 10588,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 18
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ X · La Bestia de la Rueda Rota (en curso)",
+                "Dialog": 10609,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 19
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ XI · El inquilino",
+                "Dialog": 10590,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 20
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ XI · El inquilino (en curso)",
+                "Dialog": 10610,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 21
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ XII · Horno: Abierto",
+                "Dialog": 10592,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 22
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ XII · Horno: Abierto (en curso)",
+                "Dialog": 10611,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 23
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ XIII · El Carcelero de la Carne",
+                "Dialog": 10594,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 24
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ XIII · El Carcelero de la Carne (en curso)",
+                "Dialog": 10612,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 25
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ XIV · El Rey de las Maldiciones",
+                "Dialog": 10596,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 26
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "⏳ XIV · El Rey de las Maldiciones (en curso)",
+                "Dialog": 10613,
+                "DialogCommand": "",
+                "DialogColor": 11141290
+            },
+            "OptionSlot": 27
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔓 Nota al margen: la primera sombra",
+                "Dialog": 10620,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 28
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔓 Nota al margen: la costurera",
+                "Dialog": 10621,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 29
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔓 Nota al margen: la rueda",
+                "Dialog": 10622,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 30
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🔓 Nota al margen: quien cerró el libro",
+                "Dialog": 10623,
+                "DialogCommand": "",
+                "DialogColor": 5636095
+            },
+            "OptionSlot": 31
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10650,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 32
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10651,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 33
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10652,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 34
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10653,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 35
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10654,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 36
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10655,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 37
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10656,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 38
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10657,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 39
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10658,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 40
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "🏆 Lo que Iguin quería decirte",
+                "Dialog": 10659,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 41
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10530,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 42
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10531,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 43
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10532,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 44
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10533,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 45
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10534,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 46
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10535,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 47
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10536,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 48
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10537,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 49
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10538,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 50
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10539,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 51
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver con Iguin",
+                "Dialog": 10540,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 52
+        },
+        {
+            "Option": {
+                "OptionType": 0,
+                "Title": "Cerrar el libro.",
+                "Dialog": -1,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 53
+        }
+    ],
+    "ModRev": 18
+}

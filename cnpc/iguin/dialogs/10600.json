@@ -1,0 +1,84 @@
+{
+    "DialogId": 10600,
+    "DialogTitle": "Iguin: La primera página (en curso)",
+    "DialogText": "§7§o(Iguin pone el oído sobre el libro)§r
+
+§5§lIguin:§r Aún no. §7La página sigue murmurando. Eso es que falta algo.§r
+
+§eHorno Abierto I: La primera página§r
+§7Derrota a 15 hechiceros hostiles (brujas, evocadores, nigromantes, piromantes...) y roba la sombra de tinta de tres sabios hablando con ellos: Qifrey, en el Gremio; el Sumo Sacerdote Mildr, en la Catedral; y el Arcano Cassian, aquí en la Torre.
+
+§5·§r §fHechiceros hostiles §7(15)
+§5·§r §fSombra de Qifrey §7(1)
+§5·§r §fSombra de Mildr §7(1)
+§5·§r §fSombra de Cassian §7(1)
+
+§8El progreso se ve en tu registro de misiones. Al terminar, vuelve a hablarme.",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 3,
+    "AvailabilityQuestId": 134,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 0,
+    "AvailabilityQuest2Id": -1,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Volver",
+                "Dialog": 10561,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 0
+        }
+    ],
+    "ModRev": 18
+}

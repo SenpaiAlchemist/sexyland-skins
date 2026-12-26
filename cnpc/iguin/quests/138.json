@@ -1,0 +1,73 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Coloca las piezas en círculo y lee en voz alta una lista de naufragios. Al séptimo nombre, el tridente viejo se resquebraja y de dentro sale otro, brillante, chorreando agua que huele a tormenta)§r
+
+§5§lIguin:§r Cógelo tú. §lNo, por ahí no.§r Bien.
+
+Mientras lo sostengas, el aire te hará de escalera, y se cobrará en maná cada escalón. §5Vigila la reserva: la gravedad no tiene sentido del humor.§r
+
+§7Y si ves a una señora furiosa hecha de olas preguntando por él, tú y yo no nos conocemos.
+
+§6✦ Hiten, el Tridente",
+    "Text": "Lleva a Iguin 1 corazón del mar, 8 conchas de nautilo, 32 cristales de prismarina y 1 tridente (da igual lo gastado que esté).",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto V: La sed del tridente",
+    "QuestRepeat": 0,
+    "RewardExp": 3000,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 1b,
+    "IgnoreDamage": 1b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:heart_of_the_sea",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:nautilus_shell",
+                "Count": 8b
+            },
+            {
+                "Slot": 2b,
+                "id": "minecraft:prismarine_crystals",
+                "Count": 32b
+            },
+            {
+                "Slot": 3b,
+                "id": "minecraft:trident",
+                "Count": 1b
+            }
+        ]
+    }
+}

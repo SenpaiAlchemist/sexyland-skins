@@ -1,0 +1,91 @@
+{
+    "DialogId": 10578,
+    "DialogTitle": "Iguin: La sed del tridente",
+    "DialogText": "§7§o(Despliega un mapa del fondo del mar. Está mojado. Lleva mojado, dice, cuatrocientos años)§r
+
+§5§lIguin:§r El Rey tuvo un tridente. §bHiten.§r Se lo quitó a un dios del agua que no volvió a necesitarlo. Quien lo empuña §lno pisa el suelo§r, porque el suelo es para los que caen.
+
+Se perdió bajo el Mar de las Brumas, y no pienso bucear con este sombrero. Pero los objetos son como las palabras: si reúnes las letras adecuadas, §5la palabra aparece§r.
+
+Tráeme un §ecorazón del mar§r, §e8 conchas de nautilo§r, §e32 cristales de prismarina§r y un §etridente§r corriente, de los que llevan los ahogados. §7Pídeselo con firmeza. No lo sueltan por las buenas.
+
+§8Tomo II · Filo · Capítulo V de XIV§r
+§8Recompensa: §6Hiten, el Tridente",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 6,
+    "AvailabilityQuestId": 138,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 1,
+    "AvailabilityQuest2Id": 137,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ Escribe mi nombre en la página.",
+                "Dialog": 10579,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Déjame pensarlo",
+                "Dialog": 10561,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

@@ -1,0 +1,26 @@
+{
+ "hidden": true,
+ "type": "otherworldorigins:allowed_spells",
+ "entries": [
+  "@furnace_open:sukuna",
+  "furnace_open:jie",
+  "furnace_open:ba",
+  "furnace_open:grid_slash",
+  "furnace_open:slash_infinity",
+  "furnace_open:zero_jie",
+  "furnace_open:world_slash",
+  "furnace_open:malevolent_shrine",
+  "furnace_open:hollow_wicker_basket",
+  "furnace_open:zao_kai",
+  "furnace_open:ten_shadows",
+  "furnace_open:shadow_dogs",
+  "furnace_open:shadow_nue",
+  "furnace_open:shadow_toad",
+  "furnace_open:shadow_great_serpent",
+  "furnace_open:shadow_max_elephant",
+  "furnace_open:shadow_rabbit_escape",
+  "furnace_open:shadow_round_deer",
+  "furnace_open:shadow_piercing_ox",
+  "furnace_open:shadow_tiger_funeral_white"
+ ]
+}

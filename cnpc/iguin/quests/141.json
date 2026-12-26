@@ -1,0 +1,54 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Algo enorme se posa en el tejado de la Torre. Desde el patio, un guardia grita. Iguin sirve el té)§r
+
+§5§lIguin:§r ¿Es el tuyo? Dile que no se coma las gárgolas.
+
+Te he visto la cara al entrar. §lNo parecías alguien que ha ganado. Parecías alguien a quien han elegido.§r Recuerda esa diferencia cuando llegues al último tomo, porque el Rey no la entendió nunca.
+
+Tres contratos más. La §bSerpiente§r, el §bElefante§r y los §bConejos§r. §5De los conejos no te rías. Todos se ríen. Un rato.
+
+§6✦ Contrato: Gran Serpiente (nv. 10)
+§6✦ Contrato: Elefante (nv. 10)
+§6✦ Contrato: Conejos (nv. 10)",
+    "Text": "Vence en su prueba a 2 shikigamis: lanza el contrato del Nue y el del Sapo, derrótalos y serán tuyos. (Los Perros no cuentan.)",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto VIII: El que doma y el domado",
+    "QuestRepeat": 0,
+    "RewardExp": 4200,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 2,
+            "Slot": "Shikigamis domados"
+        }
+    ]
+}

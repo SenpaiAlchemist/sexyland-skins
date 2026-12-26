@@ -1,0 +1,93 @@
+{
+    "DialogId": 10584,
+    "DialogTitle": "Iguin: El que doma y el domado",
+    "DialogText": "§7§o(Dibuja en el suelo un círculo de tiza y se sienta fuera de él)§r
+
+§5§lIguin:§r Este capítulo es corto. Una sola línea: §o«Que te reconozcan».§r
+
+Busca un lugar §lamplio y abierto§r y lanza el contrato. La bestia saldrá para matarte, así que por favor no lo hagas en mi biblioteca. §7Ni en la plaza. Ni delante de Mildr, que bastante tiene.§r
+
+El §bNue§r golpea desde arriba y trae el rayo; no te quedes en el agua. El §bSapo§r parece torpe hasta que te atrapa con la lengua. §e2 domados§r y vuelves.
+
+§7El maná manda: si se te acaba, se van. Y si gastas un pergamino, pídeme otra copia. No me enfado. Mucho.
+
+§8Tomo III · Sombra · Capítulo VIII de XIV§r
+§8Recompensa: §6Contrato: Gran Serpiente (nv. 10)§8, §6Contrato: Elefante (nv. 10)§8, §6Contrato: Conejos (nv. 10)",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 6,
+    "AvailabilityQuestId": 141,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 1,
+    "AvailabilityQuest2Id": 140,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ Escribe mi nombre en la página.",
+                "Dialog": 10585,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Déjame pensarlo",
+                "Dialog": 10561,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

@@ -1,0 +1,93 @@
+{
+    "DialogId": 10594,
+    "DialogTitle": "Iguin: El Carcelero de la Carne",
+    "DialogText": "§7§o(Iguin te ofrece asiento. Eso no lo había hecho nunca)§r
+
+§5§lIguin:§r El último guardián no copió nada. Fue quien §lcerró el libro§r. Se sentó encima y no se ha levantado. A estas alturas ya no distingue si vigila al Rey o si lo §oimita§r.
+
+Está abajo, donde arde la piedra. Rompe la página en el §cInfierno§r, en un sitio ancho. Hace todo lo que hacían los otros, y algo peor: §lcierra su santuario§r. Cuando oigas la campana, §lcorre hacia él, no te alejes§r. §7Dentro del círculo duele. Fuera, no queda quien se queje.§r
+
+Hazle sentir su propia lengua: §e40 criaturas§r con la magia del Rey, para que se entere de que vas.
+
+§5Y trae a alguien en quien confíes. No por la pelea. Por si vuelves distinto y hace falta que te lo digan.
+
+§8Tomo IV · Carne · Capítulo XIII de XIV§r
+§8Recompensa: §6Santuario Malévolo (nv. 1)§8, §6Momia del Monje Vivo§8, §610 × Dedo del Rey (traducción)",
+    "DialogQuest": -1,
+    "DialogSound": "",
+    "DialogCommand": "",
+    "DialogDisableEsc": 0b,
+    "DialogShowWheel": 0b,
+    "DialogHideNPC": 0b,
+    "AvailabilityQuest": 6,
+    "AvailabilityQuestId": 146,
+    "AvailabilityDialog": 0,
+    "AvailabilityDialogId": -1,
+    "AvailabilityQuest2": 1,
+    "AvailabilityQuest2Id": 145,
+    "AvailabilityDialog2": 0,
+    "AvailabilityDialog2Id": -1,
+    "AvailabilityQuest3": 0,
+    "AvailabilityQuest3Id": -1,
+    "AvailabilityDialog3": 0,
+    "AvailabilityDialog3Id": -1,
+    "AvailabilityQuest4": 0,
+    "AvailabilityQuest4Id": -1,
+    "AvailabilityDialog4": 0,
+    "AvailabilityDialog4Id": -1,
+    "AvailabilityScoreboardObjective": "",
+    "AvailabilityScoreboardType": 0,
+    "AvailabilityScoreboardValue": 0,
+    "AvailabilityScoreboard2Objective": "",
+    "AvailabilityScoreboard2Type": 0,
+    "AvailabilityScoreboard2Value": 0,
+    "AvailabilityFaction": 0,
+    "AvailabilityFactionId": -1,
+    "AvailabilityFactionStance": 0,
+    "AvailabilityFaction2": 0,
+    "AvailabilityFaction2Id": -1,
+    "AvailabilityFaction2Stance": 0,
+    "AvailabilityDayTime": 0,
+    "AvailabilityMinPlayerLevel": 0,
+    "OptionFactions1": 0,
+    "OptionFactions2": 0,
+    "OptionFaction1Points": 0,
+    "OptionFaction2Points": 0,
+    "DecreaseFaction1Points": 0b,
+    "DecreaseFaction2Points": 0b,
+    "DialogMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Options": [
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "✒ Escribe mi nombre en la página.",
+                "Dialog": 10595,
+                "DialogCommand": "",
+                "DialogColor": 16766720
+            },
+            "OptionSlot": 0
+        },
+        {
+            "Option": {
+                "OptionType": 1,
+                "Title": "◀ Déjame pensarlo",
+                "Dialog": 10561,
+                "DialogCommand": "",
+                "DialogColor": 11184810
+            },
+            "OptionSlot": 1
+        }
+    ],
+    "ModRev": 18
+}

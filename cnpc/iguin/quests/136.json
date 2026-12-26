@@ -1,0 +1,56 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(La Página Sellada vuelve al libro. Donde había un retrato de un hombre sin ojos ahora hay una silla vacía)§r
+
+§5§lIguin:§r ¿Dijo algo al final? Todos dicen algo. …«Gracias». Ya. §7Llevaba mil años corrigiendo la misma línea.§r
+
+Se ha dejado el pupitre y su mejor lección: el corte que no va de un lado a otro, sino en §ctodas las direcciones a la vez§r. Y ropa de estudiante. §5Porque ya lo eres. Mis felicitaciones: estás oficialmente fuera de la ley.
+
+§6✦ Cuadrícula de Tajos (nv. 3)
+§6✦ Uniforme del Huésped
+§6✦ Pantalón del Huésped",
+    "Text": "Abate a 25 monstruos durante la noche y vence al Escriba sin Ojos. Usa la Página Sellada (clic derecho) de noche, a cielo abierto y lejos de Valdoria.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto III: El Escriba sin Ojos",
+    "QuestRepeat": 0,
+    "RewardExp": 2500,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 25,
+            "Slot": "Monstruos abatidos de noche"
+        },
+        {
+            "Value": 1,
+            "Slot": "El Escriba sin Ojos"
+        }
+    ]
+}

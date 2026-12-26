@@ -1,0 +1,71 @@
+{
+    "Type": 0,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Machaca, mezcla, sopla. La tinta hierve en frío. Iguin moja la uña y traza una sola línea en el aire; la estantería de enfrente se separa en dos mitades perfectas, sin ruido)§r
+
+§5§lIguin:§r Uy. §7Eso era patrimonio.§r
+
+Acabas de ver §cDesmembrar§r. En la lengua antigua, §cJie§r. El corte para lo que no se resiste: la piedra, la carne muerta, las certezas. El Rey lo usaba como tú usas un cuchillo para el pan. §lEmpieza por el pan, te lo ruego.§r
+
+§6✦ Desmembrar (Jie) (nv. 3)",
+    "Text": "Lleva a Iguin 32 esencias arcanas, 16 sacos de tinta luminosa, 4 fragmentos de eco y 16 libros para mezclar la tinta del segundo capítulo.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto II: Tinta de abismo",
+    "QuestRepeat": 0,
+    "RewardExp": 1800,
+    "ModRev": 18,
+    "LeaveItems": 0b,
+    "IgnoreNBT": 1b,
+    "IgnoreDamage": 1b,
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "irons_spellbooks:arcane_essence",
+                "Count": 32b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:glow_ink_sac",
+                "Count": 16b
+            },
+            {
+                "Slot": 2b,
+                "id": "minecraft:echo_shard",
+                "Count": 4b
+            },
+            {
+                "Slot": 3b,
+                "id": "minecraft:book",
+                "Count": 16b
+            }
+        ]
+    }
+}

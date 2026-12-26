@@ -1,0 +1,63 @@
+{
+    "Type": 5,
+    "QuestCompletion": 0,
+    "QuestCommand": "",
+    "QuestFactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "Rewards": {
+        "NpcMiscInv": [
+        ]
+    },
+    "CompleterNpc": "Iguin",
+    "NextQuestId": -1,
+    "CompleteText": "§7§o(Iguin escucha las dos sombras a la vez, una en cada oído. Por debajo de la máscara, algo cae y mancha la página. Podría ser tinta)§r
+
+§5§lIguin:§r La de Yuji ha preguntado si estabas bien. §7Eso ha sido todo. Llevaba al Rey de las Maldiciones agarrado del cuello, y ha preguntado por ti.§r
+
+La otra no ha dicho nada. Se ha limitado a §5contar mis dedos§r. No me ha gustado cómo se paraba al final.
+
+Toma. §cCinco dedos.§r Y el §8Destello Negro§r, que es la otra mitad del regalo: si te arrepientes, te los §ldevuelve§r uno a uno. Te lo doy el mismo día a propósito. §5Yo sí te enseño dónde está el agua.
+
+§6✦ 5 × Dedo del Rey (traducción)
+§6✦ Destello Negro
+§6✦ Manto Negro del Rey
+§6✦ Hakama de la Era Antigua",
+    "Text": "Habla con Yuji Itadori en el Gremio y con Aquel que Todo lo Ve en la Catedral, y derrota a 3 jefes del mundo distintos (Wither, Guardián, Ignis, el Liche, el Rey Muerto...). Cuenta también si los vences en grupo y estás cerca.",
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "RandomReward": 0b,
+    "Title": "Horno Abierto XI: El inquilino",
+    "QuestRepeat": 0,
+    "RewardExp": 6000,
+    "ModRev": 18,
+    "QuestManual": [
+        {
+            "Value": 1,
+            "Slot": "Sombra de Yuji Itadori"
+        },
+        {
+            "Value": 1,
+            "Slot": "Sombra de Aquel que Todo lo Ve"
+        },
+        {
+            "Value": 3,
+            "Slot": "Jefes del mundo distintos"
+        }
+    ]
+}
