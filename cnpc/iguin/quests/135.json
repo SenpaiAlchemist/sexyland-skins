@@ -23,7 +23,7 @@
 Acabas de ver §cDesmembrar§r. En la lengua antigua, §cJie§r. El corte para lo que no se resiste: la piedra, la carne muerta, las certezas. El Rey lo usaba como tú usas un cuchillo para el pan. §lEmpieza por el pan, te lo ruego.§r
 
 §6✦ Desmembrar (Jie) (nv. 3)",
-    "Text": "Lleva a Iguin 32 esencias arcanas, 16 sacos de tinta luminosa, 4 fragmentos de eco y 16 libros para mezclar la tinta del segundo capítulo.",
+    "Text": "Lleva a Iguin 16 sacos de tinta luminosa, 6 fragmentos de eco y 16 libros para mezclar la tinta del segundo capítulo.",
     "QuestMail": {
         "Subject": "",
         "MailQuest": -1,
@@ -48,21 +48,16 @@ Acabas de ver §cDesmembrar§r. En la lengua antigua, §cJie§r. El corte para l
         "NpcMiscInv": [
             {
                 "Slot": 0b,
-                "id": "irons_spellbooks:arcane_essence",
-                "Count": 32b
-            },
-            {
-                "Slot": 1b,
                 "id": "minecraft:glow_ink_sac",
                 "Count": 16b
             },
             {
-                "Slot": 2b,
+                "Slot": 1b,
                 "id": "minecraft:echo_shard",
-                "Count": 4b
+                "Count": 6b
             },
             {
-                "Slot": 3b,
+                "Slot": 2b,
                 "id": "minecraft:book",
                 "Count": 16b
             }

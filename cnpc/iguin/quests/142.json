@@ -25,7 +25,7 @@ Nueve sombras tienes ahora. §cSolo queda una.§r Y no la puedo meter en un perg
 §6✦ Contrato: Ciervo (nv. 10)
 §6✦ Contrato: Buey (nv. 10)
 §6✦ Contrato: Tigre Fúnebre (nv. 10)",
-    "Text": "Lleva a Iguin 3 calaveras de esqueleto wither, 8 lágrimas de ghast, 2 tótems de la inmortalidad y 16 ojos de ender para el entierro de las sombras.",
+    "Text": "Lleva a Iguin 3 calaveras de esqueleto wither, 8 lágrimas de ghast y 2 tótems de la inmortalidad para el entierro de las sombras.",
     "QuestMail": {
         "Subject": "",
         "MailQuest": -1,
@@ -62,11 +62,6 @@ Nueve sombras tienes ahora. §cSolo queda una.§r Y no la puedo meter en un perg
                 "Slot": 2b,
                 "id": "minecraft:totem_of_undying",
                 "Count": 2b
-            },
-            {
-                "Slot": 3b,
-                "id": "minecraft:ender_eye",
-                "Count": 16b
             }
         ]
     }

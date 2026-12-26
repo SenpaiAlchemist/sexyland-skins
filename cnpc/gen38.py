@@ -203,16 +203,16 @@ cap(T1, "La primera página",
  "Ahora el libro te conoce, y ya puede enseñarte. Empezaremos por no morir: la §5Cesta de Mimbre Hueca§r, el único plato del recetario que sirve para que §ono te cocinen a ti§r. Y esto, para pensar despacio.",
  ["kiseru", S("hollow_wicker_basket", 1)], 1500)
 cap(T1, "Tinta de abismo",
- "Lleva a Iguin 32 esencias arcanas, 16 sacos de tinta luminosa, 4 fragmentos de eco y 16 libros para mezclar la tinta del segundo capítulo.",
+ "Lleva a Iguin 16 sacos de tinta luminosa, 6 fragmentos de eco y 16 libros para mezclar la tinta del segundo capítulo.",
  None,
  acc("Saca un tintero vacío. Al ponerlo boca abajo cae una sola gota, que se niega a tocar la mesa") + I_ +
  "Problema de intendencia. El segundo capítulo es glotón: se bebe la tinta corriente y la escupe en verso libre.\n\n"
- "Necesito §e32 esencias arcanas§r, para que sepa a algo. §e16 tintas luminosas§r, de las que sangran los calamares donde no llega el sol. §e4 fragmentos de eco§r de las ciudades antiguas, para que la tinta recuerde lo que oye. Y §e16 libros§r en los que equivocarme. §7Me equivoco mucho. Es la única forma de aprender que no han prohibido.§r\n\n"
+ "Necesito §e16 tintas luminosas§r, de las que sangran los calamares donde no llega el sol. §e6 fragmentos de eco§r de las ciudades antiguas, para que la tinta recuerde lo que oye. Y §e16 libros§r en los que equivocarme. §7Me equivoco mucho. Es la única forma de aprender que no han prohibido.§r\n\n"
  "Cuidado con los ecos: allí abajo vive algo ciego. §5No te ofendas si no te devuelve el saludo.",
  acc("Machaca, mezcla, sopla. La tinta hierve en frío. Iguin moja la uña y traza una sola línea en el aire; la estantería de enfrente se separa en dos mitades perfectas, sin ruido") + I_ +
  "Uy. §7Eso era patrimonio.§r\n\n"
  "Acabas de ver §cDesmembrar§r. En la lengua antigua, §cJie§r. El corte para lo que no se resiste: la piedra, la carne muerta, las certezas. El Rey lo usaba como tú usas un cuchillo para el pan. §lEmpieza por el pan, te lo ruego.§r",
- [S("jie", 3)], 1800, items=[("irons_spellbooks:arcane_essence", 32), ("minecraft:glow_ink_sac", 16), ("minecraft:echo_shard", 4), ("minecraft:book", 16)])
+ [S("jie", 3)], 1800, items=[("minecraft:glow_ink_sac", 16), ("minecraft:echo_shard", 6), ("minecraft:book", 16)])
 cap(T1, "El Escriba sin Ojos",
  "Abate a 25 monstruos durante la noche y vence al Escriba sin Ojos. Usa la Página Sellada (clic derecho) de noche, a cielo abierto y lejos de Valdoria.",
  [dict(k="Monstruos abatidos de noche", n=25, t="kill", cond="noche"), dict(k="El Escriba sin Ojos", n=1, t="ritual", g="escriba")],
@@ -239,17 +239,17 @@ cap(T2, "Los que cortan primero",
  "§cHendir.§r §cBa.§r Desmembrar corta siempre igual, le da lo mismo una puerta que un rey. Hendir §lpregunta§r. Toca al otro, mide cuánto aguanta y le da exactamente eso, §oy una pizca más§r. §7Es el hechizo más educado que conozco. Y el que menos me gusta ver.",
  [S("ba", 3)], 2800)
 cap(T2, "La sed del tridente",
- "Lleva a Iguin 1 corazón del mar, 8 conchas de nautilo, 32 cristales de prismarina y 1 tridente (da igual lo gastado que esté).",
+ "Lleva a Iguin 1 corazón del mar, 48 cristales de prismarina y 1 tridente (da igual lo gastado que esté).",
  None,
  acc("Despliega un mapa del fondo del mar. Está mojado. Lleva mojado, dice, cuatrocientos años") + I_ +
  "El Rey tuvo un tridente. §bHiten.§r Se lo quitó a un dios del agua que no volvió a necesitarlo. Quien lo empuña §lno pisa el suelo§r, porque el suelo es para los que caen.\n\n"
  "Se perdió bajo el Mar de las Brumas, y no pienso bucear con este sombrero. Pero los objetos son como las palabras: si reúnes las letras adecuadas, §5la palabra aparece§r.\n\n"
- "Tráeme un §ecorazón del mar§r, §e8 conchas de nautilo§r, §e32 cristales de prismarina§r y un §etridente§r corriente, de los que llevan los ahogados. §7Pídeselo con firmeza. No lo sueltan por las buenas.",
+ "Tráeme un §ecorazón del mar§r, §e48 cristales de prismarina§r y un §etridente§r corriente, de los que llevan los ahogados. §7Pídeselo con firmeza. No lo sueltan por las buenas.",
  acc("Coloca las piezas en círculo y lee en voz alta una lista de naufragios. Al séptimo nombre, el tridente viejo se resquebraja y de dentro sale otro, brillante, chorreando agua que huele a tormenta") + I_ +
  "Cógelo tú. §lNo, por ahí no.§r Bien.\n\n"
  "Mientras lo sostengas, el aire te hará de escalera, y se cobrará en maná cada escalón. §5Vigila la reserva: la gravedad no tiene sentido del humor.§r\n\n"
  "§7Y si ves a una señora furiosa hecha de olas preguntando por él, tú y yo no nos conocemos.",
- ["hiten"], 3000, items=[("minecraft:heart_of_the_sea", 1), ("minecraft:nautilus_shell", 8), ("minecraft:prismarine_crystals", 32), ("minecraft:trident", 1)])
+ ["hiten"], 3000, items=[("minecraft:heart_of_the_sea", 1), ("minecraft:prismarine_crystals", 48), ("minecraft:trident", 1)])
 cap(T2, "La Doncella de los Mil Cortes",
  "Abate a 15 illagers (saqueadores, vindicadores, evocadores o devastadores) y vence a la Doncella de los Mil Cortes. Rompe su página a cielo abierto en un lugar alto: altura 110 o más.",
  [dict(k="Illagers", n=15, t="kill", ids=ILL), dict(k="La Doncella de los Mil Cortes", n=1, t="ritual", g="doncella")],
@@ -289,17 +289,17 @@ cap(T3, "El que doma y el domado",
  "Tres contratos más. La §bSerpiente§r, el §bElefante§r y los §bConejos§r. §5De los conejos no te rías. Todos se ríen. Un rato.",
  [S("shadow_great_serpent", 10), S("shadow_max_elephant", 10), S("shadow_rabbit_escape", 10)], 4200)
 cap(T3, "Ofrenda para un entierro",
- "Lleva a Iguin 3 calaveras de esqueleto wither, 8 lágrimas de ghast, 2 tótems de la inmortalidad y 16 ojos de ender para el entierro de las sombras.",
+ "Lleva a Iguin 3 calaveras de esqueleto wither, 8 lágrimas de ghast y 2 tótems de la inmortalidad para el entierro de las sombras.",
  None,
  acc("Ha cubierto los espejos de la biblioteca con telas negras. Hay una vela encendida por cada estantería") + I_ +
  "Las tres sombras que faltan son tristes. El §bCiervo§r cura porque no pudo curar. El §bBuey§r embiste porque no llegó a tiempo. El §bTigre§r solo aparece §lcuando hay un funeral§r. Así que vamos a celebrar uno.\n\n"
- "§e3 calaveras§r de los caballeros marchitos del Infierno. §e8 lágrimas de ghast§r, que lloran sin saber por qué. §e2 tótems§r de los que engañan a la muerte: §7hoy no la vamos a engañar, hoy le vamos a pagar lo que se le debe§r. Y §e16 ojos de ender§r, para que alguien mire.\n\n"
+ "§e3 calaveras§r de los caballeros marchitos del Infierno. §e8 lágrimas de ghast§r, que lloran sin saber por qué. §e2 tótems§r de los que engañan a la muerte: §7hoy no la vamos a engañar, hoy le vamos a pagar lo que se le debe§r.\n\n"
  "¿De quién es el entierro? §5De la persona que eras cuando abriste el libro. ¿O pensabas que seguía por ahí?",
  acc("La ceremonia es breve. Iguin lee unas líneas en una lengua que no conoces y, sin embargo, se te hace un nudo en la garganta. Al terminar, tres sombras más grandes que la sala se inclinan ante ti") + I_ +
  "Ya está. Ya puedes llorar o merendar, según tu religión.\n\n"
  "Nueve sombras tienes ahora. §cSolo queda una.§r Y no la puedo meter en un pergamino suelto, porque la última vez que lo intentaron §7no quedó nadie para guardar el pergamino§r.",
  [S("shadow_round_deer", 10), S("shadow_piercing_ox", 10), S("shadow_tiger_funeral_white", 10)], 4500,
- items=[("minecraft:wither_skeleton_skull", 3), ("minecraft:ghast_tear", 8), ("minecraft:totem_of_undying", 2), ("minecraft:ender_eye", 16)])
+ items=[("minecraft:wither_skeleton_skull", 3), ("minecraft:ghast_tear", 8), ("minecraft:totem_of_undying", 2)])
 cap(T3, "La Bestia de la Rueda Rota",
  "Doma en total a 4 shikigamis (los Perros no cuentan) y vence a la Bestia de la Rueda Rota. Rompe su página de noche, a cielo abierto y a más de mil bloques de Valdoria.",
  [dict(k="Shikigamis domados en total", n=4, t="doma"), dict(k="La Bestia de la Rueda Rota", n=1, t="ritual", g="bestia")],
@@ -397,6 +397,7 @@ for k, c in enumerate(C):
     HUB_OPTS += [("✒ %s · %s" % (ROM[k], c["tit"]), ofr, ORO), ("⏳ %s · %s (en curso)" % (ROM[k], c["tit"]), est, MORADO)]
     comp = c["ok"] + "\n\n§6✦ " + "\n§6✦ ".join(nomprem(p) for p in c["prem"])
     if c["items"]:
+        assert len(c["items"]) <= 3  # el inventario de la mision de CNPC solo tiene 3 huecos
         s = quest(q, nombre, 0, c["res"], comp, [], c["xp"], completer="Iguin", completion=0, items=[item(i, a, n) for i, (a, n) in enumerate(c["items"])])
         s = s.replace('"IgnoreDamage": 0b', '"IgnoreDamage": 1b')
     else:

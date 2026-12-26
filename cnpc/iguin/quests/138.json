@@ -25,7 +25,7 @@ Mientras lo sostengas, el aire te hará de escalera, y se cobrará en maná cada
 §7Y si ves a una señora furiosa hecha de olas preguntando por él, tú y yo no nos conocemos.
 
 §6✦ Hiten, el Tridente",
-    "Text": "Lleva a Iguin 1 corazón del mar, 8 conchas de nautilo, 32 cristales de prismarina y 1 tridente (da igual lo gastado que esté).",
+    "Text": "Lleva a Iguin 1 corazón del mar, 48 cristales de prismarina y 1 tridente (da igual lo gastado que esté).",
     "QuestMail": {
         "Subject": "",
         "MailQuest": -1,
@@ -55,16 +55,11 @@ Mientras lo sostengas, el aire te hará de escalera, y se cobrará en maná cada
             },
             {
                 "Slot": 1b,
-                "id": "minecraft:nautilus_shell",
-                "Count": 8b
+                "id": "minecraft:prismarine_crystals",
+                "Count": 48b
             },
             {
                 "Slot": 2b,
-                "id": "minecraft:prismarine_crystals",
-                "Count": 32b
-            },
-            {
-                "Slot": 3b,
                 "id": "minecraft:trident",
                 "Count": 1b
             }
